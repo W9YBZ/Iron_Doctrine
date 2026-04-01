@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="MapDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://src/sim/data/map_definition.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+map_id = "crossroads_contact_map_01"
+display_name = "Crossroads Contact Map"
+map_size = Vector2i(16, 12)
+cell_size = 64
+ground_rows = PackedStringArray("................", ".......r........", ".......r....hhhh", ".......r....hhhh", "rrrrrrrrrrr.....", ".......r........", ".......r........", ".......r........", ".......r........", "................", "................", "................")
+feature_rows = PackedStringArray("................", "................", "................", "....bbb.........", "....bbb..fff....", "....bbb..fff....", ".........fff....", "..........bbb...", "..........bbb...", "................", "................", "................")
+named_anchors = {
+"crossroads": Vector2(480, 288),
+"warehouse_block": Vector2(672, 480)
+}
+feature_metadata = {
+"10:7": {
+"entry_label": "warehouse south",
+"label": "Warehouse Block"
+},
+"4:5": {
+"entry_label": "crossroads house",
+"label": "Crossroads House"
+}
+}

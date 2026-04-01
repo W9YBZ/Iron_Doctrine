@@ -1,0 +1,48 @@
+[gd_resource type="Resource" script_class="EpisodeSpec" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://src/sim/data/episode_spec.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+episode_id = "fair_crossroads_doctrine_train_01"
+display_name = "Doctrine Train - Fair Crossroads"
+description = "A doctrine-focused benchmark episode on the fair-crossroads map with a single central objective and a forward-leaning fixed red baseline."
+curriculum_tier = 3
+showcase = true
+scenario_path = "res://data/scenarios/benchmark_fair_crossroads_5m_train_01.tres"
+seed = 20260329
+time_limit_ticks = 200
+task_tags = PackedStringArray("doctrine_train", "contact", "objective_control", "fair_benchmark")
+allowed_control_mode = "doctrine"
+starting_doctrine_policy = {
+"mode": "scenario_defaults"
+}
+initial_unit_overrides = {}
+victory_conditions = [{
+"anchor_id": "crossroads_center",
+"label": "Blue controls the central crossroads",
+"team_id": "blue",
+"type": "objective_controller_is"
+}, {
+"label": "Blue force remains combat capable",
+"ratio": 0.4,
+"team_id": "blue",
+"type": "friendly_alive_ratio_at_least"
+}, {
+"label": "Blue force inflicts meaningful red losses",
+"ratio": 0.25,
+"team_id": "blue",
+"type": "enemy_loss_ratio_at_least"
+}]
+score_weights = {
+"command_discipline": 0.0,
+"doctrine_stability": 0.0,
+"enemy_neutralization": 3.0,
+"friendly_survival": 3.0,
+"mission_success": 4.0,
+"objective_control": 4.0,
+"time_efficiency": 2.0
+}
+baseline_command_operations = []
+baseline_doctrine_assignments = {}
+briefing_lines = PackedStringArray("Blue doctrine variants should seize the single central objective before the red pressure force can lock it down.", "The training reward now emphasizes center control, red attrition, and blue survival instead of constant discipline/stability bonuses.")

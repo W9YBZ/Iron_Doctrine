@@ -1,0 +1,42 @@
+[gd_resource type="Resource" script_class="UnitBlueprint" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://src/sim/data/unit_blueprint.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+blueprint_id = "light_armor"
+display_name = "Light Armor"
+role = "armor"
+mobility_class = "wheeled"
+can_garrison = false
+visibility_signature = 1.1
+preferred_terrain_tags = PackedStringArray("road", "open")
+suppression_resistance = 1.2
+element_kind = "vehicle"
+element_count = 1
+health_per_element = 130.0
+armor_profile = {
+"front": 110.0,
+"rear": 45.0,
+"side": 70.0,
+"top": 20.0
+}
+weapon_loadout = [{
+"ammo_pool": 18,
+"mount_role": "turret_primary",
+"priority": 88,
+"weapon_id": "autocannon_30mm"
+}, {
+"ammo_pool": 16,
+"mount_role": "coax",
+"priority": 58,
+"weapon_id": "coax_mg_762"
+}]
+max_health = 130.0
+move_speed = 94.0
+vision_range = 350.0
+attack_range = 440.0
+damage = 22.0
+suppression_damage = 20.0
+starting_ammo = 34
+selection_radius = 18.0

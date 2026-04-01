@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="WeaponBlueprint" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://src/sim/data/weapon_blueprint.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+weapon_id = "gp_34"
+display_name = "GP-34"
+weapon_class = "grenade_launcher"
+effective_range = 140.0
+damage = 8.0
+suppression_damage = 16.0
+penetration_mm = 0.0
+reload_time_sec = 4.5
+aim_time_sec = 1.2
+dispersion = 2.1
+ammo_per_shot = 1
+burst_size = 1
+shell_trajectory = "arc"
+preferred_target_type = "soft"
+supply_weight = 0.4
+direct_shot_range = 80.0

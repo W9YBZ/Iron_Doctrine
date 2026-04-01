@@ -1,0 +1,54 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://src/presentation/ui/unit_panel_controller.gd" id="1"]
+
+[node name="UnitPanel" type="PanelContainer"]
+offset_left = 16.0
+offset_top = 164.0
+offset_right = 360.0
+offset_bottom = 360.0
+script = ExtResource("1")
+
+[node name="Margin" type="MarginContainer" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 12
+
+[node name="VBox" type="VBoxContainer" parent="Margin"]
+theme_override_constants/separation = 8
+
+[node name="TitleLabel" type="Label" parent="Margin/VBox"]
+text = "Unit Inspector"
+
+[node name="DetailLabel" type="Label" parent="Margin/VBox"]
+autowrap_mode = 3
+text = "Select a unit."
+
+[node name="CommandLabel" type="Label" parent="Margin/VBox"]
+text = "Manual Commands"
+
+[node name="PrimaryButtons" type="GridContainer" parent="Margin/VBox"]
+columns = 2
+
+[node name="HoldButton" type="Button" parent="Margin/VBox/PrimaryButtons"]
+text = "Hold (H)"
+
+[node name="AttackButton" type="Button" parent="Margin/VBox/PrimaryButtons"]
+text = "Attack (A)"
+
+[node name="WithdrawButton" type="Button" parent="Margin/VBox/PrimaryButtons"]
+text = "Withdraw (R)"
+
+[node name="OccupyButton" type="Button" parent="Margin/VBox/PrimaryButtons"]
+text = "Objective (O)"
+
+[node name="ResumeButton" type="Button" parent="Margin/VBox"]
+text = "Resume Doctrine (Space)"
+
+[node name="HintLabel" type="Label" parent="Margin/VBox"]
+autowrap_mode = 3
+text = "Use the panel or hotkeys. Move is still right click, and Ctrl+Right click issues Occupy."

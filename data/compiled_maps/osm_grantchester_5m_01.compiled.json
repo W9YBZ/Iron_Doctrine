@@ -1,0 +1,987 @@
+{
+  "cell_size": 16,
+  "display_name": "OSM Grantchester 5m 01",
+  "feature_metadata": {
+    "19:31": {
+      "building": "yes",
+      "center_x_meters": -6.994,
+      "center_y_meters": 33.447,
+      "label": "Building 04",
+      "source_id": "building_04"
+    },
+    "20:19": {
+      "building": "yes",
+      "center_x_meters": -6.994,
+      "center_y_meters": 33.447,
+      "label": "Building 04",
+      "source_id": "building_04"
+    },
+    "20:20": {
+      "building": "yes",
+      "center_x_meters": -6.994,
+      "center_y_meters": 33.447,
+      "label": "Building 04",
+      "source_id": "building_04"
+    },
+    "20:21": {
+      "building": "yes",
+      "center_x_meters": -6.994,
+      "center_y_meters": 33.447,
+      "label": "Building 04",
+      "source_id": "building_04"
+    },
+    "20:22": {
+      "building": "yes",
+      "center_x_meters": -6.994,
+      "center_y_meters": 33.447,
+      "label": "Building 04",
+      "source_id": "building_04"
+    },
+    "20:23": {
+      "building": "yes",
+      "center_x_meters": -6.994,
+      "center_y_meters": 33.447,
+      "label": "Building 04",
+      "source_id": "building_04"
+    },
+    "20:31": {
+      "building": "yes",
+      "center_x_meters": -6.994,
+      "center_y_meters": 33.447,
+      "label": "Building 04",
+      "source_id": "building_04"
+    },
+    "21:19": {
+      "building": "yes",
+      "center_x_meters": -6.994,
+      "center_y_meters": 33.447,
+      "label": "Building 04",
+      "source_id": "building_04"
+    },
+    "21:20": {
+      "building": "yes",
+      "center_x_meters": -6.994,
+      "center_y_meters": 33.447,
+      "label": "Building 04",
+      "source_id": "building_04"
+    },
+    "21:21": {
+      "building": "yes",
+      "center_x_meters": -6.994,
+      "center_y_meters": 33.447,
+      "label": "Building 04",
+      "source_id": "building_04"
+    },
+    "21:22": {
+      "building": "yes",
+      "center_x_meters": -6.994,
+      "center_y_meters": 33.447,
+      "label": "Building 04",
+      "source_id": "building_04"
+    },
+    "21:23": {
+      "building": "yes",
+      "center_x_meters": -6.994,
+      "center_y_meters": 33.447,
+      "label": "Building 04",
+      "source_id": "building_04"
+    },
+    "21:24": {
+      "building": "yes",
+      "center_x_meters": -6.994,
+      "center_y_meters": 33.447,
+      "label": "Building 04",
+      "source_id": "building_04"
+    },
+    "21:25": {
+      "building": "yes",
+      "center_x_meters": -6.994,
+      "center_y_meters": 33.447,
+      "label": "Building 04",
+      "source_id": "building_04"
+    },
+    "21:26": {
+      "building": "yes",
+      "center_x_meters": -6.994,
+      "center_y_meters": 33.447,
+      "label": "Building 04",
+      "source_id": "building_04"
+    },
+    "21:27": {
+      "building": "yes",
+      "center_x_meters": -6.994,
+      "center_y_meters": 33.447,
+      "label": "Building 04",
+      "source_id": "building_04"
+    },
+    "21:28": {
+      "building": "yes",
+      "center_x_meters": -6.994,
+      "center_y_meters": 33.447,
+      "label": "Building 04",
+      "source_id": "building_04"
+    },
+    "21:29": {
+      "building": "yes",
+      "center_x_meters": -6.994,
+      "center_y_meters": 33.447,
+      "label": "Building 04",
+      "source_id": "building_04"
+    },
+    "21:31": {
+      "building": "yes",
+      "center_x_meters": -6.994,
+      "center_y_meters": 33.447,
+      "label": "Building 04",
+      "source_id": "building_04"
+    },
+    "22:19": {
+      "building": "yes",
+      "center_x_meters": -6.994,
+      "center_y_meters": 33.447,
+      "label": "Building 04",
+      "source_id": "building_04"
+    },
+    "22:20": {
+      "building": "yes",
+      "center_x_meters": -6.994,
+      "center_y_meters": 33.447,
+      "label": "Building 04",
+      "source_id": "building_04"
+    },
+    "22:21": {
+      "building": "yes",
+      "center_x_meters": -6.994,
+      "center_y_meters": 33.447,
+      "label": "Building 04",
+      "source_id": "building_04"
+    },
+    "22:22": {
+      "building": "yes",
+      "center_x_meters": -6.994,
+      "center_y_meters": 33.447,
+      "label": "Building 04",
+      "source_id": "building_04"
+    },
+    "22:23": {
+      "building": "yes",
+      "center_x_meters": -6.994,
+      "center_y_meters": 33.447,
+      "label": "Building 04",
+      "source_id": "building_04"
+    },
+    "22:24": {
+      "building": "yes",
+      "center_x_meters": -6.994,
+      "center_y_meters": 33.447,
+      "label": "Building 04",
+      "source_id": "building_04"
+    },
+    "22:25": {
+      "building": "yes",
+      "center_x_meters": -6.994,
+      "center_y_meters": 33.447,
+      "label": "Building 04",
+      "source_id": "building_04"
+    },
+    "22:26": {
+      "building": "yes",
+      "center_x_meters": -6.994,
+      "center_y_meters": 33.447,
+      "label": "Building 04",
+      "source_id": "building_04"
+    },
+    "22:27": {
+      "building": "yes",
+      "center_x_meters": -6.994,
+      "center_y_meters": 33.447,
+      "label": "Building 04",
+      "source_id": "building_04"
+    },
+    "22:28": {
+      "building": "yes",
+      "center_x_meters": -6.994,
+      "center_y_meters": 33.447,
+      "label": "Building 04",
+      "source_id": "building_04"
+    },
+    "22:29": {
+      "building": "yes",
+      "center_x_meters": -6.994,
+      "center_y_meters": 33.447,
+      "label": "Building 04",
+      "source_id": "building_04"
+    },
+    "22:30": {
+      "building": "yes",
+      "center_x_meters": -6.994,
+      "center_y_meters": 33.447,
+      "label": "Building 04",
+      "source_id": "building_04"
+    },
+    "23:19": {
+      "building": "yes",
+      "center_x_meters": -6.994,
+      "center_y_meters": 33.447,
+      "label": "Building 04",
+      "source_id": "building_04"
+    },
+    "23:20": {
+      "building": "yes",
+      "center_x_meters": -6.994,
+      "center_y_meters": 33.447,
+      "label": "Building 04",
+      "source_id": "building_04"
+    },
+    "23:21": {
+      "building": "yes",
+      "center_x_meters": -6.994,
+      "center_y_meters": 33.447,
+      "label": "Building 04",
+      "source_id": "building_04"
+    },
+    "23:22": {
+      "building": "yes",
+      "center_x_meters": -6.994,
+      "center_y_meters": 33.447,
+      "label": "Building 04",
+      "source_id": "building_04"
+    },
+    "23:23": {
+      "building": "yes",
+      "center_x_meters": -6.994,
+      "center_y_meters": 33.447,
+      "label": "Building 04",
+      "source_id": "building_04"
+    },
+    "23:24": {
+      "building": "yes",
+      "center_x_meters": -6.994,
+      "center_y_meters": 33.447,
+      "label": "Building 04",
+      "source_id": "building_04"
+    },
+    "23:25": {
+      "building": "yes",
+      "center_x_meters": -6.994,
+      "center_y_meters": 33.447,
+      "label": "Building 04",
+      "source_id": "building_04"
+    },
+    "23:26": {
+      "building": "yes",
+      "center_x_meters": -6.994,
+      "center_y_meters": 33.447,
+      "label": "Building 04",
+      "source_id": "building_04"
+    },
+    "23:27": {
+      "building": "yes",
+      "center_x_meters": -6.994,
+      "center_y_meters": 33.447,
+      "label": "Building 04",
+      "source_id": "building_04"
+    },
+    "23:28": {
+      "building": "yes",
+      "center_x_meters": -6.994,
+      "center_y_meters": 33.447,
+      "label": "Building 04",
+      "source_id": "building_04"
+    },
+    "23:29": {
+      "building": "yes",
+      "center_x_meters": -6.994,
+      "center_y_meters": 33.447,
+      "label": "Building 04",
+      "source_id": "building_04"
+    },
+    "23:30": {
+      "building": "yes",
+      "center_x_meters": -6.994,
+      "center_y_meters": 33.447,
+      "label": "Building 04",
+      "source_id": "building_04"
+    },
+    "25:23": {
+      "building": "yes",
+      "center_x_meters": 32.577,
+      "center_y_meters": 30.043,
+      "label": "Building 03",
+      "source_id": "building_03"
+    },
+    "25:24": {
+      "building": "yes",
+      "center_x_meters": 32.577,
+      "center_y_meters": 30.043,
+      "label": "Building 03",
+      "source_id": "building_03"
+    },
+    "26:31": {
+      "building": "yes",
+      "center_x_meters": 52.934,
+      "center_y_meters": 63.754,
+      "label": "Building 05",
+      "source_id": "building_05"
+    },
+    "28:30": {
+      "building": "yes",
+      "center_x_meters": 52.934,
+      "center_y_meters": 63.754,
+      "label": "Building 05",
+      "source_id": "building_05"
+    },
+    "29:30": {
+      "building": "yes",
+      "center_x_meters": 52.934,
+      "center_y_meters": 63.754,
+      "label": "Building 05",
+      "source_id": "building_05"
+    },
+    "30:22": {
+      "building": "yes",
+      "center_x_meters": 32.577,
+      "center_y_meters": 30.043,
+      "label": "Building 03",
+      "source_id": "building_03"
+    },
+    "30:30": {
+      "building": "yes",
+      "center_x_meters": 52.934,
+      "center_y_meters": 63.754,
+      "label": "Building 05",
+      "source_id": "building_05"
+    },
+    "31:22": {
+      "building": "yes",
+      "center_x_meters": 32.577,
+      "center_y_meters": 30.043,
+      "label": "Building 03",
+      "source_id": "building_03"
+    },
+    "31:30": {
+      "building": "yes",
+      "center_x_meters": 52.934,
+      "center_y_meters": 63.754,
+      "label": "Building 05",
+      "source_id": "building_05"
+    },
+    "32:22": {
+      "building": "yes",
+      "center_x_meters": 32.577,
+      "center_y_meters": 30.043,
+      "label": "Building 03",
+      "source_id": "building_03"
+    },
+    "32:29": {
+      "building": "yes",
+      "center_x_meters": 52.934,
+      "center_y_meters": 63.754,
+      "label": "Building 05",
+      "source_id": "building_05"
+    },
+    "32:30": {
+      "building": "yes",
+      "center_x_meters": 52.934,
+      "center_y_meters": 63.754,
+      "label": "Building 05",
+      "source_id": "building_05"
+    },
+    "33:22": {
+      "building": "yes",
+      "center_x_meters": 32.577,
+      "center_y_meters": 30.043,
+      "label": "Building 03",
+      "source_id": "building_03"
+    },
+    "33:29": {
+      "building": "yes",
+      "center_x_meters": 52.934,
+      "center_y_meters": 63.754,
+      "label": "Building 05",
+      "source_id": "building_05"
+    },
+    "33:30": {
+      "building": "yes",
+      "center_x_meters": 52.934,
+      "center_y_meters": 63.754,
+      "label": "Building 05",
+      "source_id": "building_05"
+    },
+    "34:22": {
+      "building": "yes",
+      "center_x_meters": 32.577,
+      "center_y_meters": 30.043,
+      "label": "Building 03",
+      "source_id": "building_03"
+    },
+    "34:24": {
+      "building": "garage",
+      "center_x_meters": 62.986,
+      "center_y_meters": 29.785,
+      "label": "Building 06",
+      "source_id": "building_06"
+    },
+    "34:30": {
+      "building": "yes",
+      "center_x_meters": 52.934,
+      "center_y_meters": 63.754,
+      "label": "Building 05",
+      "source_id": "building_05"
+    },
+    "35:23": {
+      "building": "garage",
+      "center_x_meters": 62.986,
+      "center_y_meters": 29.785,
+      "label": "Building 06",
+      "source_id": "building_06"
+    },
+    "35:30": {
+      "building": "yes",
+      "center_x_meters": 52.934,
+      "center_y_meters": 63.754,
+      "label": "Building 05",
+      "source_id": "building_05"
+    },
+    "36:18": {
+      "building": "yes",
+      "center_x_meters": 72.003,
+      "center_y_meters": 7.668,
+      "label": "Building 01",
+      "source_id": "building_01"
+    },
+    "36:29": {
+      "building": "yes",
+      "center_x_meters": 52.934,
+      "center_y_meters": 63.754,
+      "label": "Building 05",
+      "source_id": "building_05"
+    },
+    "37:18": {
+      "building": "yes",
+      "center_x_meters": 72.003,
+      "center_y_meters": 7.668,
+      "label": "Building 01",
+      "source_id": "building_01"
+    },
+    "37:29": {
+      "building": "yes",
+      "center_x_meters": 52.934,
+      "center_y_meters": 63.754,
+      "label": "Building 05",
+      "source_id": "building_05"
+    },
+    "38:18": {
+      "building": "yes",
+      "center_x_meters": 72.003,
+      "center_y_meters": 7.668,
+      "label": "Building 01",
+      "source_id": "building_01"
+    },
+    "38:29": {
+      "building": "yes",
+      "center_x_meters": 52.934,
+      "center_y_meters": 63.754,
+      "label": "Building 05",
+      "source_id": "building_05"
+    },
+    "39:18": {
+      "building": "yes",
+      "center_x_meters": 72.003,
+      "center_y_meters": 7.668,
+      "label": "Building 01",
+      "source_id": "building_01"
+    },
+    "39:29": {
+      "building": "yes",
+      "center_x_meters": 52.934,
+      "center_y_meters": 63.754,
+      "label": "Building 05",
+      "source_id": "building_05"
+    },
+    "40:17": {
+      "building": "yes",
+      "center_x_meters": 72.003,
+      "center_y_meters": 7.668,
+      "label": "Building 01",
+      "source_id": "building_01"
+    },
+    "40:18": {
+      "building": "yes",
+      "center_x_meters": 72.003,
+      "center_y_meters": 7.668,
+      "label": "Building 01",
+      "source_id": "building_01"
+    },
+    "41:26": {
+      "building": "house",
+      "center_x_meters": 98.74,
+      "center_y_meters": 46.369,
+      "label": "Building 08",
+      "source_id": "building_08"
+    },
+    "41:27": {
+      "building": "house",
+      "center_x_meters": 98.74,
+      "center_y_meters": 46.369,
+      "label": "Building 08",
+      "source_id": "building_08"
+    },
+    "42:26": {
+      "building": "house",
+      "center_x_meters": 98.74,
+      "center_y_meters": 46.369,
+      "label": "Building 08",
+      "source_id": "building_08"
+    },
+    "42:27": {
+      "building": "house",
+      "center_x_meters": 98.74,
+      "center_y_meters": 46.369,
+      "label": "Building 08",
+      "source_id": "building_08"
+    }
+  },
+  "feature_rows": [
+    ".............................................",
+    ".............................................",
+    ".............................................",
+    ".............................................",
+    ".............................................",
+    ".............................................",
+    ".............................................",
+    ".............................................",
+    ".............................................",
+    ".............................................",
+    ".............................................",
+    ".............................................",
+    ".............................................",
+    ".............................................",
+    ".............................................",
+    ".............................................",
+    ".............................................",
+    "........................................b....",
+    "....................................bbbbb....",
+    "....................bbbb.....................",
+    "....................bbbb.....................",
+    "....................bbbb.....................",
+    "....................bbbb......bbbbb..........",
+    "....................bbbb.b.........b.........",
+    ".....................bbb.b........b..........",
+    ".....................bbb.....................",
+    ".....................bbb.................bb..",
+    ".....................bbb.................bb..",
+    ".....................bbb.....................",
+    ".....................bbb........bb..bbbb.....",
+    "......................bb....bbbbbbbb.........",
+    "...................bbb....b..................",
+    ".............................................",
+    ".............................................",
+    ".............................................",
+    "............................................."
+  ],
+  "ground_rows": [
+    ".............................................",
+    ".............................................",
+    ".............................................",
+    ".............................................",
+    ".............................................",
+    ".............................................",
+    ".............................................",
+    ".............................................",
+    ".............................................",
+    ".............................................",
+    ".............................................",
+    ".............................................",
+    ".............................................",
+    ".............................................",
+    ".............................................",
+    ".............................................",
+    ".............................................",
+    ".............................................",
+    ".............................................",
+    ".............................................",
+    "........................r..............rrr...",
+    "........................r...........rrrr.....",
+    "........................r..............r.....",
+    "........................r..............r.....",
+    "........................r..............r.....",
+    "........................r...........rrrrr....",
+    "........................r.......rrrrr...r....",
+    ".........................r..rrrrr.......r....",
+    ".........................rrrr...........rr...",
+    ".........................r...............rrrr",
+    ".........................r...............rr..",
+    "........................rr...............r...",
+    "......................rrr................r...",
+    ".....................rr..................r...",
+    ".....................r...................r...",
+    ".....................r...................r..."
+  ],
+  "map_id": "osm_grantchester_5m_01",
+  "map_size": {
+    "x": 45,
+    "y": 36
+  },
+  "meters_per_cell": 5.0,
+  "named_anchors": {
+    "building_building_01": {
+      "x": 584.0,
+      "y": 312.0
+    },
+    "building_building_03": {
+      "x": 456.0,
+      "y": 376.0
+    },
+    "building_building_04": {
+      "x": 344.0,
+      "y": 392.0
+    },
+    "building_building_05": {
+      "x": 536.0,
+      "y": 488.0
+    },
+    "building_building_06": {
+      "x": 568.0,
+      "y": 376.0
+    },
+    "building_building_08": {
+      "x": 680.0,
+      "y": 424.0
+    },
+    "map_center": {
+      "x": 360.0,
+      "y": 296.0
+    },
+    "road_junction_01": {
+      "x": 344.0,
+      "y": 536.0
+    },
+    "road_junction_02": {
+      "x": 360.0,
+      "y": 520.0
+    },
+    "road_junction_03": {
+      "x": 360.0,
+      "y": 536.0
+    },
+    "road_junction_04": {
+      "x": 392.0,
+      "y": 504.0
+    },
+    "road_junction_05": {
+      "x": 392.0,
+      "y": 520.0
+    },
+    "road_junction_06": {
+      "x": 408.0,
+      "y": 456.0
+    },
+    "road_junction_07": {
+      "x": 408.0,
+      "y": 504.0
+    },
+    "road_junction_08": {
+      "x": 456.0,
+      "y": 440.0
+    },
+    "road_junction_09": {
+      "x": 456.0,
+      "y": 456.0
+    },
+    "road_junction_10": {
+      "x": 520.0,
+      "y": 424.0
+    },
+    "road_junction_11": {
+      "x": 520.0,
+      "y": 440.0
+    },
+    "road_junction_12": {
+      "x": 584.0,
+      "y": 408.0
+    },
+    "road_junction_13": {
+      "x": 584.0,
+      "y": 424.0
+    },
+    "road_junction_14": {
+      "x": 632.0,
+      "y": 328.0
+    },
+    "road_junction_15": {
+      "x": 632.0,
+      "y": 344.0
+    },
+    "road_junction_16": {
+      "x": 632.0,
+      "y": 408.0
+    },
+    "road_junction_17": {
+      "x": 648.0,
+      "y": 408.0
+    },
+    "road_junction_18": {
+      "x": 648.0,
+      "y": 456.0
+    },
+    "road_junction_19": {
+      "x": 664.0,
+      "y": 456.0
+    },
+    "road_junction_20": {
+      "x": 664.0,
+      "y": 472.0
+    },
+    "road_junction_21": {
+      "x": 664.0,
+      "y": 488.0
+    },
+    "road_junction_22": {
+      "x": 680.0,
+      "y": 472.0
+    },
+    "road_junction_23": {
+      "x": 680.0,
+      "y": 488.0
+    }
+  },
+  "schema_version": "iron_doctrine_compiled_map/v1",
+  "source_metadata": {
+    "anchor_metadata": {
+      "building_building_01": {
+        "building": "yes",
+        "cell": {
+          "x": 36,
+          "y": 19
+        },
+        "kind": "building_center",
+        "label": "Building 01"
+      },
+      "building_building_03": {
+        "building": "yes",
+        "cell": {
+          "x": 28,
+          "y": 23
+        },
+        "kind": "building_center",
+        "label": "Building 03"
+      },
+      "building_building_04": {
+        "building": "yes",
+        "cell": {
+          "x": 21,
+          "y": 24
+        },
+        "kind": "building_center",
+        "label": "Building 04"
+      },
+      "building_building_05": {
+        "building": "yes",
+        "cell": {
+          "x": 33,
+          "y": 30
+        },
+        "kind": "building_center",
+        "label": "Building 05"
+      },
+      "building_building_06": {
+        "building": "garage",
+        "cell": {
+          "x": 35,
+          "y": 23
+        },
+        "kind": "building_center",
+        "label": "Building 06"
+      },
+      "building_building_08": {
+        "building": "house",
+        "cell": {
+          "x": 42,
+          "y": 26
+        },
+        "kind": "building_center",
+        "label": "Building 08"
+      },
+      "map_center": {
+        "cell": {
+          "x": 22,
+          "y": 18
+        },
+        "kind": "map_center"
+      },
+      "road_junction_01": {
+        "cell": {
+          "x": 21,
+          "y": 33
+        },
+        "kind": "road_intersection"
+      },
+      "road_junction_02": {
+        "cell": {
+          "x": 22,
+          "y": 32
+        },
+        "kind": "road_intersection"
+      },
+      "road_junction_03": {
+        "cell": {
+          "x": 22,
+          "y": 33
+        },
+        "kind": "road_intersection"
+      },
+      "road_junction_04": {
+        "cell": {
+          "x": 24,
+          "y": 31
+        },
+        "kind": "road_intersection"
+      },
+      "road_junction_05": {
+        "cell": {
+          "x": 24,
+          "y": 32
+        },
+        "kind": "road_intersection"
+      },
+      "road_junction_06": {
+        "cell": {
+          "x": 25,
+          "y": 28
+        },
+        "kind": "road_intersection"
+      },
+      "road_junction_07": {
+        "cell": {
+          "x": 25,
+          "y": 31
+        },
+        "kind": "road_intersection"
+      },
+      "road_junction_08": {
+        "cell": {
+          "x": 28,
+          "y": 27
+        },
+        "kind": "road_intersection"
+      },
+      "road_junction_09": {
+        "cell": {
+          "x": 28,
+          "y": 28
+        },
+        "kind": "road_intersection"
+      },
+      "road_junction_10": {
+        "cell": {
+          "x": 32,
+          "y": 26
+        },
+        "kind": "road_intersection"
+      },
+      "road_junction_11": {
+        "cell": {
+          "x": 32,
+          "y": 27
+        },
+        "kind": "road_intersection"
+      },
+      "road_junction_12": {
+        "cell": {
+          "x": 36,
+          "y": 25
+        },
+        "kind": "road_intersection"
+      },
+      "road_junction_13": {
+        "cell": {
+          "x": 36,
+          "y": 26
+        },
+        "kind": "road_intersection"
+      },
+      "road_junction_14": {
+        "cell": {
+          "x": 39,
+          "y": 20
+        },
+        "kind": "road_intersection"
+      },
+      "road_junction_15": {
+        "cell": {
+          "x": 39,
+          "y": 21
+        },
+        "kind": "road_intersection"
+      },
+      "road_junction_16": {
+        "cell": {
+          "x": 39,
+          "y": 25
+        },
+        "kind": "road_intersection"
+      },
+      "road_junction_17": {
+        "cell": {
+          "x": 40,
+          "y": 25
+        },
+        "kind": "road_intersection"
+      },
+      "road_junction_18": {
+        "cell": {
+          "x": 40,
+          "y": 28
+        },
+        "kind": "road_intersection"
+      },
+      "road_junction_19": {
+        "cell": {
+          "x": 41,
+          "y": 28
+        },
+        "kind": "road_intersection"
+      },
+      "road_junction_20": {
+        "cell": {
+          "x": 41,
+          "y": 29
+        },
+        "kind": "road_intersection"
+      },
+      "road_junction_21": {
+        "cell": {
+          "x": 41,
+          "y": 30
+        },
+        "kind": "road_intersection"
+      },
+      "road_junction_22": {
+        "cell": {
+          "x": 42,
+          "y": 29
+        },
+        "kind": "road_intersection"
+      },
+      "road_junction_23": {
+        "cell": {
+          "x": 42,
+          "y": 30
+        },
+        "kind": "road_intersection"
+      }
+    },
+    "bounds_meters": {
+      "max_x": 112.391,
+      "max_y": 87.924,
+      "min_x": -112.391,
+      "min_y": -87.924
+    },
+    "buildings_input": "data/frozen_inputs/osm_grantchester_01/buildings.geojson",
+    "coordinate_space": "lonlat",
+    "manifest_schema_version": "real_map_import_manifest/v1",
+    "roads_input": "data/frozen_inputs/osm_grantchester_01/roads.geojson",
+    "source_kind": "frozen_real_map_import"
+  }
+}

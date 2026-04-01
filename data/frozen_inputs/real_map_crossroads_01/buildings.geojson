@@ -1,0 +1,45 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "crossroads_house",
+        "name": "Crossroads House",
+        "building": "house"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [80.0, 60.0],
+            [140.0, 60.0],
+            [140.0, 120.0],
+            [80.0, 120.0],
+            [80.0, 60.0]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "warehouse_block",
+        "name": "Warehouse Block",
+        "building": "industrial"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [220.0, 140.0],
+            [300.0, 140.0],
+            [300.0, 220.0],
+            [220.0, 220.0],
+            [220.0, 140.0]
+          ]
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+[gd_resource type="Resource" script_class="DoctrineAsset" load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://src/sim/doctrine/doctrine_asset.gd" id="1"]
+[ext_resource type="Script" path="res://src/sim/doctrine/doctrine_rule.gd" id="2"]
+
+[sub_resource type="Resource" id="1"]
+script = ExtResource("2")
+rule_id = "red_relay_pull_back_when_suppressed"
+description = "Give ground only after heavy sustained suppression."
+priority = 99
+condition_key = "suppression_high"
+condition_params = {
+"threshold": 75.0
+}
+action_key = "withdraw_short"
+action_params = {
+"distance": 64.0
+}
+
+[sub_resource type="Resource" id="2"]
+script = ExtResource("2")
+rule_id = "red_relay_engage_spotted_enemy"
+description = "Engage immediately when blue appears in the denial lane."
+priority = 92
+condition_key = "enemy_visible"
+condition_params = {}
+action_key = "engage_closest_visible"
+action_params = {}
+
+[sub_resource type="Resource" id="3"]
+script = ExtResource("2")
+rule_id = "red_relay_stage_then_deny"
+description = "Move through the east strongpoint and then press into the center to deny uncontested capture time."
+priority = 84
+condition_key = "idle"
+condition_params = {}
+action_key = "occupy_anchor_then_objective"
+action_params = {
+"anchor": "east_strongpoint",
+"handoff_distance": 80.0,
+"objective": "crossroads_center"
+}
+
+[resource]
+script = ExtResource("1")
+doctrine_id = "fair_crossroads_red_relay_denial_default"
+display_name = "Fair Crossroads Red Relay Denial"
+description = "A red arena baseline that uses the east strongpoint as a relay point before pushing into the capture zone to deny blue."
+default_stance = "aggressive"
+fallback_mode = "hold"
+rules = [SubResource("1"), SubResource("2"), SubResource("3")]

@@ -1,0 +1,49 @@
+[gd_resource type="Resource" script_class="DoctrineAsset" load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://src/sim/doctrine/doctrine_asset.gd" id="1"]
+[ext_resource type="Script" path="res://src/sim/doctrine/doctrine_rule.gd" id="2"]
+
+[sub_resource type="Resource" id="1"]
+script = ExtResource("2")
+rule_id = "assault_pull_back_when_suppressed"
+description = "Break contact when suppression gets too high."
+priority = 95
+condition_key = "suppression_high"
+condition_params = {
+"threshold": 45.0
+}
+action_key = "withdraw_short"
+action_params = {
+"distance": 160.0
+}
+
+[sub_resource type="Resource" id="2"]
+script = ExtResource("2")
+rule_id = "assault_engage_spotted_enemy"
+description = "Return fire against visible threats."
+priority = 75
+condition_key = "enemy_visible"
+condition_params = {}
+action_key = "engage_closest_visible"
+action_params = {}
+
+[sub_resource type="Resource" id="3"]
+script = ExtResource("2")
+rule_id = "assault_advance_to_crossroads"
+description = "Push directly toward the central crossroads when idle."
+priority = 45
+condition_key = "idle"
+condition_params = {}
+action_key = "occupy_objective"
+action_params = {
+"objective": "crossroads_center"
+}
+
+[resource]
+script = ExtResource("1")
+doctrine_id = "fair_crossroads_assault_mirror_default"
+display_name = "Fair Crossroads Assault Mirror Default"
+description = "A mirror-symmetric assault doctrine for both sides in the fair-crossroads arena."
+default_stance = "aggressive"
+fallback_mode = "hold"
+rules = [SubResource("1"), SubResource("2"), SubResource("3")]

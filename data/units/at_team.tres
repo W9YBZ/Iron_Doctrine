@@ -1,0 +1,42 @@
+[gd_resource type="Resource" script_class="UnitBlueprint" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://src/sim/data/unit_blueprint.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+blueprint_id = "at_team"
+display_name = "AT Team"
+role = "anti_armor"
+mobility_class = "foot"
+can_garrison = true
+visibility_signature = 0.95
+preferred_terrain_tags = PackedStringArray("building", "cover")
+suppression_resistance = 0.92
+element_kind = "personnel"
+element_count = 6
+health_per_element = 12.0
+armor_profile = {
+"front": 0.0,
+"rear": 0.0,
+"side": 0.0,
+"top": 0.0
+}
+weapon_loadout = [{
+"ammo_pool": 18,
+"mount_role": "self_defense",
+"priority": 55,
+"weapon_id": "ak_74m"
+}, {
+"ammo_pool": 6,
+"mount_role": "anti_armor",
+"priority": 96,
+"weapon_id": "rpg_7v_pg7vl"
+}]
+max_health = 72.0
+move_speed = 58.0
+vision_range = 300.0
+attack_range = 220.0
+damage = 48.0
+suppression_damage = 18.0
+starting_ammo = 24
+selection_radius = 14.0

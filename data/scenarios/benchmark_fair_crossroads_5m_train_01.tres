@@ -1,0 +1,72 @@
+[gd_resource type="Resource" script_class="ScenarioDefinition" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://src/sim/data/scenario_definition.gd" id="1"]
+[ext_resource type="Resource" path="res://data/maps/benchmark_fair_crossroads_5m_01.tres" id="2"]
+
+[resource]
+script = ExtResource("1")
+scenario_id = "benchmark_fair_crossroads_5m_train_01"
+display_name = "Benchmark Fair Crossroads 5m - Doctrine Train"
+seed = 20260329
+map_definition = ExtResource("2")
+objectives = PackedStringArray("Control the central crossroads")
+objective_points = {
+"crossroads_center": Vector2(384, 256)
+}
+objective_zone_cells = {
+"crossroads_center": [Vector2i(23, 15), Vector2i(24, 15), Vector2i(23, 16), Vector2i(24, 16)]
+}
+objective_capture_ticks = 50
+default_blue_doctrine_path = "res://data/doctrines/fair_crossroads_assault_train_default.tres"
+default_red_doctrine_path = "res://data/doctrines/fair_crossroads_red_hold_center_default.tres"
+unit_entries = [{
+"unit_id": "blue_inf_1",
+"team_id": "blue",
+"squad_id": "blue_alpha",
+"blueprint_id": "infantry_squad",
+"position": Vector2(120, 224)
+}, {
+"unit_id": "blue_at_1",
+"team_id": "blue",
+"squad_id": "blue_support",
+"blueprint_id": "at_team",
+"position": Vector2(120, 288)
+}, {
+"unit_id": "blue_recon_1",
+"team_id": "blue",
+"squad_id": "blue_recon",
+"blueprint_id": "scout_car",
+"position": Vector2(184, 136),
+"doctrine_path": "res://data/doctrines/fair_crossroads_recon_train_default.tres"
+}, {
+"unit_id": "blue_tank_1",
+"team_id": "blue",
+"squad_id": "blue_armor",
+"blueprint_id": "tank_section",
+"position": Vector2(184, 376)
+}, {
+"unit_id": "red_inf_1",
+"team_id": "red",
+"squad_id": "red_alpha",
+"blueprint_id": "infantry_squad",
+"position": Vector2(648, 224)
+}, {
+"unit_id": "red_at_1",
+"team_id": "red",
+"squad_id": "red_support",
+"blueprint_id": "at_team",
+"position": Vector2(648, 288)
+}, {
+"unit_id": "red_recon_1",
+"team_id": "red",
+"squad_id": "red_recon",
+"blueprint_id": "scout_car",
+"position": Vector2(584, 136),
+"doctrine_path": "res://data/doctrines/fair_crossroads_red_screen_recon_default.tres"
+}, {
+"unit_id": "red_tank_1",
+"team_id": "red",
+"squad_id": "red_armor",
+"blueprint_id": "tank_section",
+"position": Vector2(584, 376)
+}]

@@ -1,0 +1,392 @@
+{
+  "features": [
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.0904943,
+            52.1812955
+          ],
+          [
+            0.0904433,
+            52.1811508
+          ],
+          [
+            0.0903575,
+            52.1809317
+          ],
+          [
+            0.0903249,
+            52.1808189
+          ],
+          [
+            0.0902905,
+            52.1807179
+          ],
+          [
+            0.0903059,
+            52.1806441
+          ],
+          [
+            0.0903569,
+            52.1804837
+          ],
+          [
+            0.0904679,
+            52.1800228
+          ],
+          [
+            0.0904814,
+            52.1799203
+          ],
+          [
+            0.0905145,
+            52.1797488
+          ],
+          [
+            0.0904931,
+            52.1794679
+          ],
+          [
+            0.0904525,
+            52.1793838
+          ],
+          [
+            0.090378,
+            52.1792293
+          ],
+          [
+            0.0903481,
+            52.1791465
+          ],
+          [
+            0.0903056,
+            52.1790572
+          ],
+          [
+            0.0901248,
+            52.1790948
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "highway": "residential",
+        "lit": "yes",
+        "maxspeed:type": "GB:nsl_restricted",
+        "name": "Stulpfield Road",
+        "osm_id": 4159703,
+        "osm_type": "way",
+        "sidewalk": "both",
+        "source:name": "local knowledge"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.0903056,
+            52.1790572
+          ],
+          [
+            0.0904839,
+            52.1790221
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "created_by": "JOSM",
+        "highway": "residential",
+        "osm_id": 4159704,
+        "osm_type": "way"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.090378,
+            52.1792293
+          ],
+          [
+            0.0902976,
+            52.1792438
+          ],
+          [
+            0.0901255,
+            52.1792748
+          ],
+          [
+            0.0895733,
+            52.1793663
+          ],
+          [
+            0.0893136,
+            52.1794093
+          ],
+          [
+            0.0893076,
+            52.1795078
+          ],
+          [
+            0.0892762,
+            52.1795568
+          ],
+          [
+            0.0892013,
+            52.1795847
+          ],
+          [
+            0.089029,
+            52.1796038
+          ],
+          [
+            0.0890645,
+            52.1797695
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "highway": "residential",
+        "name": "Sladwell Close",
+        "osm_id": 4159706,
+        "osm_type": "way",
+        "source:name": "local knowledge"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.0893136,
+            52.1794093
+          ],
+          [
+            0.0892737,
+            52.1792861
+          ],
+          [
+            0.0892478,
+            52.1791844
+          ],
+          [
+            0.0892425,
+            52.1791295
+          ],
+          [
+            0.0892184,
+            52.1790199
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "highway": "residential",
+        "name": "Sladwell Close",
+        "osm_id": 4159709,
+        "osm_type": "way",
+        "source:name": "local knowledge"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.0904931,
+            52.1794679
+          ],
+          [
+            0.0910234,
+            52.179402
+          ],
+          [
+            0.091423,
+            52.1792843
+          ],
+          [
+            0.0916589,
+            52.1792675
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "highway": "residential",
+        "name": "Crome Ditch Close",
+        "osm_id": 4159717,
+        "osm_type": "way",
+        "source:name": "local knowledge"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.0904839,
+            52.1790221
+          ],
+          [
+            0.0915097,
+            52.1788473
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "created_by": "JOSM",
+        "highway": "footway",
+        "osm_id": 4159720,
+        "osm_type": "way"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.0834961,
+            52.1786324
+          ],
+          [
+            0.0872244,
+            52.1784618
+          ],
+          [
+            0.0883163,
+            52.1783479
+          ],
+          [
+            0.0900329,
+            52.1781155
+          ],
+          [
+            0.0905122,
+            52.1780191
+          ],
+          [
+            0.0909112,
+            52.1779397
+          ],
+          [
+            0.0909356,
+            52.1779335
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "designation": "public_footpath",
+        "foot": "designated",
+        "highway": "track",
+        "osm_id": 38007956,
+        "osm_type": "way",
+        "prow_ref": "Grantchester FP 5",
+        "source:prow_ref": "cambridgeshire_county_council_prow_gis_data"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.0895733,
+            52.1793663
+          ],
+          [
+            0.0896365,
+            52.1793773
+          ],
+          [
+            0.0903405,
+            52.1793464
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "highway": "footway",
+        "osm_id": 1143906119,
+        "osm_type": "way"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.0916374,
+            52.1792188
+          ],
+          [
+            0.0915492,
+            52.179228
+          ],
+          [
+            0.0904525,
+            52.1793838
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "highway": "footway",
+        "osm_id": 1143906125,
+        "osm_type": "way"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.0902235,
+            52.1799477
+          ],
+          [
+            0.0903891,
+            52.1798908
+          ],
+          [
+            0.0904226,
+            52.1797017
+          ],
+          [
+            0.0904039,
+            52.1794977
+          ],
+          [
+            0.0903405,
+            52.1793464
+          ],
+          [
+            0.0902976,
+            52.1792438
+          ],
+          [
+            0.0902671,
+            52.1792288
+          ],
+          [
+            0.0892737,
+            52.1792861
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "highway": "footway",
+        "osm_id": 1143906126,
+        "osm_type": "way"
+      },
+      "type": "Feature"
+    }
+  ],
+  "type": "FeatureCollection"
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": "real_map_import_manifest/v1",
+  "map_id": "real_map_crossroads_01",
+  "display_name": "Real Map Crossroads 01",
+  "coordinate_space": "local_meters",
+  "input_paths": {
+    "roads": "res://data/frozen_inputs/real_map_crossroads_01/roads.geojson",
+    "buildings": "res://data/frozen_inputs/real_map_crossroads_01/buildings.geojson",
+    "elevation": "res://data/frozen_inputs/real_map_crossroads_01/elevation_grid.json"
+  },
+  "elevation_rules": {
+    "hill_threshold_meters": 8.0
+  },
+  "meters_per_cell": 20.0,
+  "render_cell_size": 64,
+  "bounds_meters": {
+    "min_x": 0.0,
+    "min_y": 0.0,
+    "max_x": 320.0,
+    "max_y": 240.0
+  },
+  "anchor_rules": {
+    "road_intersections": true,
+    "buildings": true,
+    "map_center": true
+  },
+  "compiled_output_path": "res://data/compiled_maps/real_map_crossroads_01.compiled.json",
+  "map_output_path": "res://data/maps/real_map_crossroads_01.tres"
+}

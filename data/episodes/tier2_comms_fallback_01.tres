@@ -1,0 +1,39 @@
+[gd_resource type="Resource" script_class="EpisodeSpec" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://src/sim/data/episode_spec.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+episode_id = "tier2_comms_fallback_01"
+display_name = "Tier 2 - Comms Fallback Hold"
+description = "Exercise doctrine behavior when a key unit starts the episode cut off from command."
+curriculum_tier = 2
+showcase = false
+scenario_path = "res://data/scenarios/village_assault_01.tres"
+seed = 42
+time_limit_ticks = 24
+task_tags = PackedStringArray("fallback_under_comms_loss")
+allowed_control_mode = "both"
+starting_doctrine_policy = {
+"mode": "scenario_defaults"
+}
+initial_unit_overrides = {
+"blue_inf_1": {
+"communication_state": "lost"
+}
+}
+victory_conditions = [{
+"count": 1,
+"event_type": "command_started",
+"label": "Fallback rule starts a command",
+"type": "event_count_at_least"
+}, {
+"label": "Blue force survives the comms-loss window",
+"ratio": 0.5,
+"team_id": "blue",
+"type": "friendly_alive_ratio_at_least"
+}]
+score_weights = {}
+baseline_command_operations = []
+baseline_doctrine_assignments = {}
+briefing_lines = PackedStringArray("Blue infantry starts with lost communications.", "Let doctrine fallback behavior carry the episode.")

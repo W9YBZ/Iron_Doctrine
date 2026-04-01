@@ -1,0 +1,8 @@
+.godot/
+*.import
+__pycache__/
+*.pyc
+.logs/
+.tmp/
+.godot_headless_verify*.log
+系统设计文档*.md

@@ -1,0 +1,37 @@
+[gd_resource type="Resource" script_class="DoctrineAsset" load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://src/sim/doctrine/doctrine_asset.gd" id="1"]
+[ext_resource type="Script" path="res://src/sim/doctrine/doctrine_rule.gd" id="2"]
+
+[sub_resource type="Resource" id="1"]
+script = ExtResource("2")
+rule_id = "red_pressure_recon_disengage"
+description = "Disengage after drawing blue attention."
+priority = 82
+condition_key = "enemy_visible"
+condition_params = {}
+action_key = "withdraw_short"
+action_params = {
+"distance": 128.0
+}
+
+[sub_resource type="Resource" id="2"]
+script = ExtResource("2")
+rule_id = "red_pressure_recon_probe_north"
+description = "Contest the north approach to light up blue movement."
+priority = 60
+condition_key = "idle"
+condition_params = {}
+action_key = "occupy_objective"
+action_params = {
+"objective": "north_approach"
+}
+
+[resource]
+script = ExtResource("1")
+doctrine_id = "fair_crossroads_red_pressure_recon"
+display_name = "Fair Crossroads Red Pressure Recon"
+description = "A fixed recon baseline that contests the north approach and keeps blue spotted."
+default_stance = "aggressive"
+fallback_mode = "hold"
+rules = [SubResource("1"), SubResource("2")]

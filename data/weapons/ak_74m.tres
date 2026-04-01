@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="WeaponBlueprint" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://src/sim/data/weapon_blueprint.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+weapon_id = "ak_74m"
+display_name = "AK-74M"
+weapon_class = "assault_rifle"
+effective_range = 260.0
+damage = 9.0
+suppression_damage = 9.0
+penetration_mm = 8.0
+reload_time_sec = 1.4
+aim_time_sec = 0.8
+dispersion = 1.75
+ammo_per_shot = 1
+burst_size = 1
+shell_trajectory = "direct"
+preferred_target_type = "general"
+supply_weight = 0.1
+direct_shot_range = 260.0
+magazine_size = 30

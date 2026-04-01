@@ -1,0 +1,50 @@
+[gd_resource type="Resource" script_class="EpisodeSpec" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://src/sim/data/episode_spec.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+episode_id = "tier1_recon_probe_01"
+display_name = "Tier 1 - Recon Probe"
+description = "Push a recon element forward, establish contact, and survive the opening exchange."
+curriculum_tier = 1
+showcase = false
+scenario_path = "res://data/scenarios/village_assault_01.tres"
+seed = 42
+time_limit_ticks = 28
+task_tags = PackedStringArray("recon", "contact")
+allowed_control_mode = "both"
+starting_doctrine_policy = {
+"mode": "scenario_defaults"
+}
+initial_unit_overrides = {
+"blue_recon_1": {
+"position": {
+"x": 800.0,
+"y": 576.0
+}
+}
+}
+victory_conditions = [{
+"count": 1,
+"event_type": "enemy_spotted",
+"label": "Blue recon establishes first contact",
+"type": "event_count_at_least"
+}]
+score_weights = {}
+baseline_command_operations = [{
+"command_type": "move",
+"issuer": "benchmark_command_baseline",
+"op": "issue_command",
+"priority": 96,
+"target_position": {
+"x": 960.0,
+"y": 544.0
+},
+"unit_id": "blue_recon_1"
+}, {
+"op": "step_ticks",
+"tick_count": 18
+}]
+baseline_doctrine_assignments = {}
+briefing_lines = PackedStringArray("Start from a forward screen line and nose toward the ridge.", "The benchmark is scored on establishing first contact, not holding it forever.")

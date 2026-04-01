@@ -1,0 +1,56 @@
+[gd_resource type="Resource" script_class="EpisodeSpec" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://src/sim/data/episode_spec.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+episode_id = "tier1_occupy_warehouse_01"
+display_name = "Tier 1 - Occupy Warehouse"
+description = "Get blue infantry into the warehouse block and hold it."
+curriculum_tier = 1
+showcase = false
+scenario_path = "res://data/scenarios/crossroads_contact_01.tres"
+seed = 1337
+time_limit_ticks = 30
+task_tags = PackedStringArray("occupy_building")
+allowed_control_mode = "both"
+starting_doctrine_policy = {
+"mode": "scenario_defaults"
+}
+initial_unit_overrides = {
+"blue_inf_1": {
+"position": {
+"x": 544.0,
+"y": 480.0
+}
+},
+"red_at_1": {
+"position": {
+"x": 896.0,
+"y": 192.0
+}
+}
+}
+victory_conditions = [{
+"anchor_id": "warehouse_block",
+"label": "Blue infantry garrisons the warehouse",
+"team_id": "blue",
+"type": "friendly_garrison_anchor"
+}]
+score_weights = {}
+baseline_command_operations = [{
+"command_type": "occupy",
+"issuer": "benchmark_command_baseline",
+"op": "issue_command",
+"priority": 97,
+"target_position": {
+"x": 672.0,
+"y": 480.0
+},
+"unit_id": "blue_inf_1"
+}, {
+"op": "step_ticks",
+"tick_count": 20
+}]
+baseline_doctrine_assignments = {}
+briefing_lines = PackedStringArray("Push the infantry team from the near approach into the warehouse.", "This episode isolates building entry and garrison mechanics instead of a full assault.")

@@ -1,0 +1,41 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://src/presentation/ui/hud_controller.gd" id="1"]
+
+[node name="HUD" type="MarginContainer"]
+offset_left = 16.0
+offset_top = 16.0
+offset_right = 620.0
+offset_bottom = 220.0
+script = ExtResource("1")
+
+[node name="Panel" type="PanelContainer" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="VBox" type="VBoxContainer" parent="Panel"]
+theme_override_constants/separation = 6
+
+[node name="TitleLabel" type="Label" parent="Panel/VBox"]
+text = "Iron Doctrine"
+theme_override_font_sizes/font_size = 22
+
+[node name="StatusLabel" type="Label" parent="Panel/VBox"]
+text = "Scenario status"
+
+[node name="SelectionLabel" type="Label" parent="Panel/VBox"]
+autowrap_mode = 3
+text = "Selection"
+
+[node name="CommandLabel" type="Label" parent="Panel/VBox"]
+autowrap_mode = 3
+text = "Command"
+
+[node name="EventLabel" type="Label" parent="Panel/VBox"]
+autowrap_mode = 3
+text = "Recent event"
+
+[node name="HelpLabel" type="Label" parent="Panel/VBox"]
+autowrap_mode = 3
+text = "Help"

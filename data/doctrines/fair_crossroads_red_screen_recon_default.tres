@@ -1,0 +1,37 @@
+[gd_resource type="Resource" script_class="DoctrineAsset" load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://src/sim/doctrine/doctrine_asset.gd" id="1"]
+[ext_resource type="Script" path="res://src/sim/doctrine/doctrine_rule.gd" id="2"]
+
+[sub_resource type="Resource" id="1"]
+script = ExtResource("2")
+rule_id = "red_screen_recon_disengage"
+description = "Screen forward but stay close enough to keep blue lit while surviving."
+priority = 76
+condition_key = "enemy_visible"
+condition_params = {}
+action_key = "withdraw_short"
+action_params = {
+"distance": 96.0
+}
+
+[sub_resource type="Resource" id="2"]
+script = ExtResource("2")
+rule_id = "red_screen_recon_probe_south"
+description = "Probe the south approach to watch the lower lane into the crossroads."
+priority = 72
+condition_key = "idle"
+condition_params = {}
+action_key = "occupy_objective"
+action_params = {
+"objective": "south_approach"
+}
+
+[resource]
+script = ExtResource("1")
+doctrine_id = "fair_crossroads_red_screen_recon_default"
+display_name = "Fair Crossroads Red Screen Recon"
+description = "A red recon baseline that screens the south approach and helps deny safe blue entry."
+default_stance = "aggressive"
+fallback_mode = "hold"
+rules = [SubResource("1"), SubResource("2")]

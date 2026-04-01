@@ -1,0 +1,372 @@
+{
+  "cell_size": 64,
+  "display_name": "Real Map Crossroads 01",
+  "feature_metadata": {
+    "11:10": {
+      "building": "industrial",
+      "center_x_meters": 252.0,
+      "center_y_meters": 172.0,
+      "label": "Warehouse Block",
+      "source_id": "Warehouse Block"
+    },
+    "11:11": {
+      "building": "industrial",
+      "center_x_meters": 252.0,
+      "center_y_meters": 172.0,
+      "label": "Warehouse Block",
+      "source_id": "Warehouse Block"
+    },
+    "11:7": {
+      "building": "industrial",
+      "center_x_meters": 252.0,
+      "center_y_meters": 172.0,
+      "label": "Warehouse Block",
+      "source_id": "Warehouse Block"
+    },
+    "11:8": {
+      "building": "industrial",
+      "center_x_meters": 252.0,
+      "center_y_meters": 172.0,
+      "label": "Warehouse Block",
+      "source_id": "Warehouse Block"
+    },
+    "11:9": {
+      "building": "industrial",
+      "center_x_meters": 252.0,
+      "center_y_meters": 172.0,
+      "label": "Warehouse Block",
+      "source_id": "Warehouse Block"
+    },
+    "12:10": {
+      "building": "industrial",
+      "center_x_meters": 252.0,
+      "center_y_meters": 172.0,
+      "label": "Warehouse Block",
+      "source_id": "Warehouse Block"
+    },
+    "12:7": {
+      "building": "industrial",
+      "center_x_meters": 252.0,
+      "center_y_meters": 172.0,
+      "label": "Warehouse Block",
+      "source_id": "Warehouse Block"
+    },
+    "12:8": {
+      "building": "industrial",
+      "center_x_meters": 252.0,
+      "center_y_meters": 172.0,
+      "label": "Warehouse Block",
+      "source_id": "Warehouse Block"
+    },
+    "12:9": {
+      "building": "industrial",
+      "center_x_meters": 252.0,
+      "center_y_meters": 172.0,
+      "label": "Warehouse Block",
+      "source_id": "Warehouse Block"
+    },
+    "13:10": {
+      "building": "industrial",
+      "center_x_meters": 252.0,
+      "center_y_meters": 172.0,
+      "label": "Warehouse Block",
+      "source_id": "Warehouse Block"
+    },
+    "13:7": {
+      "building": "industrial",
+      "center_x_meters": 252.0,
+      "center_y_meters": 172.0,
+      "label": "Warehouse Block",
+      "source_id": "Warehouse Block"
+    },
+    "13:8": {
+      "building": "industrial",
+      "center_x_meters": 252.0,
+      "center_y_meters": 172.0,
+      "label": "Warehouse Block",
+      "source_id": "Warehouse Block"
+    },
+    "13:9": {
+      "building": "industrial",
+      "center_x_meters": 252.0,
+      "center_y_meters": 172.0,
+      "label": "Warehouse Block",
+      "source_id": "Warehouse Block"
+    },
+    "14:10": {
+      "building": "industrial",
+      "center_x_meters": 252.0,
+      "center_y_meters": 172.0,
+      "label": "Warehouse Block",
+      "source_id": "Warehouse Block"
+    },
+    "14:11": {
+      "building": "industrial",
+      "center_x_meters": 252.0,
+      "center_y_meters": 172.0,
+      "label": "Warehouse Block",
+      "source_id": "Warehouse Block"
+    },
+    "14:7": {
+      "building": "industrial",
+      "center_x_meters": 252.0,
+      "center_y_meters": 172.0,
+      "label": "Warehouse Block",
+      "source_id": "Warehouse Block"
+    },
+    "14:8": {
+      "building": "industrial",
+      "center_x_meters": 252.0,
+      "center_y_meters": 172.0,
+      "label": "Warehouse Block",
+      "source_id": "Warehouse Block"
+    },
+    "14:9": {
+      "building": "industrial",
+      "center_x_meters": 252.0,
+      "center_y_meters": 172.0,
+      "label": "Warehouse Block",
+      "source_id": "Warehouse Block"
+    },
+    "15:10": {
+      "building": "industrial",
+      "center_x_meters": 252.0,
+      "center_y_meters": 172.0,
+      "label": "Warehouse Block",
+      "source_id": "Warehouse Block"
+    },
+    "15:11": {
+      "building": "industrial",
+      "center_x_meters": 252.0,
+      "center_y_meters": 172.0,
+      "label": "Warehouse Block",
+      "source_id": "Warehouse Block"
+    },
+    "15:7": {
+      "building": "industrial",
+      "center_x_meters": 252.0,
+      "center_y_meters": 172.0,
+      "label": "Warehouse Block",
+      "source_id": "Warehouse Block"
+    },
+    "4:3": {
+      "building": "house",
+      "center_x_meters": 104.0,
+      "center_y_meters": 84.0,
+      "label": "Crossroads House",
+      "source_id": "Crossroads House"
+    },
+    "4:4": {
+      "building": "house",
+      "center_x_meters": 104.0,
+      "center_y_meters": 84.0,
+      "label": "Crossroads House",
+      "source_id": "Crossroads House"
+    },
+    "4:5": {
+      "building": "house",
+      "center_x_meters": 104.0,
+      "center_y_meters": 84.0,
+      "label": "Crossroads House",
+      "source_id": "Crossroads House"
+    },
+    "4:6": {
+      "building": "house",
+      "center_x_meters": 104.0,
+      "center_y_meters": 84.0,
+      "label": "Crossroads House",
+      "source_id": "Crossroads House"
+    },
+    "5:3": {
+      "building": "house",
+      "center_x_meters": 104.0,
+      "center_y_meters": 84.0,
+      "label": "Crossroads House",
+      "source_id": "Crossroads House"
+    },
+    "5:4": {
+      "building": "house",
+      "center_x_meters": 104.0,
+      "center_y_meters": 84.0,
+      "label": "Crossroads House",
+      "source_id": "Crossroads House"
+    },
+    "5:5": {
+      "building": "house",
+      "center_x_meters": 104.0,
+      "center_y_meters": 84.0,
+      "label": "Crossroads House",
+      "source_id": "Crossroads House"
+    },
+    "6:3": {
+      "building": "house",
+      "center_x_meters": 104.0,
+      "center_y_meters": 84.0,
+      "label": "Crossroads House",
+      "source_id": "Crossroads House"
+    },
+    "6:4": {
+      "building": "house",
+      "center_x_meters": 104.0,
+      "center_y_meters": 84.0,
+      "label": "Crossroads House",
+      "source_id": "Crossroads House"
+    },
+    "6:5": {
+      "building": "house",
+      "center_x_meters": 104.0,
+      "center_y_meters": 84.0,
+      "label": "Crossroads House",
+      "source_id": "Crossroads House"
+    },
+    "6:6": {
+      "building": "house",
+      "center_x_meters": 104.0,
+      "center_y_meters": 84.0,
+      "label": "Crossroads House",
+      "source_id": "Crossroads House"
+    },
+    "7:3": {
+      "building": "house",
+      "center_x_meters": 104.0,
+      "center_y_meters": 84.0,
+      "label": "Crossroads House",
+      "source_id": "Crossroads House"
+    },
+    "7:5": {
+      "building": "house",
+      "center_x_meters": 104.0,
+      "center_y_meters": 84.0,
+      "label": "Crossroads House",
+      "source_id": "Crossroads House"
+    },
+    "7:6": {
+      "building": "house",
+      "center_x_meters": 104.0,
+      "center_y_meters": 84.0,
+      "label": "Crossroads House",
+      "source_id": "Crossroads House"
+    }
+  },
+  "feature_rows": [
+    "................",
+    "................",
+    "................",
+    "....bbbb........",
+    "....bbb.........",
+    "....bbbb........",
+    "....b.bb........",
+    "...........bbbbb",
+    "...........bbbb.",
+    "...........bbbb.",
+    "...........bbbbb",
+    "...........b..bb"
+  ],
+  "ground_rows": [
+    "........r.......",
+    "........r.......",
+    ".hhh....r.......",
+    ".hhh....r.......",
+    "rrrr...rrrrrrrrr",
+    "........r...r...",
+    "........r...r...",
+    "........r.......",
+    "........r.......",
+    "........r.......",
+    "........r.......",
+    "........r...r..."
+  ],
+  "map_id": "real_map_crossroads_01",
+  "map_size": {
+    "x": 16,
+    "y": 12
+  },
+  "meters_per_cell": 20.0,
+  "named_anchors": {
+    "building_crossroads_house": {
+      "x": 352.0,
+      "y": 288.0
+    },
+    "building_warehouse_block": {
+      "x": 800.0,
+      "y": 544.0
+    },
+    "map_center": {
+      "x": 544.0,
+      "y": 416.0
+    },
+    "road_junction_01": {
+      "x": 544.0,
+      "y": 288.0
+    },
+    "road_junction_02": {
+      "x": 800.0,
+      "y": 288.0
+    }
+  },
+  "schema_version": "iron_doctrine_compiled_map/v1",
+  "source_metadata": {
+    "anchor_metadata": {
+      "building_crossroads_house": {
+        "building": "house",
+        "cell": {
+          "x": 5,
+          "y": 4
+        },
+        "kind": "building_center",
+        "label": "Crossroads House"
+      },
+      "building_warehouse_block": {
+        "building": "industrial",
+        "cell": {
+          "x": 12,
+          "y": 8
+        },
+        "kind": "building_center",
+        "label": "Warehouse Block"
+      },
+      "map_center": {
+        "cell": {
+          "x": 8,
+          "y": 6
+        },
+        "kind": "map_center"
+      },
+      "road_junction_01": {
+        "cell": {
+          "x": 8,
+          "y": 4
+        },
+        "kind": "road_intersection"
+      },
+      "road_junction_02": {
+        "cell": {
+          "x": 12,
+          "y": 4
+        },
+        "kind": "road_intersection"
+      }
+    },
+    "bounds_meters": {
+      "max_x": 320.0,
+      "max_y": 240.0,
+      "min_x": 0.0,
+      "min_y": 0.0
+    },
+    "buildings_input": "data/frozen_inputs/real_map_crossroads_01/buildings.geojson",
+    "coordinate_space": "local_meters",
+    "elevation": {
+      "cell_size_meters": 20.0,
+      "hill_cell_count": 9,
+      "hill_threshold_meters": 8.0,
+      "max_elevation_meters": 16.0,
+      "min_elevation_meters": 0.0,
+      "sample_count": 192,
+      "schema_version": "real_map_elevation_grid/v1"
+    },
+    "elevation_input": "data/frozen_inputs/real_map_crossroads_01/elevation_grid.json",
+    "manifest_schema_version": "real_map_import_manifest/v1",
+    "roads_input": "data/frozen_inputs/real_map_crossroads_01/roads.geojson",
+    "source_kind": "frozen_real_map_import"
+  }
+}

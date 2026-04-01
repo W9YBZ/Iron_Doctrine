@@ -1,0 +1,57 @@
+[gd_resource type="Resource" script_class="UnitBlueprint" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://src/sim/data/unit_blueprint.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+blueprint_id = "tank_section"
+display_name = "Tank Section"
+role = "armor"
+mobility_class = "tracked"
+can_garrison = false
+visibility_signature = 1.15
+preferred_terrain_tags = PackedStringArray("road", "open")
+suppression_resistance = 1.45
+element_kind = "vehicle"
+element_count = 1
+health_per_element = 180.0
+armor_profile = {
+"front": 420.0,
+"rear": 120.0,
+"side": 260.0,
+"top": 60.0
+}
+weapon_loadout = [{
+"ammo_pool": 14,
+"mount_role": "main_gun_ap",
+"priority": 96,
+"weapon_id": "t72_125mm_ap_mango"
+}, {
+"ammo_pool": 6,
+"mount_role": "main_gun_heat",
+"priority": 92,
+"weapon_id": "t72_125mm_heat"
+}, {
+"ammo_pool": 8,
+"mount_role": "main_gun_he",
+"priority": 86,
+"weapon_id": "t72_125mm_he"
+}, {
+"ammo_pool": 18,
+"mount_role": "coax",
+"priority": 58,
+"weapon_id": "pkt_762"
+}, {
+"ammo_pool": 6,
+"mount_role": "roof_hmg",
+"priority": 50,
+"weapon_id": "kord_hmg"
+}]
+max_health = 180.0
+move_speed = 86.0
+vision_range = 380.0
+attack_range = 520.0
+damage = 52.0
+suppression_damage = 36.0
+starting_ammo = 52
+selection_radius = 20.0

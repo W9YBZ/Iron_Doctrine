@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="WeaponBlueprint" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://src/sim/data/weapon_blueprint.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+weapon_id = "t72_125mm_heat"
+display_name = "125mm HEAT"
+weapon_class = "tank_gun_heat"
+effective_range = 500.0
+damage = 42.0
+suppression_damage = 22.0
+penetration_mm = 420.0
+reload_time_sec = 7.0
+aim_time_sec = 2.5
+dispersion = 1.15
+ammo_per_shot = 1
+burst_size = 1
+shell_trajectory = "direct"
+preferred_target_type = "armor"
+supply_weight = 20.0
+direct_shot_range = 500.0

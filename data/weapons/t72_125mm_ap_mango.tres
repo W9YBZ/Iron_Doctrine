@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="WeaponBlueprint" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://src/sim/data/weapon_blueprint.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+weapon_id = "t72_125mm_ap_mango"
+display_name = "125mm AP Mango"
+weapon_class = "tank_gun_ap"
+effective_range = 520.0
+damage = 52.0
+suppression_damage = 14.0
+penetration_mm = 480.0
+reload_time_sec = 7.5
+aim_time_sec = 2.6
+dispersion = 1.0
+ammo_per_shot = 1
+burst_size = 1
+shell_trajectory = "direct"
+preferred_target_type = "armor"
+supply_weight = 20.0
+direct_shot_range = 520.0

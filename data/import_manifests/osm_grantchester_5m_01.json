@@ -1,0 +1,33 @@
+{
+  "schema_version": "real_map_import_manifest/v1",
+  "map_id": "osm_grantchester_5m_01",
+  "display_name": "OSM Grantchester 5m 01",
+  "coordinate_space": "lonlat",
+  "projection_origin": {
+    "lon": 0.0891,
+    "lat": 52.1789
+  },
+  "input_paths": {
+    "roads": "res://data/frozen_inputs/osm_grantchester_01/roads.geojson",
+    "buildings": "res://data/frozen_inputs/osm_grantchester_01/buildings.geojson"
+  },
+  "building_rules": {
+    "fill_mode": "center_point",
+    "separate_adjacent_buildings": true
+  },
+  "meters_per_cell": 5.0,
+  "render_cell_size": 16,
+  "bounds_meters": {
+    "min_x": -112.391,
+    "min_y": -87.924,
+    "max_x": 112.391,
+    "max_y": 87.924
+  },
+  "anchor_rules": {
+    "road_intersections": true,
+    "buildings": true,
+    "map_center": true
+  },
+  "compiled_output_path": "res://data/compiled_maps/osm_grantchester_5m_01.compiled.json",
+  "map_output_path": "res://data/maps/osm_grantchester_5m_01.tres"
+}

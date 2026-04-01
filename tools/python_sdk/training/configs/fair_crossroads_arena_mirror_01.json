@@ -1,0 +1,142 @@
+{
+	"run_id": "fair_crossroads_arena_mirror_01",
+	"episode_path": "fair_crossroads_arena_01",
+	"trainer_seed": 20260330,
+	"eval_seeds": [
+		20260329,
+		20260330
+	],
+	"track_type": "doctrine_arena",
+	"team_mode": "blue_vs_red_population",
+	"pool_sizes": {
+		"blue": 16,
+		"red": 16
+	},
+	"matches_per_candidate": 4,
+	"hall_of_fame_size": 3,
+	"constraint_max_attempts": 2000,
+	"doctrine_templates": {
+		"blue_assault": "res://data/doctrines/fair_crossroads_assault_mirror_default.tres",
+		"blue_recon": "res://data/doctrines/fair_crossroads_recon_mirror_blue_default.tres",
+		"red_assault": "res://data/doctrines/fair_crossroads_assault_mirror_default.tres",
+		"red_recon": "res://data/doctrines/fair_crossroads_recon_mirror_red_default.tres"
+	},
+	"unit_groups": {
+		"blue_assault": [
+			"blue_inf_1",
+			"blue_at_1",
+			"blue_tank_1"
+		],
+		"blue_recon": [
+			"blue_recon_1"
+		],
+		"red_assault": [
+			"red_inf_1",
+			"red_at_1",
+			"red_tank_1"
+		],
+		"red_recon": [
+			"red_recon_1"
+		]
+	},
+	"constraints": {
+		"blue": [
+			{
+				"type": "comparison",
+				"lhs": "assault.assault_advance_to_crossroads.priority",
+				"op": ">=",
+				"rhs": "assault.assault_engage_spotted_enemy.priority"
+			}
+		],
+		"red": [
+			{
+				"type": "comparison",
+				"lhs": "assault.assault_advance_to_crossroads.priority",
+				"op": ">=",
+				"rhs": "assault.assault_engage_spotted_enemy.priority"
+			}
+		]
+	},
+	"blue_search_space": {
+		"assault": {
+			"assault_pull_back_when_suppressed.condition_params.threshold": {
+				"min": 45,
+				"max": 55,
+				"step": 5
+			},
+			"assault_pull_back_when_suppressed.action_params.distance": {
+				"min": 128,
+				"max": 192,
+				"step": 32
+			},
+			"assault_engage_spotted_enemy.priority": {
+				"min": 35,
+				"max": 70,
+				"step": 5
+			},
+			"assault_advance_to_crossroads.priority": {
+				"min": 55,
+				"max": 95,
+				"step": 5
+			}
+		},
+		"recon": {
+			"recon_disengage.priority": {
+				"min": 80,
+				"max": 90,
+				"step": 5
+			},
+			"recon_disengage.action_params.distance": {
+				"min": 160,
+				"max": 224,
+				"step": 32
+			},
+			"recon_probe_flank_approach.priority": {
+				"min": 45,
+				"max": 75,
+				"step": 5
+			}
+		}
+	},
+	"red_search_space": {
+		"assault": {
+			"assault_pull_back_when_suppressed.condition_params.threshold": {
+				"min": 45,
+				"max": 55,
+				"step": 5
+			},
+			"assault_pull_back_when_suppressed.action_params.distance": {
+				"min": 128,
+				"max": 192,
+				"step": 32
+			},
+			"assault_engage_spotted_enemy.priority": {
+				"min": 35,
+				"max": 70,
+				"step": 5
+			},
+			"assault_advance_to_crossroads.priority": {
+				"min": 55,
+				"max": 95,
+				"step": 5
+			}
+		},
+		"recon": {
+			"recon_disengage.priority": {
+				"min": 80,
+				"max": 90,
+				"step": 5
+			},
+			"recon_disengage.action_params.distance": {
+				"min": 160,
+				"max": 224,
+				"step": 32
+			},
+			"recon_probe_flank_approach.priority": {
+				"min": 45,
+				"max": 75,
+				"step": 5
+			}
+		}
+	}
+}

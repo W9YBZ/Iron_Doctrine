@@ -1,0 +1,824 @@
+[gd_resource type="Resource" script_class="MapDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/sim/data/map_definition.gd" id="1_5eygc"]
+
+[resource]
+script = ExtResource("1_5eygc")
+map_id = "osm_grantchester_5m_01"
+display_name = "OSM Grantchester 5m 01"
+map_size = Vector2i(45, 36)
+cell_size = 16
+meters_per_cell = 5.0
+ground_rows = PackedStringArray(".............................................", ".............................................", ".............................................", ".............................................", ".............................................", ".............................................", ".............................................", ".............................................", ".............................................", ".............................................", ".............................................", ".............................................", ".............................................", ".............................................", ".............................................", ".............................................", ".............................................", ".............................................", ".............................................", ".............................................", "........................r..............rrr...", "........................r...........rrrr.....", "........................r..............r.....", "........................r..............r.....", "........................r..............r.....", "........................r...........rrrrr....", "........................r.......rrrrr...r....", ".........................r..rrrrr.......r....", ".........................rrrr...........rr...", ".........................r...............rrrr", ".........................r...............rr..", "........................rr...............r...", "......................rrr................r...", ".....................rr..................r...", ".....................r...................r...", ".....................r...................r...")
+feature_rows = PackedStringArray(".............................................", ".............................................", ".............................................", ".............................................", ".............................................", ".............................................", ".............................................", ".............................................", ".............................................", ".............................................", ".............................................", ".............................................", ".............................................", ".............................................", ".............................................", ".............................................", ".............................................", "........................................b....", "....................................bbbbb....", "....................bbbb.....................", "....................bbbb.....................", "....................bbbb.....................", "....................bbbb......bbbbb..........", "....................bbbb.b.........b.........", ".....................bbb.b........b..........", ".....................bbb.....................", ".....................bbb.................bb..", ".....................bbb.................bb..", ".....................bbb.....................", ".....................bbb........bb..bbbb.....", "......................bb....bbbbbbbb.........", "...................bbb....b..................", ".............................................", ".............................................", ".............................................", ".............................................")
+named_anchors = {
+"building_building_01": Vector2(584, 312),
+"building_building_03": Vector2(456, 376),
+"building_building_04": Vector2(344, 392),
+"building_building_05": Vector2(536, 488),
+"building_building_06": Vector2(568, 376),
+"building_building_08": Vector2(680, 424),
+"map_center": Vector2(360, 296),
+"road_junction_01": Vector2(344, 536),
+"road_junction_02": Vector2(360, 520),
+"road_junction_03": Vector2(360, 536),
+"road_junction_04": Vector2(392, 504),
+"road_junction_05": Vector2(392, 520),
+"road_junction_06": Vector2(408, 456),
+"road_junction_07": Vector2(408, 504),
+"road_junction_08": Vector2(456, 440),
+"road_junction_09": Vector2(456, 456),
+"road_junction_10": Vector2(520, 424),
+"road_junction_11": Vector2(520, 440),
+"road_junction_12": Vector2(584, 408),
+"road_junction_13": Vector2(584, 424),
+"road_junction_14": Vector2(632, 328),
+"road_junction_15": Vector2(632, 344),
+"road_junction_16": Vector2(632, 408),
+"road_junction_17": Vector2(648, 408),
+"road_junction_18": Vector2(648, 456),
+"road_junction_19": Vector2(664, 456),
+"road_junction_20": Vector2(664, 472),
+"road_junction_21": Vector2(664, 488),
+"road_junction_22": Vector2(680, 472),
+"road_junction_23": Vector2(680, 488)
+}
+feature_metadata = {
+"19:31": {
+"building": "yes",
+"center_x_meters": -6.994,
+"center_y_meters": 33.447,
+"label": "Building 04",
+"source_id": "building_04"
+},
+"20:19": {
+"building": "yes",
+"center_x_meters": -6.994,
+"center_y_meters": 33.447,
+"label": "Building 04",
+"source_id": "building_04"
+},
+"20:20": {
+"building": "yes",
+"center_x_meters": -6.994,
+"center_y_meters": 33.447,
+"label": "Building 04",
+"source_id": "building_04"
+},
+"20:21": {
+"building": "yes",
+"center_x_meters": -6.994,
+"center_y_meters": 33.447,
+"label": "Building 04",
+"source_id": "building_04"
+},
+"20:22": {
+"building": "yes",
+"center_x_meters": -6.994,
+"center_y_meters": 33.447,
+"label": "Building 04",
+"source_id": "building_04"
+},
+"20:23": {
+"building": "yes",
+"center_x_meters": -6.994,
+"center_y_meters": 33.447,
+"label": "Building 04",
+"source_id": "building_04"
+},
+"20:31": {
+"building": "yes",
+"center_x_meters": -6.994,
+"center_y_meters": 33.447,
+"label": "Building 04",
+"source_id": "building_04"
+},
+"21:19": {
+"building": "yes",
+"center_x_meters": -6.994,
+"center_y_meters": 33.447,
+"label": "Building 04",
+"source_id": "building_04"
+},
+"21:20": {
+"building": "yes",
+"center_x_meters": -6.994,
+"center_y_meters": 33.447,
+"label": "Building 04",
+"source_id": "building_04"
+},
+"21:21": {
+"building": "yes",
+"center_x_meters": -6.994,
+"center_y_meters": 33.447,
+"label": "Building 04",
+"source_id": "building_04"
+},
+"21:22": {
+"building": "yes",
+"center_x_meters": -6.994,
+"center_y_meters": 33.447,
+"label": "Building 04",
+"source_id": "building_04"
+},
+"21:23": {
+"building": "yes",
+"center_x_meters": -6.994,
+"center_y_meters": 33.447,
+"label": "Building 04",
+"source_id": "building_04"
+},
+"21:24": {
+"building": "yes",
+"center_x_meters": -6.994,
+"center_y_meters": 33.447,
+"label": "Building 04",
+"source_id": "building_04"
+},
+"21:25": {
+"building": "yes",
+"center_x_meters": -6.994,
+"center_y_meters": 33.447,
+"label": "Building 04",
+"source_id": "building_04"
+},
+"21:26": {
+"building": "yes",
+"center_x_meters": -6.994,
+"center_y_meters": 33.447,
+"label": "Building 04",
+"source_id": "building_04"
+},
+"21:27": {
+"building": "yes",
+"center_x_meters": -6.994,
+"center_y_meters": 33.447,
+"label": "Building 04",
+"source_id": "building_04"
+},
+"21:28": {
+"building": "yes",
+"center_x_meters": -6.994,
+"center_y_meters": 33.447,
+"label": "Building 04",
+"source_id": "building_04"
+},
+"21:29": {
+"building": "yes",
+"center_x_meters": -6.994,
+"center_y_meters": 33.447,
+"label": "Building 04",
+"source_id": "building_04"
+},
+"21:31": {
+"building": "yes",
+"center_x_meters": -6.994,
+"center_y_meters": 33.447,
+"label": "Building 04",
+"source_id": "building_04"
+},
+"22:19": {
+"building": "yes",
+"center_x_meters": -6.994,
+"center_y_meters": 33.447,
+"label": "Building 04",
+"source_id": "building_04"
+},
+"22:20": {
+"building": "yes",
+"center_x_meters": -6.994,
+"center_y_meters": 33.447,
+"label": "Building 04",
+"source_id": "building_04"
+},
+"22:21": {
+"building": "yes",
+"center_x_meters": -6.994,
+"center_y_meters": 33.447,
+"label": "Building 04",
+"source_id": "building_04"
+},
+"22:22": {
+"building": "yes",
+"center_x_meters": -6.994,
+"center_y_meters": 33.447,
+"label": "Building 04",
+"source_id": "building_04"
+},
+"22:23": {
+"building": "yes",
+"center_x_meters": -6.994,
+"center_y_meters": 33.447,
+"label": "Building 04",
+"source_id": "building_04"
+},
+"22:24": {
+"building": "yes",
+"center_x_meters": -6.994,
+"center_y_meters": 33.447,
+"label": "Building 04",
+"source_id": "building_04"
+},
+"22:25": {
+"building": "yes",
+"center_x_meters": -6.994,
+"center_y_meters": 33.447,
+"label": "Building 04",
+"source_id": "building_04"
+},
+"22:26": {
+"building": "yes",
+"center_x_meters": -6.994,
+"center_y_meters": 33.447,
+"label": "Building 04",
+"source_id": "building_04"
+},
+"22:27": {
+"building": "yes",
+"center_x_meters": -6.994,
+"center_y_meters": 33.447,
+"label": "Building 04",
+"source_id": "building_04"
+},
+"22:28": {
+"building": "yes",
+"center_x_meters": -6.994,
+"center_y_meters": 33.447,
+"label": "Building 04",
+"source_id": "building_04"
+},
+"22:29": {
+"building": "yes",
+"center_x_meters": -6.994,
+"center_y_meters": 33.447,
+"label": "Building 04",
+"source_id": "building_04"
+},
+"22:30": {
+"building": "yes",
+"center_x_meters": -6.994,
+"center_y_meters": 33.447,
+"label": "Building 04",
+"source_id": "building_04"
+},
+"23:19": {
+"building": "yes",
+"center_x_meters": -6.994,
+"center_y_meters": 33.447,
+"label": "Building 04",
+"source_id": "building_04"
+},
+"23:20": {
+"building": "yes",
+"center_x_meters": -6.994,
+"center_y_meters": 33.447,
+"label": "Building 04",
+"source_id": "building_04"
+},
+"23:21": {
+"building": "yes",
+"center_x_meters": -6.994,
+"center_y_meters": 33.447,
+"label": "Building 04",
+"source_id": "building_04"
+},
+"23:22": {
+"building": "yes",
+"center_x_meters": -6.994,
+"center_y_meters": 33.447,
+"label": "Building 04",
+"source_id": "building_04"
+},
+"23:23": {
+"building": "yes",
+"center_x_meters": -6.994,
+"center_y_meters": 33.447,
+"label": "Building 04",
+"source_id": "building_04"
+},
+"23:24": {
+"building": "yes",
+"center_x_meters": -6.994,
+"center_y_meters": 33.447,
+"label": "Building 04",
+"source_id": "building_04"
+},
+"23:25": {
+"building": "yes",
+"center_x_meters": -6.994,
+"center_y_meters": 33.447,
+"label": "Building 04",
+"source_id": "building_04"
+},
+"23:26": {
+"building": "yes",
+"center_x_meters": -6.994,
+"center_y_meters": 33.447,
+"label": "Building 04",
+"source_id": "building_04"
+},
+"23:27": {
+"building": "yes",
+"center_x_meters": -6.994,
+"center_y_meters": 33.447,
+"label": "Building 04",
+"source_id": "building_04"
+},
+"23:28": {
+"building": "yes",
+"center_x_meters": -6.994,
+"center_y_meters": 33.447,
+"label": "Building 04",
+"source_id": "building_04"
+},
+"23:29": {
+"building": "yes",
+"center_x_meters": -6.994,
+"center_y_meters": 33.447,
+"label": "Building 04",
+"source_id": "building_04"
+},
+"23:30": {
+"building": "yes",
+"center_x_meters": -6.994,
+"center_y_meters": 33.447,
+"label": "Building 04",
+"source_id": "building_04"
+},
+"25:23": {
+"building": "yes",
+"center_x_meters": 32.577,
+"center_y_meters": 30.043,
+"label": "Building 03",
+"source_id": "building_03"
+},
+"25:24": {
+"building": "yes",
+"center_x_meters": 32.577,
+"center_y_meters": 30.043,
+"label": "Building 03",
+"source_id": "building_03"
+},
+"26:31": {
+"building": "yes",
+"center_x_meters": 52.934,
+"center_y_meters": 63.754,
+"label": "Building 05",
+"source_id": "building_05"
+},
+"28:30": {
+"building": "yes",
+"center_x_meters": 52.934,
+"center_y_meters": 63.754,
+"label": "Building 05",
+"source_id": "building_05"
+},
+"29:30": {
+"building": "yes",
+"center_x_meters": 52.934,
+"center_y_meters": 63.754,
+"label": "Building 05",
+"source_id": "building_05"
+},
+"30:22": {
+"building": "yes",
+"center_x_meters": 32.577,
+"center_y_meters": 30.043,
+"label": "Building 03",
+"source_id": "building_03"
+},
+"30:30": {
+"building": "yes",
+"center_x_meters": 52.934,
+"center_y_meters": 63.754,
+"label": "Building 05",
+"source_id": "building_05"
+},
+"31:22": {
+"building": "yes",
+"center_x_meters": 32.577,
+"center_y_meters": 30.043,
+"label": "Building 03",
+"source_id": "building_03"
+},
+"31:30": {
+"building": "yes",
+"center_x_meters": 52.934,
+"center_y_meters": 63.754,
+"label": "Building 05",
+"source_id": "building_05"
+},
+"32:22": {
+"building": "yes",
+"center_x_meters": 32.577,
+"center_y_meters": 30.043,
+"label": "Building 03",
+"source_id": "building_03"
+},
+"32:29": {
+"building": "yes",
+"center_x_meters": 52.934,
+"center_y_meters": 63.754,
+"label": "Building 05",
+"source_id": "building_05"
+},
+"32:30": {
+"building": "yes",
+"center_x_meters": 52.934,
+"center_y_meters": 63.754,
+"label": "Building 05",
+"source_id": "building_05"
+},
+"33:22": {
+"building": "yes",
+"center_x_meters": 32.577,
+"center_y_meters": 30.043,
+"label": "Building 03",
+"source_id": "building_03"
+},
+"33:29": {
+"building": "yes",
+"center_x_meters": 52.934,
+"center_y_meters": 63.754,
+"label": "Building 05",
+"source_id": "building_05"
+},
+"33:30": {
+"building": "yes",
+"center_x_meters": 52.934,
+"center_y_meters": 63.754,
+"label": "Building 05",
+"source_id": "building_05"
+},
+"34:22": {
+"building": "yes",
+"center_x_meters": 32.577,
+"center_y_meters": 30.043,
+"label": "Building 03",
+"source_id": "building_03"
+},
+"34:24": {
+"building": "garage",
+"center_x_meters": 62.986,
+"center_y_meters": 29.785,
+"label": "Building 06",
+"source_id": "building_06"
+},
+"34:30": {
+"building": "yes",
+"center_x_meters": 52.934,
+"center_y_meters": 63.754,
+"label": "Building 05",
+"source_id": "building_05"
+},
+"35:23": {
+"building": "garage",
+"center_x_meters": 62.986,
+"center_y_meters": 29.785,
+"label": "Building 06",
+"source_id": "building_06"
+},
+"35:30": {
+"building": "yes",
+"center_x_meters": 52.934,
+"center_y_meters": 63.754,
+"label": "Building 05",
+"source_id": "building_05"
+},
+"36:18": {
+"building": "yes",
+"center_x_meters": 72.003,
+"center_y_meters": 7.668,
+"label": "Building 01",
+"source_id": "building_01"
+},
+"36:29": {
+"building": "yes",
+"center_x_meters": 52.934,
+"center_y_meters": 63.754,
+"label": "Building 05",
+"source_id": "building_05"
+},
+"37:18": {
+"building": "yes",
+"center_x_meters": 72.003,
+"center_y_meters": 7.668,
+"label": "Building 01",
+"source_id": "building_01"
+},
+"37:29": {
+"building": "yes",
+"center_x_meters": 52.934,
+"center_y_meters": 63.754,
+"label": "Building 05",
+"source_id": "building_05"
+},
+"38:18": {
+"building": "yes",
+"center_x_meters": 72.003,
+"center_y_meters": 7.668,
+"label": "Building 01",
+"source_id": "building_01"
+},
+"38:29": {
+"building": "yes",
+"center_x_meters": 52.934,
+"center_y_meters": 63.754,
+"label": "Building 05",
+"source_id": "building_05"
+},
+"39:18": {
+"building": "yes",
+"center_x_meters": 72.003,
+"center_y_meters": 7.668,
+"label": "Building 01",
+"source_id": "building_01"
+},
+"39:29": {
+"building": "yes",
+"center_x_meters": 52.934,
+"center_y_meters": 63.754,
+"label": "Building 05",
+"source_id": "building_05"
+},
+"40:17": {
+"building": "yes",
+"center_x_meters": 72.003,
+"center_y_meters": 7.668,
+"label": "Building 01",
+"source_id": "building_01"
+},
+"40:18": {
+"building": "yes",
+"center_x_meters": 72.003,
+"center_y_meters": 7.668,
+"label": "Building 01",
+"source_id": "building_01"
+},
+"41:26": {
+"building": "house",
+"center_x_meters": 98.74,
+"center_y_meters": 46.369,
+"label": "Building 08",
+"source_id": "building_08"
+},
+"41:27": {
+"building": "house",
+"center_x_meters": 98.74,
+"center_y_meters": 46.369,
+"label": "Building 08",
+"source_id": "building_08"
+},
+"42:26": {
+"building": "house",
+"center_x_meters": 98.74,
+"center_y_meters": 46.369,
+"label": "Building 08",
+"source_id": "building_08"
+},
+"42:27": {
+"building": "house",
+"center_x_meters": 98.74,
+"center_y_meters": 46.369,
+"label": "Building 08",
+"source_id": "building_08"
+}
+}
+source_metadata = {
+"anchor_metadata": {
+"building_building_01": {
+"building": "yes",
+"cell": {
+"x": 36.0,
+"y": 19.0
+},
+"kind": "building_center",
+"label": "Building 01"
+},
+"building_building_03": {
+"building": "yes",
+"cell": {
+"x": 28.0,
+"y": 23.0
+},
+"kind": "building_center",
+"label": "Building 03"
+},
+"building_building_04": {
+"building": "yes",
+"cell": {
+"x": 21.0,
+"y": 24.0
+},
+"kind": "building_center",
+"label": "Building 04"
+},
+"building_building_05": {
+"building": "yes",
+"cell": {
+"x": 33.0,
+"y": 30.0
+},
+"kind": "building_center",
+"label": "Building 05"
+},
+"building_building_06": {
+"building": "garage",
+"cell": {
+"x": 35.0,
+"y": 23.0
+},
+"kind": "building_center",
+"label": "Building 06"
+},
+"building_building_08": {
+"building": "house",
+"cell": {
+"x": 42.0,
+"y": 26.0
+},
+"kind": "building_center",
+"label": "Building 08"
+},
+"map_center": {
+"cell": {
+"x": 22.0,
+"y": 18.0
+},
+"kind": "map_center"
+},
+"road_junction_01": {
+"cell": {
+"x": 21.0,
+"y": 33.0
+},
+"kind": "road_intersection"
+},
+"road_junction_02": {
+"cell": {
+"x": 22.0,
+"y": 32.0
+},
+"kind": "road_intersection"
+},
+"road_junction_03": {
+"cell": {
+"x": 22.0,
+"y": 33.0
+},
+"kind": "road_intersection"
+},
+"road_junction_04": {
+"cell": {
+"x": 24.0,
+"y": 31.0
+},
+"kind": "road_intersection"
+},
+"road_junction_05": {
+"cell": {
+"x": 24.0,
+"y": 32.0
+},
+"kind": "road_intersection"
+},
+"road_junction_06": {
+"cell": {
+"x": 25.0,
+"y": 28.0
+},
+"kind": "road_intersection"
+},
+"road_junction_07": {
+"cell": {
+"x": 25.0,
+"y": 31.0
+},
+"kind": "road_intersection"
+},
+"road_junction_08": {
+"cell": {
+"x": 28.0,
+"y": 27.0
+},
+"kind": "road_intersection"
+},
+"road_junction_09": {
+"cell": {
+"x": 28.0,
+"y": 28.0
+},
+"kind": "road_intersection"
+},
+"road_junction_10": {
+"cell": {
+"x": 32.0,
+"y": 26.0
+},
+"kind": "road_intersection"
+},
+"road_junction_11": {
+"cell": {
+"x": 32.0,
+"y": 27.0
+},
+"kind": "road_intersection"
+},
+"road_junction_12": {
+"cell": {
+"x": 36.0,
+"y": 25.0
+},
+"kind": "road_intersection"
+},
+"road_junction_13": {
+"cell": {
+"x": 36.0,
+"y": 26.0
+},
+"kind": "road_intersection"
+},
+"road_junction_14": {
+"cell": {
+"x": 39.0,
+"y": 20.0
+},
+"kind": "road_intersection"
+},
+"road_junction_15": {
+"cell": {
+"x": 39.0,
+"y": 21.0
+},
+"kind": "road_intersection"
+},
+"road_junction_16": {
+"cell": {
+"x": 39.0,
+"y": 25.0
+},
+"kind": "road_intersection"
+},
+"road_junction_17": {
+"cell": {
+"x": 40.0,
+"y": 25.0
+},
+"kind": "road_intersection"
+},
+"road_junction_18": {
+"cell": {
+"x": 40.0,
+"y": 28.0
+},
+"kind": "road_intersection"
+},
+"road_junction_19": {
+"cell": {
+"x": 41.0,
+"y": 28.0
+},
+"kind": "road_intersection"
+},
+"road_junction_20": {
+"cell": {
+"x": 41.0,
+"y": 29.0
+},
+"kind": "road_intersection"
+},
+"road_junction_21": {
+"cell": {
+"x": 41.0,
+"y": 30.0
+},
+"kind": "road_intersection"
+},
+"road_junction_22": {
+"cell": {
+"x": 42.0,
+"y": 29.0
+},
+"kind": "road_intersection"
+},
+"road_junction_23": {
+"cell": {
+"x": 42.0,
+"y": 30.0
+},
+"kind": "road_intersection"
+}
+},
+"bounds_meters": {
+"max_x": 112.391,
+"max_y": 87.924,
+"min_x": -112.391,
+"min_y": -87.924
+},
+"buildings_input": "data/frozen_inputs/osm_grantchester_01/buildings.geojson",
+"compiled_schema_version": "iron_doctrine_compiled_map/v1",
+"coordinate_space": "lonlat",
+"manifest_schema_version": "real_map_import_manifest/v1",
+"roads_input": "data/frozen_inputs/osm_grantchester_01/roads.geojson",
+"source_kind": "frozen_real_map_import"
+}

@@ -1,0 +1,12 @@
+{
+  "bbox": {
+    "east": 0.0906,
+    "north": 52.1796,
+    "south": 52.1782,
+    "west": 0.0876
+  },
+  "building_feature_count": 8,
+  "overpass_url": "https://overpass-api.de/api/interpreter",
+  "road_feature_count": 10,
+  "source": "openstreetmap_overpass"
+}

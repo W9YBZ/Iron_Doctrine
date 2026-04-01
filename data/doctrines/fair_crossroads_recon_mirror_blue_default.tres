@@ -1,0 +1,37 @@
+[gd_resource type="Resource" script_class="DoctrineAsset" load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://src/sim/doctrine/doctrine_asset.gd" id="1"]
+[ext_resource type="Script" path="res://src/sim/doctrine/doctrine_rule.gd" id="2"]
+
+[sub_resource type="Resource" id="1"]
+script = ExtResource("2")
+rule_id = "recon_disengage"
+description = "Pull back once contact is confirmed."
+priority = 88
+condition_key = "enemy_visible"
+condition_params = {}
+action_key = "withdraw_short"
+action_params = {
+"distance": 160.0
+}
+
+[sub_resource type="Resource" id="2"]
+script = ExtResource("2")
+rule_id = "recon_probe_flank_approach"
+description = "Probe the north approach to generate flank awareness."
+priority = 50
+condition_key = "idle"
+condition_params = {}
+action_key = "occupy_objective"
+action_params = {
+"objective": "north_approach"
+}
+
+[resource]
+script = ExtResource("1")
+doctrine_id = "fair_crossroads_recon_mirror_blue_default"
+display_name = "Fair Crossroads Recon Mirror Blue"
+description = "Mirror recon doctrine for the blue side, probing the north approach."
+default_stance = "cautious"
+fallback_mode = "hold"
+rules = [SubResource("1"), SubResource("2")]

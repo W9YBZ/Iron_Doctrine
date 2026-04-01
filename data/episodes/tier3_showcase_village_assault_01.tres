@@ -1,0 +1,118 @@
+[gd_resource type="Resource" script_class="EpisodeSpec" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://src/sim/data/episode_spec.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+episode_id = "tier3_showcase_village_assault_01"
+display_name = "Tier 3 - Showcase Village Assault"
+description = "A fuller benchmark episode that combines recon, fire support, objective pressure, and village fighting."
+curriculum_tier = 3
+showcase = true
+scenario_path = "res://data/scenarios/village_assault_01.tres"
+seed = 42
+time_limit_ticks = 90
+task_tags = PackedStringArray("recon", "contact", "occupy_building", "fire_support")
+allowed_control_mode = "both"
+starting_doctrine_policy = {
+"mode": "scenario_defaults"
+}
+initial_unit_overrides = {
+"blue_recon_1": {
+"position": {
+"x": 860.0,
+"y": 560.0
+}
+},
+"blue_tank_1": {
+"position": {
+"x": 760.0,
+"y": 760.0
+}
+}
+}
+victory_conditions = [{
+"anchor_id": "village_center",
+"distance": 192.0,
+"label": "Blue force reaches the village center",
+"type": "unit_near_anchor",
+"unit_id": "blue_inf_1"
+}, {
+"count": 2,
+"event_type": "unit_hit",
+"label": "Blue force achieves meaningful contact",
+"type": "event_count_at_least"
+}, {
+"label": "Blue force remains above half strength",
+"ratio": 0.5,
+"team_id": "blue",
+"type": "friendly_alive_ratio_at_least"
+}]
+score_weights = {
+"friendly_survival": 2.5,
+"mission_success": 3.5,
+"objective_control": 2.5
+}
+baseline_command_operations = [{
+"command_type": "move",
+"issuer": "benchmark_command_baseline",
+"op": "issue_command",
+"priority": 94,
+"target_position": {
+"x": 768.0,
+"y": 704.0
+},
+"unit_id": "blue_inf_1"
+}, {
+"command_type": "occupy",
+"issuer": "benchmark_command_baseline",
+"op": "issue_command",
+"priority": 95,
+"target_position": {
+"x": 896.0,
+"y": 640.0
+},
+"unit_id": "blue_inf_2"
+}, {
+"command_type": "move",
+"issuer": "benchmark_command_baseline",
+"op": "issue_command",
+"priority": 92,
+"target_position": {
+"x": 848.0,
+"y": 736.0
+},
+"unit_id": "blue_tank_1"
+}, {
+"command_type": "move",
+"issuer": "benchmark_command_baseline",
+"op": "issue_command",
+"priority": 96,
+"target_position": {
+"x": 928.0,
+"y": 544.0
+},
+"unit_id": "blue_recon_1"
+}, {
+"op": "step_ticks",
+"tick_count": 12
+}, {
+"command_type": "engage",
+"issuer": "benchmark_command_baseline",
+"op": "issue_command",
+"priority": 99,
+"target_unit_id": "red_inf_1",
+"unit_id": "blue_tank_1"
+}, {
+"command_type": "engage",
+"issuer": "benchmark_command_baseline",
+"op": "issue_command",
+"priority": 98,
+"target_unit_id": "red_inf_1",
+"unit_id": "blue_recon_1"
+}, {
+"op": "step_ticks",
+"tick_count": 42
+}]
+baseline_doctrine_assignments = {}
+briefing_lines = PackedStringArray("Advance infantry while recon and armor start from a tighter support lane.", "The showcase now aims to generate objective pressure and real contact in one reproducible episode.")

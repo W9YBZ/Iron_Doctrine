@@ -1,0 +1,6152 @@
+{
+  "features": [
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1218039,
+            52.2052927
+          ],
+          [
+            0.1217378,
+            52.2053546
+          ],
+          [
+            0.1217235,
+            52.2054548
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "access": "destination",
+        "bicycle": "yes",
+        "cycleway:left": "no",
+        "cycleway:right": "no",
+        "foot": "yes",
+        "highway": "residential",
+        "lit": "yes",
+        "maxspeed": "20 mph",
+        "name": "Hobson Street",
+        "note": "No motor vehicles allowed southbound; pedal cycles allowed to travel in both directions",
+        "oneway": "yes",
+        "oneway:bicycle": "no",
+        "osm_id": 3384861,
+        "osm_type": "way",
+        "psv": "yes",
+        "sidewalk": "both",
+        "sidewalk:both:surface": "paving_stones",
+        "surface": "paving_stones"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1223123,
+            52.2049065
+          ],
+          [
+            0.1224227,
+            52.2049636
+          ],
+          [
+            0.122927,
+            52.2052734
+          ],
+          [
+            0.1234114,
+            52.2056004
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "bicycle": "dismount",
+        "cyclestreets_id": "65627",
+        "designation": "public_footpath",
+        "foot": "designated",
+        "highway": "pedestrian",
+        "lit": "no",
+        "name": "Christ's Lane",
+        "note": "Cycling is not permitted, but it is fine to wheel your bike throught, dismounted.",
+        "osm_id": 3986778,
+        "osm_type": "way",
+        "prow_ref": "Cambridge FP 43",
+        "source:designation": "cambridgeshire_county_council_prow_gis_data",
+        "source:name": "local_knowledge",
+        "source:prow_ref": "cambridgeshire_county_council_prow_gis_data",
+        "surface": "paving_stones"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1236501,
+            52.2054005
+          ],
+          [
+            0.1243056,
+            52.2051107
+          ],
+          [
+            0.1243775,
+            52.2050717
+          ],
+          [
+            0.1244424,
+            52.2050273
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "access": "no",
+        "bicycle": "no",
+        "description": "Access for buses and permit holders",
+        "foot": "no",
+        "highway": "service",
+        "note:permit_holders": "The bus station is permit holders (and not just buses only, like Addenbrooke's) because Emmanuel College have garages/car parking/etc. off the bus station way",
+        "osm_id": 3986786,
+        "osm_type": "way",
+        "permit_holders": "yes",
+        "psv": "yes"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1244424,
+            52.2050273
+          ],
+          [
+            0.1243853,
+            52.2049936
+          ],
+          [
+            0.124118,
+            52.2047659
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "access": "destination",
+        "bicycle": "yes",
+        "cycleway:left": "no",
+        "cycleway:right": "lane",
+        "cycleway:right:lane": "exclusive",
+        "cycleway:right:oneway": "no",
+        "fixme": "Citi7 to be added",
+        "foot": "yes",
+        "highway": "residential",
+        "lit": "yes",
+        "maxspeed": "20 mph",
+        "name": "Emmanuel Street",
+        "name:etymology:wikidata": "Q797892",
+        "oneway": "yes",
+        "oneway:bicycle": "no",
+        "osm_id": 3986788,
+        "osm_type": "way",
+        "psv": "yes",
+        "sidewalk": "both",
+        "sidewalk:both:surface": "paving_stones",
+        "source:name": "local knowledge",
+        "surface": "asphalt",
+        "taxi": "yes"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1194234,
+            52.2051202
+          ],
+          [
+            0.1194751,
+            52.2051008
+          ],
+          [
+            0.1195721,
+            52.2050644
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "bicycle": "dismount",
+        "highway": "pedestrian",
+        "lit": "yes",
+        "name": "Petty Cury",
+        "osm_id": 3993047,
+        "osm_type": "way",
+        "source:name": "local knowledge",
+        "surface": "paving_stones"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1216173,
+            52.2030808
+          ],
+          [
+            0.1216225,
+            52.2031301
+          ],
+          [
+            0.1215909,
+            52.2031787
+          ],
+          [
+            0.1215258,
+            52.203216
+          ],
+          [
+            0.1210145,
+            52.2034789
+          ],
+          [
+            0.1209874,
+            52.2034928
+          ],
+          [
+            0.1208295,
+            52.2035854
+          ],
+          [
+            0.1206964,
+            52.2036931
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "cycleway:left": "no",
+        "highway": "unclassified",
+        "lanes": "2",
+        "lit": "yes",
+        "maxspeed": "20 mph",
+        "name": "Corn Exchange Street",
+        "oneway": "yes",
+        "osm_id": 3993051,
+        "osm_type": "way",
+        "parking:both": "no",
+        "sidewalk": "left",
+        "source:name": "local knowledge",
+        "surface": "asphalt",
+        "wikidata": "Q5171025",
+        "wikimedia_commons": "Category:Corn Exchange Street, Cambridge",
+        "wikipedia": "en:Corn Exchange Street"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1207363,
+            52.2037617
+          ],
+          [
+            0.1209225,
+            52.2038209
+          ],
+          [
+            0.1211778,
+            52.2035971
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "highway": "service",
+        "layer": "-1",
+        "level": "-1",
+        "oneway": "yes",
+        "osm_id": 3993052,
+        "osm_type": "way",
+        "tunnel": "yes"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1218834,
+            52.2032177
+          ],
+          [
+            0.121899,
+            52.2032214
+          ],
+          [
+            0.1220893,
+            52.2032683
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "highway": "service",
+        "maxheight": "2.7",
+        "motor_vehicle": "customers",
+        "osm_id": 3993055,
+        "osm_type": "way",
+        "service": "driveway",
+        "smoothness": "excellent",
+        "surface": "bricks",
+        "tunnel": "covered"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1198196,
+            52.2046591
+          ],
+          [
+            0.1199452,
+            52.2046404
+          ],
+          [
+            0.1202307,
+            52.2044111
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "highway": "footway",
+        "name": "Guildhall Place",
+        "osm_id": 3993056,
+        "osm_type": "way",
+        "source:name": "local knowledge",
+        "surface": "paving_stones"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1196954,
+            52.2045088
+          ],
+          [
+            0.1196102,
+            52.2044738
+          ],
+          [
+            0.1194558,
+            52.2043989
+          ],
+          [
+            0.119235,
+            52.2043216
+          ],
+          [
+            0.1189897,
+            52.2042471
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "cycleway:left": "no",
+        "cycleway:right": "lane",
+        "cycleway:right:oneway": "-1",
+        "cycleway:right:width": "1.25",
+        "highway": "living_street",
+        "lit": "yes",
+        "maxspeed": "20 mph",
+        "name": "Wheeler Street",
+        "oneway": "yes",
+        "osm_id": 3993059,
+        "osm_type": "way",
+        "source:name": "local knowledge",
+        "source:width": "ARCore",
+        "surface": "asphalt",
+        "width": "4.8",
+        "wikidata": "Q7992245",
+        "wikipedia": "en:Wheeler Street, Cambridge"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1194558,
+            52.2043989
+          ],
+          [
+            0.1197365,
+            52.2041201
+          ],
+          [
+            0.1197656,
+            52.2040999
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "highway": "service",
+        "name": "Parsons Court",
+        "not:name": "Parson's Court",
+        "osm_id": 3993061,
+        "osm_type": "way",
+        "source:name": "local knowledge",
+        "surface": "paving_stones"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1202307,
+            52.2044111
+          ],
+          [
+            0.1200976,
+            52.2043589
+          ],
+          [
+            0.1199938,
+            52.2043211
+          ],
+          [
+            0.1200415,
+            52.204262
+          ],
+          [
+            0.1200242,
+            52.2042421
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "highway": "footway",
+        "lit": "yes",
+        "osm_id": 10361499,
+        "osm_type": "way",
+        "surface": "paving_stones"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1217678,
+            52.2038077
+          ],
+          [
+            0.1218807,
+            52.2037305
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "highway": "service",
+        "level": "-1",
+        "name": "St Tibb's Row",
+        "osm_id": 27110491,
+        "osm_type": "way",
+        "source": "local knowledge interpolation",
+        "tunnel": "yes"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1203789,
+            52.2051477
+          ],
+          [
+            0.1206723,
+            52.2047306
+          ],
+          [
+            0.1207847,
+            52.2046637
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "access": "private",
+        "bicycle": "no",
+        "foot": "permissive",
+        "highway": "footway",
+        "indoor": "yes",
+        "level": "0",
+        "name": "Lion Yard",
+        "osm_id": 40939411,
+        "osm_type": "way",
+        "source:name": "local knowledge"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1238604,
+            52.2036534
+          ],
+          [
+            0.1237583,
+            52.2037631
+          ],
+          [
+            0.1241552,
+            52.2039082
+          ],
+          [
+            0.1241721,
+            52.2039144
+          ],
+          [
+            0.1243911,
+            52.2036985
+          ],
+          [
+            0.1243677,
+            52.2036898
+          ],
+          [
+            0.1241615,
+            52.2036135
+          ],
+          [
+            0.123969,
+            52.2035422
+          ],
+          [
+            0.1238604,
+            52.2036534
+          ],
+          [
+            0.1238289,
+            52.203642
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "access": "private",
+        "bicycle": "no",
+        "highway": "footway",
+        "osm_id": 40963536,
+        "osm_type": "way",
+        "source": "local_knowledge"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1208259,
+            52.2047108
+          ],
+          [
+            0.120835,
+            52.2046771
+          ],
+          [
+            0.1208611,
+            52.2046574
+          ],
+          [
+            0.1210013,
+            52.2044581
+          ],
+          [
+            0.1210991,
+            52.2043546
+          ],
+          [
+            0.1212667,
+            52.2042042
+          ],
+          [
+            0.1215224,
+            52.2040035
+          ],
+          [
+            0.1215498,
+            52.2039882
+          ],
+          [
+            0.121688,
+            52.2038993
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "access": "private",
+        "foot": "permissive",
+        "highway": "footway",
+        "indoor": "yes",
+        "level": "0",
+        "name": "Grand Arcade",
+        "osm_id": 40963886,
+        "osm_type": "way",
+        "source:name": "local knowledge",
+        "surface": "paved"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1218807,
+            52.2037305
+          ],
+          [
+            0.122214,
+            52.203481
+          ],
+          [
+            0.1224031,
+            52.2032779
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "bicycle": "no",
+        "highway": "service",
+        "horse": "no",
+        "name": "St Tibb's Row",
+        "osm_id": 41189619,
+        "osm_type": "way",
+        "source": "local knowledge interpolation",
+        "surface": "asphalt"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1210503,
+            52.2034879
+          ],
+          [
+            0.121775,
+            52.2031204
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "alt_name": "Woodburn Way",
+        "cyclestreets_id": "15708",
+        "highway": "service",
+        "oneway": "yes",
+        "osm_id": 41189684,
+        "osm_type": "way",
+        "sidewalk": "no",
+        "source:alt_name": "https://www.camcycle.org.uk/magazine/newsletter75/article7/",
+        "surface": "asphalt"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1204685,
+            52.2044627
+          ],
+          [
+            0.1205382,
+            52.2043626
+          ],
+          [
+            0.1205473,
+            52.2043507
+          ],
+          [
+            0.1209046,
+            52.2044331
+          ],
+          [
+            0.1210013,
+            52.2044581
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "access": "private",
+        "foot": "permissive",
+        "highway": "footway",
+        "indoor": "yes",
+        "name": "Grand Arcade",
+        "osm_id": 41529508,
+        "osm_type": "way",
+        "source:name": "local knowledge"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1200242,
+            52.2042421
+          ],
+          [
+            0.1196954,
+            52.2045088
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "alt_name": "Woodburn Way",
+        "cyclestreets_id": "11730",
+        "cycleway:left": "no",
+        "cycleway:right": "lane",
+        "cycleway:right:oneway": "-1",
+        "cycleway:right:width": "1.25",
+        "highway": "unclassified",
+        "lanes": "1",
+        "lit": "yes",
+        "maxspeed": "20 mph",
+        "name": "Corn Exchange Street",
+        "oneway": "yes",
+        "oneway:bicycle": "no",
+        "osm_id": 42038439,
+        "osm_type": "way",
+        "sidewalk": "both",
+        "source:alt_name": "https://www.camcycle.org.uk/magazine/newsletter75/article7/",
+        "source:name": "local knowledge",
+        "surface": "asphalt",
+        "wikidata": "Q5171025",
+        "wikimedia_commons": "Category:Corn Exchange Street, Cambridge",
+        "wikipedia": "en:Corn Exchange Street"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1206964,
+            52.2036931
+          ],
+          [
+            0.1208067,
+            52.2036409
+          ],
+          [
+            0.1209602,
+            52.2035354
+          ],
+          [
+            0.1210503,
+            52.2034879
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "alt_name": "Woodburn Way",
+        "cyclestreets_id": "11736",
+        "highway": "cycleway",
+        "lit": "yes",
+        "oneway": "yes",
+        "osm_id": 42038440,
+        "osm_type": "way",
+        "source:alt_name": "https://www.camcycle.org.uk/magazine/newsletter75/article7/",
+        "surface": "asphalt"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.123043,
+            52.2040389
+          ],
+          [
+            0.1232558,
+            52.2038041
+          ],
+          [
+            0.123355,
+            52.2036967
+          ],
+          [
+            0.1234909,
+            52.2035497
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "bicycle:backward": "yes",
+        "bus:backward": "yes",
+        "foot": "yes",
+        "highway": "residential",
+        "lit": "yes",
+        "maxspeed": "20 mph",
+        "name": "Saint Andrew's Street",
+        "name:etymology:wikidata": "Q327116",
+        "oneway": "yes",
+        "oneway:bicycle": "no",
+        "oneway:bus": "no",
+        "oneway:taxi": "no",
+        "oneway:tourist_bus": "no",
+        "osm_id": 43407810,
+        "osm_type": "way",
+        "parking:both": "no",
+        "sidewalk": "both",
+        "sidewalk:both:surface": "paving_stones",
+        "source:bicycle:backward": "http://bjh21.me.uk/traffic/areaz.html",
+        "source:bus:backward": "http://bjh21.me.uk/traffic/areaz.html",
+        "source:oneway": "http://bjh21.me.uk/traffic/areaz.html",
+        "source:taxi:backward": "http://bjh21.me.uk/traffic/areaz.html",
+        "source:tourist_bus:backward": "http://bjh21.me.uk/traffic/areaz.html",
+        "surface": "asphalt",
+        "taxi:backward": "yes",
+        "tourist_bus:backward": "yes",
+        "wikidata": "Q7592407",
+        "wikimedia_commons": "Category:St Andrew's Street, Cambridge",
+        "wikipedia": "en:St Andrew's Street, Cambridge"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.123772,
+            52.2043932
+          ],
+          [
+            0.1236455,
+            52.2044923
+          ],
+          [
+            0.1236789,
+            52.2045154
+          ],
+          [
+            0.1236594,
+            52.2045237
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "access": "private",
+        "highway": "footway",
+        "layer": "-1",
+        "osm_id": 48672595,
+        "osm_type": "way",
+        "tunnel": "yes"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1195721,
+            52.2050644
+          ],
+          [
+            0.1203585,
+            52.2051725
+          ],
+          [
+            0.1214069,
+            52.2053978
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "bicycle": "dismount",
+        "foot": "yes",
+        "highway": "pedestrian",
+        "lit": "yes",
+        "name": "Petty Cury",
+        "osm_id": 53517174,
+        "osm_type": "way",
+        "surface": "paving_stones",
+        "wikidata": "Q7179379",
+        "wikipedia": "en:Petty Cury"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1216173,
+            52.2030808
+          ],
+          [
+            0.121775,
+            52.2031204
+          ],
+          [
+            0.1218554,
+            52.2031405
+          ],
+          [
+            0.1222247,
+            52.2032332
+          ],
+          [
+            0.1223812,
+            52.2032724
+          ],
+          [
+            0.1224031,
+            52.2032779
+          ],
+          [
+            0.1233011,
+            52.203491
+          ],
+          [
+            0.1233518,
+            52.2035074
+          ],
+          [
+            0.1234909,
+            52.2035497
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "cycleway:left": "lane",
+        "cycleway:left:lane": "exclusive",
+        "cycleway:right": "lane",
+        "cycleway:right:lane": "exclusive",
+        "cycleway:right:oneway": "-1",
+        "cycleway:right:width": "1.25",
+        "highway": "residential",
+        "lit": "yes",
+        "maxspeed": "20 mph",
+        "name": "Downing Street",
+        "oneway": "yes",
+        "oneway:bicycle": "no",
+        "osm_id": 55217185,
+        "osm_type": "way",
+        "parking:both": "no",
+        "sidewalk": "both",
+        "sidewalk:both:surface": "paving_stones",
+        "smoothness": "excellent",
+        "source:name": "local knowledge",
+        "surface": "asphalt",
+        "wikidata": "Q5303203",
+        "wikimedia_commons": "Category:Downing Street, Cambridge",
+        "wikipedia": "en:Downing Street, Cambridge"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1221881,
+            52.2055486
+          ],
+          [
+            0.1222589,
+            52.205555
+          ],
+          [
+            0.1223294,
+            52.2055476
+          ],
+          [
+            0.1223928,
+            52.2055272
+          ],
+          [
+            0.1224428,
+            52.2054958
+          ],
+          [
+            0.1224746,
+            52.2054565
+          ],
+          [
+            0.1224849,
+            52.2054131
+          ],
+          [
+            0.1224753,
+            52.2053745
+          ],
+          [
+            0.1224487,
+            52.205339
+          ],
+          [
+            0.1224071,
+            52.2053093
+          ],
+          [
+            0.1223539,
+            52.2052879
+          ],
+          [
+            0.122293,
+            52.2052763
+          ],
+          [
+            0.1222292,
+            52.2052754
+          ],
+          [
+            0.1221676,
+            52.2052854
+          ],
+          [
+            0.1221128,
+            52.2053053
+          ],
+          [
+            0.1220691,
+            52.2053338
+          ],
+          [
+            0.1220375,
+            52.2053731
+          ],
+          [
+            0.1220272,
+            52.2054166
+          ],
+          [
+            0.1220393,
+            52.2054598
+          ],
+          [
+            0.1220726,
+            52.2054986
+          ],
+          [
+            0.1221239,
+            52.2055292
+          ],
+          [
+            0.1221881,
+            52.2055486
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "access": "private",
+        "highway": "footway",
+        "operator": "Christ's College (University of Cambridge)",
+        "osm_id": 57378342,
+        "osm_type": "way",
+        "surface": "paved"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1244329,
+            52.2030174
+          ],
+          [
+            0.124414,
+            52.2030443
+          ],
+          [
+            0.1243809,
+            52.2030645
+          ],
+          [
+            0.1243573,
+            52.2030766
+          ],
+          [
+            0.1242509,
+            52.203109
+          ],
+          [
+            0.1241339,
+            52.2031768
+          ],
+          [
+            0.1240347,
+            52.2032837
+          ],
+          [
+            0.1240333,
+            52.2033933
+          ],
+          [
+            0.1240012,
+            52.2034264
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "access": "private",
+        "bicycle": "no",
+        "highway": "footway",
+        "osm_id": 93900084,
+        "osm_type": "way",
+        "source": "bing"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1240333,
+            52.2033933
+          ],
+          [
+            0.1240714,
+            52.2034169
+          ],
+          [
+            0.1241903,
+            52.2034727
+          ],
+          [
+            0.1243753,
+            52.2035171
+          ],
+          [
+            0.1245604,
+            52.2034875
+          ],
+          [
+            0.1246891,
+            52.2034366
+          ],
+          [
+            0.1247911,
+            52.2033445
+          ],
+          [
+            0.1248317,
+            52.2033226
+          ],
+          [
+            0.1249158,
+            52.2032766
+          ],
+          [
+            0.1249297,
+            52.2032859
+          ],
+          [
+            0.1250325,
+            52.2033544
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "access": "private",
+        "bicycle": "no",
+        "highway": "footway",
+        "operator": "Emmanuel College (University of Cambridge)",
+        "osm_id": 93900086,
+        "osm_type": "way"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1246047,
+            52.2037762
+          ],
+          [
+            0.1247321,
+            52.2038524
+          ],
+          [
+            0.1248313,
+            52.2039544
+          ],
+          [
+            0.1249225,
+            52.2040185
+          ],
+          [
+            0.1250606,
+            52.2040775
+          ],
+          [
+            0.1251134,
+            52.2041279
+          ],
+          [
+            0.1251398,
+            52.2042085
+          ],
+          [
+            0.1251411,
+            52.2042734
+          ],
+          [
+            0.1250784,
+            52.2043339
+          ],
+          [
+            0.1250261,
+            52.2043748
+          ],
+          [
+            0.1250164,
+            52.2043817
+          ],
+          [
+            0.1248984,
+            52.2043949
+          ],
+          [
+            0.1247455,
+            52.2043374
+          ],
+          [
+            0.1245455,
+            52.204339
+          ],
+          [
+            0.1243204,
+            52.2044
+          ],
+          [
+            0.1242059,
+            52.2044653
+          ],
+          [
+            0.1241502,
+            52.2045398
+          ],
+          [
+            0.1241482,
+            52.2045959
+          ],
+          [
+            0.1241741,
+            52.2046502
+          ],
+          [
+            0.1242506,
+            52.2047135
+          ],
+          [
+            0.1242916,
+            52.2047124
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "access": "private",
+        "bicycle": "no",
+        "highway": "footway",
+        "osm_id": 93900097,
+        "osm_type": "way",
+        "source": "bing"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1197365,
+            52.2041201
+          ],
+          [
+            0.1196691,
+            52.2040941
+          ],
+          [
+            0.1196048,
+            52.2040683
+          ],
+          [
+            0.1196433,
+            52.2040176
+          ],
+          [
+            0.1197848,
+            52.2038968
+          ],
+          [
+            0.1198418,
+            52.2038225
+          ],
+          [
+            0.1198714,
+            52.2037864
+          ],
+          [
+            0.1198853,
+            52.2037694
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "access": "private",
+        "highway": "footway",
+        "motor_vehicle": "no",
+        "name": "Dead Man's Alley",
+        "osm_id": 93900102,
+        "osm_type": "way"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1241721,
+            52.2039144
+          ],
+          [
+            0.1242231,
+            52.2039328
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "access": "private",
+        "bicycle": "no",
+        "highway": "footway",
+        "osm_id": 93900118,
+        "osm_type": "way",
+        "source": "local_knowledge"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1220691,
+            52.2053338
+          ],
+          [
+            0.1220293,
+            52.2053091
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "access": "private",
+        "highway": "footway",
+        "operator": "Christ's College (University of Cambridge)",
+        "osm_id": 100344290,
+        "osm_type": "way",
+        "surface": "paved"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.11988,
+            52.203217
+          ],
+          [
+            0.1197966,
+            52.2031959
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "access": "private",
+        "highway": "steps",
+        "incline": "up",
+        "osm_id": 131111073,
+        "osm_type": "way",
+        "surface": "metal"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1198418,
+            52.2038225
+          ],
+          [
+            0.1198965,
+            52.2038463
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "access": "private",
+        "highway": "steps",
+        "incline": "up",
+        "osm_id": 131111075,
+        "osm_type": "way",
+        "step_count": "8"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1200175,
+            52.2035724
+          ],
+          [
+            0.1200494,
+            52.2035222
+          ],
+          [
+            0.1200735,
+            52.2035279
+          ],
+          [
+            0.1200463,
+            52.2035707
+          ],
+          [
+            0.1200625,
+            52.2035746
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "handrail": "yes",
+        "highway": "steps",
+        "incline": "up",
+        "lit": "yes",
+        "operator": "University of Cambridge",
+        "osm_id": 131111085,
+        "osm_type": "way",
+        "ramp": "no",
+        "step_count": "26",
+        "surface": "paving_stones"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1200455,
+            52.2032588
+          ],
+          [
+            0.1200354,
+            52.2032748
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "access": "private",
+        "highway": "footway",
+        "osm_id": 131111094,
+        "osm_type": "way",
+        "source": "bing"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1199486,
+            52.2032356
+          ],
+          [
+            0.1200455,
+            52.2032588
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "access": "private",
+        "highway": "steps",
+        "incline": "up",
+        "osm_id": 131111098,
+        "osm_type": "way",
+        "step_count": "17",
+        "surface": "metal"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1199281,
+            52.2038237
+          ],
+          [
+            0.1198768,
+            52.2038102
+          ],
+          [
+            0.1198714,
+            52.2037864
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "access": "private",
+        "highway": "steps",
+        "incline": "up",
+        "osm_id": 131111113,
+        "osm_type": "way",
+        "step_count": "10"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1211374,
+            52.2032677
+          ],
+          [
+            0.1210561,
+            52.2033924
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "access": "private",
+        "highway": "steps",
+        "incline": "up",
+        "osm_id": 131662318,
+        "osm_type": "way",
+        "step_count": "8"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1215258,
+            52.203216
+          ],
+          [
+            0.1212884,
+            52.2032673
+          ],
+          [
+            0.1212523,
+            52.2032662
+          ],
+          [
+            0.1210561,
+            52.2033924
+          ],
+          [
+            0.1210097,
+            52.2034341
+          ],
+          [
+            0.1209874,
+            52.2034928
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "access": "private",
+        "highway": "service",
+        "osm_id": 131662328,
+        "osm_type": "way"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1216134,
+            52.2053431
+          ],
+          [
+            0.1215561,
+            52.2051836
+          ],
+          [
+            0.1215128,
+            52.2050662
+          ],
+          [
+            0.121485,
+            52.2049398
+          ],
+          [
+            0.1214811,
+            52.2049223
+          ],
+          [
+            0.1215004,
+            52.2048909
+          ],
+          [
+            0.1215238,
+            52.2048555
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "bicycle": "yes",
+        "foot": "yes",
+        "highway": "footway",
+        "osm_id": 137152218,
+        "osm_type": "way",
+        "surface": "paving_stones"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1211443,
+            52.2049771
+          ],
+          [
+            0.1212898,
+            52.2050125
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "handrail": "yes",
+        "highway": "steps",
+        "incline": "down",
+        "osm_id": 139888687,
+        "osm_type": "way",
+        "ramp": "yes",
+        "ramp:bicycle": "yes",
+        "source": "survey"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1212898,
+            52.2050125
+          ],
+          [
+            0.1214457,
+            52.2050462
+          ],
+          [
+            0.1215128,
+            52.2050662
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "highway": "footway",
+        "osm_id": 139888688,
+        "osm_type": "way",
+        "source": "survey"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1226211,
+            52.2053098
+          ],
+          [
+            0.1226622,
+            52.2053387
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "access": "private",
+        "highway": "steps",
+        "incline": "up",
+        "operator": "Christ's College (University of Cambridge)",
+        "osm_id": 147488019,
+        "osm_type": "way"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.121955,
+            52.2052733
+          ],
+          [
+            0.1219086,
+            52.205242
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "access": "private",
+        "highway": "footway",
+        "operator": "Christ's College (University of Cambridge)",
+        "osm_id": 147488021,
+        "osm_type": "way"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1224582,
+            52.2053297
+          ],
+          [
+            0.1225486,
+            52.2052822
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "access": "private",
+        "highway": "footway",
+        "layer": "-1",
+        "operator": "Christ's College (University of Cambridge)",
+        "osm_id": 147488023,
+        "osm_type": "way",
+        "tunnel": "yes"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1225486,
+            52.2052822
+          ],
+          [
+            0.1225664,
+            52.2052724
+          ],
+          [
+            0.1226014,
+            52.205253
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "access": "private",
+        "highway": "footway",
+        "operator": "Christ's College (University of Cambridge)",
+        "osm_id": 147488042,
+        "osm_type": "way"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1226211,
+            52.2053098
+          ],
+          [
+            0.1225664,
+            52.2052724
+          ],
+          [
+            0.1223248,
+            52.2051037
+          ],
+          [
+            0.1224433,
+            52.2050228
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "access": "private",
+        "highway": "footway",
+        "operator": "Christ's College (University of Cambridge)",
+        "osm_id": 147488047,
+        "osm_type": "way"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1220463,
+            52.2052962
+          ],
+          [
+            0.1220293,
+            52.2053091
+          ],
+          [
+            0.1220116,
+            52.2053224
+          ],
+          [
+            0.1219924,
+            52.2053129
+          ],
+          [
+            0.121955,
+            52.2052942
+          ],
+          [
+            0.1219385,
+            52.205286
+          ],
+          [
+            0.121955,
+            52.2052733
+          ],
+          [
+            0.1219717,
+            52.2052605
+          ],
+          [
+            0.1220463,
+            52.2052962
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "access": "private",
+        "bicycle": "no",
+        "highway": "footway",
+        "layer": "-1",
+        "operator": "Christ's College (University of Cambridge)",
+        "osm_id": 147488056,
+        "osm_type": "way",
+        "tunnel": "building_passage"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1196347,
+            52.2049204
+          ],
+          [
+            0.1196604,
+            52.2048915
+          ],
+          [
+            0.1198196,
+            52.2046591
+          ],
+          [
+            0.1198128,
+            52.204611
+          ],
+          [
+            0.1197728,
+            52.2045671
+          ],
+          [
+            0.1196954,
+            52.2045088
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "highway": "living_street",
+        "lit": "yes",
+        "maxspeed": "20 mph",
+        "name": "Guildhall Street",
+        "oneway": "no",
+        "osm_id": 147493262,
+        "osm_type": "way",
+        "surface": "asphalt",
+        "width": "4",
+        "wikidata": "Q5615885",
+        "wikipedia": "en:Guildhall Street, Cambridge"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1222203,
+            52.204998
+          ],
+          [
+            0.1219942,
+            52.2049361
+          ],
+          [
+            0.1215238,
+            52.2048555
+          ],
+          [
+            0.1214879,
+            52.2048494
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "foot": "yes",
+        "highway": "pedestrian",
+        "name": "Church Walk",
+        "osm_id": 147493263,
+        "osm_type": "way",
+        "source:name": "local knowledge",
+        "surface": "paving_stones"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1192262,
+            52.2057529
+          ],
+          [
+            0.119338,
+            52.2056755
+          ],
+          [
+            0.1194404,
+            52.2051659
+          ],
+          [
+            0.1194234,
+            52.2051202
+          ],
+          [
+            0.1193655,
+            52.2051064
+          ],
+          [
+            0.1189191,
+            52.2050827
+          ],
+          [
+            0.1188227,
+            52.20509
+          ],
+          [
+            0.1187822,
+            52.2051105
+          ],
+          [
+            0.1187475,
+            52.2051527
+          ],
+          [
+            0.1186918,
+            52.2055101
+          ],
+          [
+            0.1187117,
+            52.2055575
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "bicycle": "yes",
+        "foot": "yes",
+        "highway": "pedestrian",
+        "hour_off": "16",
+        "hour_on": "10",
+        "lit": "yes",
+        "maxspeed": "20 mph",
+        "motor_vehicle": "no",
+        "name": "Market Hill",
+        "oneway": "yes",
+        "osm_id": 147493268,
+        "osm_type": "way",
+        "smoothness": "good",
+        "surface": "asphalt",
+        "taxi": "yes"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1214069,
+            52.2053978
+          ],
+          [
+            0.1212136,
+            52.2054797
+          ],
+          [
+            0.1210532,
+            52.2056123
+          ],
+          [
+            0.1208747,
+            52.205854
+          ],
+          [
+            0.1207293,
+            52.2060601
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "bicycle": "yes",
+        "foot": "yes",
+        "highway": "pedestrian",
+        "hour_off": "16",
+        "hour_on": "10",
+        "lit": "yes",
+        "maxspeed": "20 mph",
+        "motor_vehicle": "no",
+        "name": "Sidney Street",
+        "osm_id": 147493283,
+        "osm_type": "way",
+        "sidewalk": "both",
+        "smoothness": "good",
+        "surface": "paving_stones",
+        "taxi": "yes",
+        "wikidata": "Q7509359",
+        "wikimedia_commons": "Category:Sidney Street, Cambridge",
+        "wikipedia": "en:Sidney Street, Cambridge"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.123043,
+            52.2040389
+          ],
+          [
+            0.1229042,
+            52.2042081
+          ],
+          [
+            0.1228633,
+            52.2042572
+          ],
+          [
+            0.1226952,
+            52.2044553
+          ],
+          [
+            0.1223123,
+            52.2049065
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "access": "destination",
+        "bicycle": "yes",
+        "cycleway:lane": "pictogram",
+        "cycleway:right": "lane",
+        "description": "No motor vehicles except for access",
+        "foot": "yes",
+        "highway": "residential",
+        "lit": "yes",
+        "maxspeed": "20 mph",
+        "name": "Saint Andrew's Street",
+        "name:etymology:wikidata": "Q327116",
+        "note": "this street is not one way, despite appearances; cycles can use it both ways and there is no marked lane (along most of it) but there are now contraflow arrows",
+        "oneway": "yes",
+        "oneway:bicycle": "no",
+        "osm_id": 147493289,
+        "osm_type": "way",
+        "psv": "yes",
+        "sidewalk": "both",
+        "source:oneway": "sign at southern end",
+        "surface": "asphalt",
+        "taxi": "yes",
+        "wikidata": "Q7592407",
+        "wikimedia_commons": "Category:St Andrew's Street, Cambridge",
+        "wikipedia": "en:St Andrew's Street, Cambridge"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1223812,
+            52.2032724
+          ],
+          [
+            0.1232136,
+            52.2025928
+          ],
+          [
+            0.1238636,
+            52.2021729
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "cycleway:both": "no",
+        "highway": "residential",
+        "maxspeed": "20 mph",
+        "name": "Downing Place",
+        "osm_id": 147495405,
+        "osm_type": "way",
+        "parking:both": "no",
+        "source:name": "local knowledge",
+        "surface": "asphalt"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1234909,
+            52.2035497
+          ],
+          [
+            0.1235079,
+            52.2035282
+          ],
+          [
+            0.1240898,
+            52.2029011
+          ],
+          [
+            0.1244351,
+            52.2025347
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "bicycle:backward": "yes",
+        "bus:backward": "yes",
+        "highway": "residential",
+        "lit": "yes",
+        "maxspeed": "20 mph",
+        "name": "Saint Andrew's Street",
+        "name:etymology:wikidata": "Q327116",
+        "oneway": "yes",
+        "oneway:bicycle": "no",
+        "oneway:bus": "no",
+        "oneway:taxi": "no",
+        "oneway:tourist_bus": "no",
+        "osm_id": 147495430,
+        "osm_type": "way",
+        "parking:both": "no",
+        "sidewalk": "both",
+        "sidewalk:both:surface": "paving_stones",
+        "source:bicycle:backward": "http://bjh21.me.uk/traffic/areaz.html",
+        "source:bus:backward": "http://bjh21.me.uk/traffic/areaz.html",
+        "source:oneway": "http://bjh21.me.uk/traffic/areaz.html",
+        "source:taxi:backward": "http://bjh21.me.uk/traffic/areaz.html",
+        "source:tourist_bus:backward": "http://bjh21.me.uk/traffic/areaz.html",
+        "surface": "asphalt",
+        "taxi:backward": "yes",
+        "tourist_bus:backward": "yes",
+        "wikidata": "Q7592407",
+        "wikimedia_commons": "Category:St Andrew's Street, Cambridge",
+        "wikipedia": "en:St Andrew's Street, Cambridge"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.12378,
+            52.2044003
+          ],
+          [
+            0.1238984,
+            52.2042777
+          ],
+          [
+            0.1239796,
+            52.2041937
+          ],
+          [
+            0.1239567,
+            52.2041852
+          ],
+          [
+            0.1239292,
+            52.2041749
+          ],
+          [
+            0.1239026,
+            52.2042031
+          ],
+          [
+            0.1238949,
+            52.2042126
+          ],
+          [
+            0.1238213,
+            52.2042878
+          ],
+          [
+            0.1237423,
+            52.2043707
+          ],
+          [
+            0.123772,
+            52.2043932
+          ],
+          [
+            0.12378,
+            52.2044003
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "access": "private",
+        "area": "yes",
+        "highway": "footway",
+        "operator": "Emmanuel College (University of Cambridge)",
+        "osm_id": 161131070,
+        "osm_type": "way",
+        "tunnel": "yes"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1236969,
+            52.2045515
+          ],
+          [
+            0.1236887,
+            52.2045447
+          ],
+          [
+            0.1236231,
+            52.2045772
+          ],
+          [
+            0.1235979,
+            52.2045884
+          ],
+          [
+            0.1235729,
+            52.2046006
+          ],
+          [
+            0.1235462,
+            52.2045784
+          ],
+          [
+            0.1235311,
+            52.2045851
+          ],
+          [
+            0.123538,
+            52.2045902
+          ],
+          [
+            0.1235732,
+            52.2046186
+          ],
+          [
+            0.1235878,
+            52.2046122
+          ],
+          [
+            0.1236069,
+            52.2046273
+          ],
+          [
+            0.1236427,
+            52.2046102
+          ],
+          [
+            0.123624,
+            52.2045957
+          ],
+          [
+            0.1237031,
+            52.2045562
+          ],
+          [
+            0.1236969,
+            52.2045515
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "access": "private",
+        "highway": "footway",
+        "layer": "-1",
+        "osm_id": 161131075,
+        "osm_type": "way",
+        "tunnel": "yes"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1235522,
+            52.2047194
+          ],
+          [
+            0.1235365,
+            52.2047064
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "access": "private",
+        "highway": "steps",
+        "incline": "up",
+        "operator": "Emmanuel College (University of Cambridge)",
+        "osm_id": 161131080,
+        "osm_type": "way",
+        "step_count": "2"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.123969,
+            52.2035422
+          ],
+          [
+            0.1239845,
+            52.2035239
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "access": "private",
+        "highway": "steps",
+        "incline": "up",
+        "operator": "Emmanuel College (University of Cambridge)",
+        "osm_id": 161131085,
+        "osm_type": "way",
+        "step_count": "4"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.123772,
+            52.2043932
+          ],
+          [
+            0.1238057,
+            52.2043283
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "access": "private",
+        "highway": "steps",
+        "incline": "up",
+        "operator": "Emmanuel College (University of Cambridge)",
+        "osm_id": 161131093,
+        "osm_type": "way",
+        "step_count": "23"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1238984,
+            52.2042777
+          ],
+          [
+            0.1239778,
+            52.2043365
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "access": "private",
+        "highway": "footway",
+        "operator": "Emmanuel College (University of Cambridge)",
+        "osm_id": 161131094,
+        "osm_type": "way"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1238271,
+            52.2049522
+          ],
+          [
+            0.123843,
+            52.2049663
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "access": "private",
+        "highway": "steps",
+        "incline": "up",
+        "operator": "Emmanuel College (University of Cambridge)",
+        "osm_id": 161131095,
+        "osm_type": "way",
+        "step_count": "2"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1241615,
+            52.2036135
+          ],
+          [
+            0.1241816,
+            52.2035956
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "access": "private",
+        "highway": "steps",
+        "incline": "up",
+        "operator": "Emmanuel College (University of Cambridge)",
+        "osm_id": 161131097,
+        "osm_type": "way",
+        "step_count": "4"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.123895,
+            52.203505
+          ],
+          [
+            0.1238763,
+            52.2034978
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "access": "private",
+        "highway": "steps",
+        "incline": "up",
+        "operator": "Emmanuel College (University of Cambridge)",
+        "osm_id": 161131101,
+        "osm_type": "way",
+        "step_count": "3"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1236594,
+            52.2045237
+          ],
+          [
+            0.123571,
+            52.2045666
+          ],
+          [
+            0.1235979,
+            52.2045884
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "access": "private",
+        "highway": "steps",
+        "incline": "up",
+        "operator": "Emmanuel College (University of Cambridge)",
+        "osm_id": 161131106,
+        "osm_type": "way",
+        "step_count": "21"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1236732,
+            52.2035866
+          ],
+          [
+            0.1235863,
+            52.2035543
+          ],
+          [
+            0.1235079,
+            52.2035282
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "access": "private",
+        "bicycle": "no",
+        "highway": "footway",
+        "osm_id": 161131108,
+        "osm_type": "way",
+        "source": "local_knowledge"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.123663,
+            52.2038909
+          ],
+          [
+            0.1236735,
+            52.2038947
+          ],
+          [
+            0.1239904,
+            52.20401
+          ],
+          [
+            0.1240421,
+            52.2040242
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "access": "private",
+        "highway": "footway",
+        "operator": "Emmanuel College (University of Cambridge)",
+        "osm_id": 161131112,
+        "osm_type": "way"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.12378,
+            52.2044003
+          ],
+          [
+            0.1237969,
+            52.2044129
+          ],
+          [
+            0.1238178,
+            52.2044285
+          ],
+          [
+            0.123868,
+            52.2043999
+          ],
+          [
+            0.1238952,
+            52.2043777
+          ],
+          [
+            0.1239663,
+            52.2043422
+          ],
+          [
+            0.1239778,
+            52.2043365
+          ],
+          [
+            0.1239919,
+            52.2043294
+          ],
+          [
+            0.1241269,
+            52.204262
+          ],
+          [
+            0.1241784,
+            52.2042567
+          ],
+          [
+            0.1242213,
+            52.204262
+          ],
+          [
+            0.1242471,
+            52.2042778
+          ],
+          [
+            0.1242642,
+            52.2043041
+          ],
+          [
+            0.1242609,
+            52.2043162
+          ],
+          [
+            0.1242746,
+            52.2043178
+          ],
+          [
+            0.1242856,
+            52.2043105
+          ],
+          [
+            0.1243204,
+            52.2043012
+          ],
+          [
+            0.1243254,
+            52.2042752
+          ],
+          [
+            0.1243756,
+            52.2042367
+          ],
+          [
+            0.1242613,
+            52.20418
+          ],
+          [
+            0.1242701,
+            52.2041727
+          ],
+          [
+            0.1242793,
+            52.2041651
+          ],
+          [
+            0.1243296,
+            52.2041236
+          ],
+          [
+            0.1243059,
+            52.2041149
+          ],
+          [
+            0.1242109,
+            52.20408
+          ],
+          [
+            0.1242022,
+            52.204077
+          ],
+          [
+            0.1241943,
+            52.2040742
+          ],
+          [
+            0.1241727,
+            52.204096
+          ],
+          [
+            0.1240499,
+            52.20422
+          ],
+          [
+            0.1239796,
+            52.2041937
+          ],
+          [
+            0.1238984,
+            52.2042777
+          ],
+          [
+            0.12378,
+            52.2044003
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "access": "private",
+        "area": "yes",
+        "highway": "service",
+        "operator": "Emmanuel College (University of Cambridge)",
+        "osm_id": 161131113,
+        "osm_type": "way"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1236735,
+            52.2038947
+          ],
+          [
+            0.1237757,
+            52.2040629
+          ],
+          [
+            0.1237974,
+            52.2041095
+          ],
+          [
+            0.1238233,
+            52.2041629
+          ],
+          [
+            0.1238157,
+            52.2041846
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "access": "private",
+        "highway": "footway",
+        "operator": "Emmanuel College (University of Cambridge)",
+        "osm_id": 161131121,
+        "osm_type": "way"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1239778,
+            52.2043365
+          ],
+          [
+            0.1239663,
+            52.2043422
+          ],
+          [
+            0.1240213,
+            52.2043837
+          ],
+          [
+            0.1240765,
+            52.2044254
+          ],
+          [
+            0.1241012,
+            52.2044134
+          ],
+          [
+            0.1239919,
+            52.2043294
+          ],
+          [
+            0.1239778,
+            52.2043365
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "access": "private",
+        "highway": "footway",
+        "operator": "Emmanuel College (University of Cambridge)",
+        "osm_id": 161131124,
+        "osm_type": "way",
+        "tunnel": "yes"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1235095,
+            52.2040552
+          ],
+          [
+            0.1235241,
+            52.2040602
+          ],
+          [
+            0.1235967,
+            52.2040853
+          ],
+          [
+            0.1236844,
+            52.2041142
+          ],
+          [
+            0.1237065,
+            52.2041215
+          ],
+          [
+            0.123723,
+            52.2041269
+          ],
+          [
+            0.1238233,
+            52.2041629
+          ],
+          [
+            0.1238743,
+            52.2041838
+          ],
+          [
+            0.1238899,
+            52.2041945
+          ],
+          [
+            0.1239026,
+            52.2042031
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "access": "private",
+        "highway": "footway",
+        "operator": "Emmanuel College (University of Cambridge)",
+        "osm_id": 161131125,
+        "osm_type": "way"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1240661,
+            52.2040335
+          ],
+          [
+            0.1240772,
+            52.2040233
+          ],
+          [
+            0.1240888,
+            52.2040126
+          ],
+          [
+            0.1241254,
+            52.2039754
+          ],
+          [
+            0.1241626,
+            52.2039378
+          ],
+          [
+            0.1241202,
+            52.2039229
+          ],
+          [
+            0.1240234,
+            52.2040171
+          ],
+          [
+            0.1240421,
+            52.2040242
+          ],
+          [
+            0.1240661,
+            52.2040335
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "access": "private",
+        "area": "yes",
+        "highway": "footway",
+        "operator": "Emmanuel College (University of Cambridge)",
+        "osm_id": 161131126,
+        "osm_type": "way",
+        "tunnel": "yes"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1238899,
+            52.2041945
+          ],
+          [
+            0.1239044,
+            52.2041802
+          ],
+          [
+            0.1240456,
+            52.2040409
+          ],
+          [
+            0.1240421,
+            52.2040242
+          ],
+          [
+            0.1237945,
+            52.204059
+          ],
+          [
+            0.1237757,
+            52.2040629
+          ],
+          [
+            0.1236815,
+            52.2040737
+          ],
+          [
+            0.1235967,
+            52.2040853
+          ],
+          [
+            0.1235549,
+            52.2040924
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "access": "private",
+        "highway": "footway",
+        "operator": "Emmanuel College (University of Cambridge)",
+        "osm_id": 161131128,
+        "osm_type": "way"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1207847,
+            52.2046637
+          ],
+          [
+            0.1206945,
+            52.2046168
+          ],
+          [
+            0.1205007,
+            52.2045563
+          ],
+          [
+            0.1205202,
+            52.2045255
+          ],
+          [
+            0.1204837,
+            52.204516
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "access": "private",
+        "foot": "permissive",
+        "highway": "footway",
+        "indoor": "yes",
+        "level": "0",
+        "name": "Lion Yard",
+        "osm_id": 196742362,
+        "osm_type": "way",
+        "source:name": "local knowledge"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1203789,
+            52.2051477
+          ],
+          [
+            0.1203585,
+            52.2051725
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "access": "private",
+        "bicycle": "no",
+        "foot": "permissive",
+        "highway": "footway",
+        "lit": "yes",
+        "name": "Lion Yard",
+        "osm_id": 225382589,
+        "osm_type": "way",
+        "source:name": "local knowledge"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1227419,
+            52.2042162
+          ],
+          [
+            0.1228633,
+            52.2042572
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "access": "private",
+        "foot": "permissive",
+        "highway": "footway",
+        "lit": "yes",
+        "name": "Grand Arcade",
+        "osm_id": 225382591,
+        "osm_type": "way",
+        "source:name": "local knowledge"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1204837,
+            52.204516
+          ],
+          [
+            0.1204334,
+            52.204497
+          ],
+          [
+            0.1203998,
+            52.2044859
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "highway": "footway",
+        "lit": "yes",
+        "osm_id": 225382592,
+        "osm_type": "way",
+        "source:name": "local knowledge",
+        "surface": "paving_stones"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1203612,
+            52.2044685
+          ],
+          [
+            0.1203523,
+            52.204478
+          ],
+          [
+            0.1203945,
+            52.2044986
+          ],
+          [
+            0.1203663,
+            52.2045362
+          ],
+          [
+            0.1203956,
+            52.2045433
+          ],
+          [
+            0.1204334,
+            52.204497
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "fixme": "Tag with more precise incline value",
+        "highway": "footway",
+        "incline": "up",
+        "lit": "yes",
+        "osm_id": 225385031,
+        "osm_type": "way",
+        "source:name": "local knowledge",
+        "surface": "paving_stones",
+        "wheelchair": "yes"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1202307,
+            52.2044111
+          ],
+          [
+            0.1203612,
+            52.2044685
+          ],
+          [
+            0.1203764,
+            52.2044759
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "highway": "footway",
+        "lit": "yes",
+        "osm_id": 225385032,
+        "osm_type": "way",
+        "source:name": "local knowledge",
+        "surface": "paving_stones"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1204334,
+            52.204497
+          ],
+          [
+            0.1204685,
+            52.2044627
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "highway": "footway",
+        "lit": "yes",
+        "osm_id": 225385033,
+        "osm_type": "way",
+        "source:name": "local knowledge",
+        "surface": "paving_stones"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1203998,
+            52.2044859
+          ],
+          [
+            0.1203764,
+            52.2044759
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "handrail": "yes",
+        "highway": "steps",
+        "incline": "down",
+        "lit": "yes",
+        "osm_id": 225385034,
+        "osm_type": "way",
+        "ramp": "no",
+        "step_count": "5",
+        "surface": "paving_stones",
+        "tactile_paving": "yes"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1221,
+            52.2048647
+          ],
+          [
+            0.1217945,
+            52.2047771
+          ],
+          [
+            0.1214489,
+            52.2046771
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "highway": "service",
+        "name": "Post Office Terrace",
+        "osm_id": 273025319,
+        "osm_type": "way",
+        "source": "survey",
+        "surface": "asphalt"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1217945,
+            52.2047771
+          ],
+          [
+            0.1219422,
+            52.2045683
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "highway": "service",
+        "osm_id": 273025320,
+        "osm_type": "way",
+        "source": "survey",
+        "surface": "asphalt"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.121688,
+            52.2038993
+          ],
+          [
+            0.121946,
+            52.2040004
+          ],
+          [
+            0.1227419,
+            52.2042162
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "access": "private",
+        "foot": "permissive",
+        "highway": "footway",
+        "indoor": "yes",
+        "level": "0",
+        "name": "St Andrew's Arcade",
+        "osm_id": 375371612,
+        "osm_type": "way",
+        "source:name": "Grand Arcade website",
+        "surface": "paved"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1204245,
+            52.2051551
+          ],
+          [
+            0.1206868,
+            52.2047663
+          ],
+          [
+            0.120737,
+            52.2047803
+          ],
+          [
+            0.1207691,
+            52.2047893
+          ],
+          [
+            0.1208176,
+            52.2048028
+          ],
+          [
+            0.1208784,
+            52.2047251
+          ],
+          [
+            0.1214711,
+            52.2048722
+          ],
+          [
+            0.1214879,
+            52.2048494
+          ],
+          [
+            0.1215041,
+            52.2048276
+          ],
+          [
+            0.120953,
+            52.2046859
+          ],
+          [
+            0.1210773,
+            52.2044961
+          ],
+          [
+            0.1211866,
+            52.2043807
+          ],
+          [
+            0.1212881,
+            52.204288
+          ],
+          [
+            0.1215698,
+            52.2040647
+          ],
+          [
+            0.1216881,
+            52.2041334
+          ],
+          [
+            0.1218008,
+            52.2040661
+          ],
+          [
+            0.1218683,
+            52.2040261
+          ],
+          [
+            0.1227046,
+            52.2042547
+          ],
+          [
+            0.1227419,
+            52.2042162
+          ],
+          [
+            0.1227718,
+            52.2041817
+          ],
+          [
+            0.1221563,
+            52.204012
+          ],
+          [
+            0.1219891,
+            52.2039631
+          ],
+          [
+            0.121903,
+            52.2039325
+          ],
+          [
+            0.1218203,
+            52.2038795
+          ],
+          [
+            0.1216656,
+            52.2037988
+          ],
+          [
+            0.1215821,
+            52.2038509
+          ],
+          [
+            0.1213674,
+            52.2039995
+          ],
+          [
+            0.121154,
+            52.2041869
+          ],
+          [
+            0.1209988,
+            52.2043313
+          ],
+          [
+            0.1209046,
+            52.2044331
+          ],
+          [
+            0.1208894,
+            52.2044496
+          ],
+          [
+            0.120775,
+            52.2046192
+          ],
+          [
+            0.1205475,
+            52.2045564
+          ],
+          [
+            0.120567,
+            52.2045295
+          ],
+          [
+            0.1204913,
+            52.2045035
+          ],
+          [
+            0.1204837,
+            52.204516
+          ],
+          [
+            0.1204435,
+            52.2045655
+          ],
+          [
+            0.1206874,
+            52.2046363
+          ],
+          [
+            0.1203346,
+            52.2051378
+          ],
+          [
+            0.1203789,
+            52.2051477
+          ],
+          [
+            0.1204245,
+            52.2051551
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "area": "yes",
+        "highway": "corridor",
+        "level": "0",
+        "osm_id": 375384960,
+        "osm_type": "way",
+        "surface": "paving_stones"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1207847,
+            52.2046637
+          ],
+          [
+            0.120835,
+            52.2046771
+          ],
+          [
+            0.1212594,
+            52.2047878
+          ],
+          [
+            0.1214879,
+            52.2048494
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "access": "private",
+        "bicycle": "no",
+        "foot": "permissive",
+        "highway": "footway",
+        "indoor": "yes",
+        "level": "0",
+        "name": "Lion Yard",
+        "osm_id": 375384961,
+        "osm_type": "way",
+        "source:name": "http://thelionyard.co.uk/UserFiles/Lion_Yard_Brochure.pdf"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.121688,
+            52.2038993
+          ],
+          [
+            0.1215821,
+            52.2038509
+          ],
+          [
+            0.121526,
+            52.2038265
+          ],
+          [
+            0.12123,
+            52.2037096
+          ],
+          [
+            0.1210176,
+            52.2036
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "access": "private",
+        "foot": "permissive",
+        "highway": "footway",
+        "indoor": "yes",
+        "level": "0",
+        "osm_id": 375388146,
+        "osm_type": "way",
+        "source:name": "local knowledge"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.120797,
+            52.2047018
+          ],
+          [
+            0.120737,
+            52.2047803
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "conveying": "forward",
+        "highway": "steps",
+        "incline": "up",
+        "level": "0;1",
+        "osm_id": 375390197,
+        "osm_type": "way"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1202665,
+            52.2042602
+          ],
+          [
+            0.1202241,
+            52.2043086
+          ],
+          [
+            0.1200976,
+            52.2043589
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "handrail": "yes",
+        "highway": "steps",
+        "incline": "down",
+        "osm_id": 375395069,
+        "osm_type": "way"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1218564,
+            52.2031972
+          ],
+          [
+            0.1217808,
+            52.2031798
+          ],
+          [
+            0.1217532,
+            52.2031956
+          ],
+          [
+            0.1210828,
+            52.2035646
+          ],
+          [
+            0.1210176,
+            52.2036
+          ],
+          [
+            0.1204177,
+            52.2041093
+          ],
+          [
+            0.1203775,
+            52.204137
+          ],
+          [
+            0.1203056,
+            52.2041885
+          ],
+          [
+            0.1202665,
+            52.2042602
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "highway": "footway",
+        "layer": "1",
+        "level": "2",
+        "lit": "yes",
+        "osm_id": 375395070,
+        "osm_type": "way",
+        "surface": "asphalt"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1244357,
+            52.2052633
+          ],
+          [
+            0.1237124,
+            52.2055479
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "covered": "yes",
+        "highway": "footway",
+        "lit": "yes",
+        "osm_id": 465404852,
+        "osm_type": "way",
+        "surface": "asphalt"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1202818,
+            52.2040415
+          ],
+          [
+            0.1203769,
+            52.2040809
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "highway": "cycleway",
+        "oneway": "no",
+        "osm_id": 516601011,
+        "osm_type": "way"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1196553,
+            52.203348
+          ],
+          [
+            0.1197432,
+            52.2033711
+          ],
+          [
+            0.1200265,
+            52.2034453
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "access": "private",
+        "highway": "footway",
+        "osm_id": 578617994,
+        "osm_type": "way"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1197432,
+            52.2033711
+          ],
+          [
+            0.1195591,
+            52.2036443
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "access": "private",
+        "highway": "footway",
+        "osm_id": 578617995,
+        "osm_type": "way"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1218039,
+            52.2052927
+          ],
+          [
+            0.1216967,
+            52.2053219
+          ],
+          [
+            0.1216134,
+            52.2053431
+          ],
+          [
+            0.1214069,
+            52.2053978
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "bicycle": "yes",
+        "foot": "yes",
+        "highway": "pedestrian",
+        "hour_off": "16",
+        "hour_on": "10",
+        "maxspeed": "20 mph",
+        "motor_vehicle": "no",
+        "name": "Sidney Street",
+        "osm_id": 760780336,
+        "osm_type": "way",
+        "surface": "asphalt",
+        "taxi": "yes",
+        "wikidata": "Q7509359",
+        "wikimedia_commons": "Category:Sidney Street, Cambridge",
+        "wikipedia": "en:Sidney Street, Cambridge"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1195721,
+            52.2050644
+          ],
+          [
+            0.1196347,
+            52.2049204
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "bicycle": "dismount",
+        "highway": "pedestrian",
+        "lit": "yes",
+        "name": "Petty Cury",
+        "osm_id": 760780337,
+        "osm_type": "way",
+        "source:name": "local knowledge",
+        "surface": "paving_stones"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1206807,
+            52.2035754
+          ],
+          [
+            0.1206063,
+            52.203555
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "handrail": "yes",
+        "highway": "steps",
+        "incline": "up",
+        "layer": "0",
+        "osm_id": 780634407,
+        "osm_type": "way",
+        "ramp": "no",
+        "step_count": "10",
+        "surface": "paving_stones",
+        "tactile_paving": "no"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1199976,
+            52.2036994
+          ],
+          [
+            0.1200171,
+            52.2036717
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "highway": "steps",
+        "level": "1",
+        "operator": "University of Cambridge",
+        "osm_id": 780634408,
+        "osm_type": "way",
+        "step_count": "5"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1203226,
+            52.2037692
+          ],
+          [
+            0.1203366,
+            52.2037493
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "highway": "steps",
+        "level": "1",
+        "operator": "University of Cambridge",
+        "osm_id": 780634409,
+        "osm_type": "way",
+        "step_count": "5"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1203664,
+            52.2037563
+          ],
+          [
+            0.1203366,
+            52.2037493
+          ],
+          [
+            0.1203073,
+            52.2037425
+          ],
+          [
+            0.1202267,
+            52.2038647
+          ],
+          [
+            0.1201831,
+            52.203854
+          ],
+          [
+            0.1201137,
+            52.2039245
+          ],
+          [
+            0.1200905,
+            52.2039449
+          ],
+          [
+            0.1202374,
+            52.2039965
+          ],
+          [
+            0.1202539,
+            52.2039658
+          ],
+          [
+            0.1203441,
+            52.2037979
+          ],
+          [
+            0.1203664,
+            52.2037563
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "area": "yes",
+        "highway": "pedestrian",
+        "level": "1",
+        "operator": "University of Cambridge",
+        "osm_id": 780634410,
+        "osm_type": "way"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1206819,
+            52.203344
+          ],
+          [
+            0.1206955,
+            52.2033477
+          ],
+          [
+            0.1207162,
+            52.2033525
+          ],
+          [
+            0.1207336,
+            52.2033566
+          ],
+          [
+            0.1206436,
+            52.2034853
+          ],
+          [
+            0.1206312,
+            52.2035001
+          ],
+          [
+            0.1205895,
+            52.2035587
+          ],
+          [
+            0.120585,
+            52.2035651
+          ],
+          [
+            0.1205291,
+            52.2036436
+          ],
+          [
+            0.1205126,
+            52.2036668
+          ],
+          [
+            0.120499,
+            52.2036899
+          ],
+          [
+            0.120413,
+            52.2036695
+          ],
+          [
+            0.1203664,
+            52.2037563
+          ],
+          [
+            0.1203366,
+            52.2037493
+          ],
+          [
+            0.1203073,
+            52.2037425
+          ],
+          [
+            0.120228,
+            52.2037242
+          ],
+          [
+            0.1202388,
+            52.2037073
+          ],
+          [
+            0.1202796,
+            52.2036432
+          ],
+          [
+            0.1203378,
+            52.2035517
+          ],
+          [
+            0.1204139,
+            52.2035681
+          ],
+          [
+            0.1205121,
+            52.203589
+          ],
+          [
+            0.12064,
+            52.2034045
+          ],
+          [
+            0.1206819,
+            52.203344
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "area": "yes",
+        "highway": "pedestrian",
+        "level": "2",
+        "operator": "University of Cambridge",
+        "osm_id": 780634411,
+        "osm_type": "way",
+        "surface": "paving_stones",
+        "tunnel": "yes"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1205479,
+            52.2035584
+          ],
+          [
+            0.1205285,
+            52.2035857
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "handrail": "yes",
+        "highway": "steps",
+        "incline": "up",
+        "operator": "University of Cambridge",
+        "osm_id": 780634412,
+        "osm_type": "way",
+        "ramp": "no",
+        "step_count": "4",
+        "surface": "paving_stones",
+        "tactile_paving": "no"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1205803,
+            52.2035105
+          ],
+          [
+            0.1205981,
+            52.2034823
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "handrail": "yes",
+        "highway": "steps",
+        "incline": "down",
+        "operator": "University of Cambridge",
+        "osm_id": 780634413,
+        "osm_type": "way",
+        "ramp": "no",
+        "step_count": "4",
+        "surface": "paving_stones",
+        "tactile_paving": "no"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1207326,
+            52.2032955
+          ],
+          [
+            0.1206955,
+            52.2033477
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "handrail": "yes",
+        "highway": "steps",
+        "incline": "up",
+        "operator": "University of Cambridge",
+        "osm_id": 780634415,
+        "osm_type": "way",
+        "step_count": "18"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1207536,
+            52.2033007
+          ],
+          [
+            0.1207162,
+            52.2033525
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "handrail": "yes",
+        "highway": "steps",
+        "incline": "up",
+        "operator": "University of Cambridge",
+        "osm_id": 780634416,
+        "osm_type": "way",
+        "step_count": "18"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1206063,
+            52.203555
+          ],
+          [
+            0.1206315,
+            52.2035205
+          ],
+          [
+            0.1206806,
+            52.2035339
+          ],
+          [
+            0.1206504,
+            52.2035754
+          ],
+          [
+            0.1205895,
+            52.2035587
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "handrail": "yes",
+        "highway": "steps",
+        "incline": "up",
+        "layer": "1",
+        "osm_id": 780634417,
+        "osm_type": "way",
+        "ramp": "no",
+        "step_count": "20",
+        "surface": "paving_stones",
+        "tactile_paving": "no"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1208279,
+            52.2031822
+          ],
+          [
+            0.1208405,
+            52.2031854
+          ],
+          [
+            0.1208551,
+            52.2031891
+          ],
+          [
+            0.120868,
+            52.2031924
+          ],
+          [
+            0.1207543,
+            52.2033618
+          ],
+          [
+            0.1207439,
+            52.2033592
+          ],
+          [
+            0.1207336,
+            52.2033566
+          ],
+          [
+            0.1207685,
+            52.2033045
+          ],
+          [
+            0.1207536,
+            52.2033007
+          ],
+          [
+            0.1207326,
+            52.2032955
+          ],
+          [
+            0.1207182,
+            52.2032918
+          ],
+          [
+            0.1207444,
+            52.2032528
+          ],
+          [
+            0.1207966,
+            52.2031744
+          ],
+          [
+            0.1208109,
+            52.203178
+          ],
+          [
+            0.1208279,
+            52.2031822
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "area": "yes",
+        "highway": "pedestrian",
+        "level": "1",
+        "operator": "University of Cambridge",
+        "osm_id": 780634418,
+        "osm_type": "way"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1204347,
+            52.2032109
+          ],
+          [
+            0.1204014,
+            52.2032614
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "handrail": "yes",
+        "highway": "steps",
+        "incline": "up",
+        "operator": "University of Cambridge",
+        "osm_id": 780634424,
+        "osm_type": "way",
+        "ramp": "no",
+        "step_count": "18"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1203942,
+            52.2032017
+          ],
+          [
+            0.1203616,
+            52.2032525
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "handrail": "yes",
+        "highway": "steps",
+        "incline": "up",
+        "operator": "University of Cambridge",
+        "osm_id": 780634425,
+        "osm_type": "way",
+        "ramp": "no",
+        "step_count": "18"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1199631,
+            52.2037213
+          ],
+          [
+            0.119932,
+            52.2037673
+          ],
+          [
+            0.1199458,
+            52.2037707
+          ],
+          [
+            0.1199614,
+            52.2037745
+          ],
+          [
+            0.1200266,
+            52.2036782
+          ],
+          [
+            0.1200815,
+            52.2036909
+          ],
+          [
+            0.1200961,
+            52.2036699
+          ],
+          [
+            0.1201408,
+            52.2036056
+          ],
+          [
+            0.1202704,
+            52.2034191
+          ],
+          [
+            0.1203225,
+            52.2034326
+          ],
+          [
+            0.1203864,
+            52.2033397
+          ],
+          [
+            0.1204378,
+            52.2032695
+          ],
+          [
+            0.1204014,
+            52.2032614
+          ],
+          [
+            0.1203616,
+            52.2032525
+          ],
+          [
+            0.1202913,
+            52.2032367
+          ],
+          [
+            0.1201317,
+            52.2034724
+          ],
+          [
+            0.1200972,
+            52.2035233
+          ],
+          [
+            0.1200625,
+            52.2035746
+          ],
+          [
+            0.1200572,
+            52.2035823
+          ],
+          [
+            0.1200369,
+            52.2036123
+          ],
+          [
+            0.119982,
+            52.2035999
+          ],
+          [
+            0.1199746,
+            52.2036112
+          ],
+          [
+            0.1199668,
+            52.203623
+          ],
+          [
+            0.1200216,
+            52.203635
+          ],
+          [
+            0.1199631,
+            52.2037213
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "area": "yes",
+        "highway": "pedestrian",
+        "layer": "0",
+        "level": "2",
+        "operator": "University of Cambridge",
+        "osm_id": 780634428,
+        "osm_type": "way",
+        "surface": "paving_stones",
+        "tunnel": "yes"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1198853,
+            52.2037694
+          ],
+          [
+            0.1198445,
+            52.2037599
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "access": "private",
+        "highway": "steps",
+        "osm_id": 780634439,
+        "osm_type": "way",
+        "step_count": "4"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1198445,
+            52.2037599
+          ],
+          [
+            0.119746,
+            52.2037365
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "access": "private",
+        "highway": "footway",
+        "motor_vehicle": "no",
+        "osm_id": 780634440,
+        "osm_type": "way"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1194179,
+            52.2037226
+          ],
+          [
+            0.1194945,
+            52.2037445
+          ],
+          [
+            0.1195444,
+            52.2037587
+          ],
+          [
+            0.1195679,
+            52.2037655
+          ],
+          [
+            0.1195985,
+            52.2037253
+          ],
+          [
+            0.1194485,
+            52.2036824
+          ],
+          [
+            0.1194179,
+            52.2037226
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "area": "yes",
+        "highway": "pedestrian",
+        "lit": "yes",
+        "osm_id": 780634445,
+        "osm_type": "way",
+        "surface": "paving_stones",
+        "tunnel": "yes"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.123969,
+            52.204646
+          ],
+          [
+            0.1238375,
+            52.2045402
+          ],
+          [
+            0.1236624,
+            52.2044087
+          ],
+          [
+            0.1232958,
+            52.2041912
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "access": "destination",
+        "bicycle": "yes",
+        "cycleway:left": "no",
+        "cycleway:right": "lane",
+        "cycleway:right:lane": "exclusive",
+        "cycleway:right:oneway": "no",
+        "fixme": "Citi7 to be added",
+        "foot": "yes",
+        "highway": "residential",
+        "lit": "yes",
+        "maxspeed": "20 mph",
+        "name": "Emmanuel Street",
+        "name:etymology:wikidata": "Q797892",
+        "oneway": "yes",
+        "oneway:bicycle": "no",
+        "osm_id": 866842581,
+        "osm_type": "way",
+        "psv": "yes",
+        "sidewalk": "both",
+        "sidewalk:both:surface": "asphalt",
+        "smoothness": "good",
+        "source:name": "local knowledge",
+        "surface": "asphalt",
+        "taxi": "yes"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.124118,
+            52.2047659
+          ],
+          [
+            0.123969,
+            52.204646
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "access": "destination",
+        "bicycle": "yes",
+        "cycleway:left": "no",
+        "cycleway:right": "lane",
+        "cycleway:right:lane": "exclusive",
+        "cycleway:right:oneway": "no",
+        "fixme": "Citi7 to be added",
+        "foot": "yes",
+        "highway": "residential",
+        "lit": "yes",
+        "maxspeed": "20 mph",
+        "name": "Emmanuel Street",
+        "name:etymology:wikidata": "Q797892",
+        "oneway": "yes",
+        "oneway:bicycle": "no",
+        "osm_id": 913667434,
+        "osm_type": "way",
+        "psv": "yes",
+        "sidewalk": "both",
+        "sidewalk:both:surface": "asphalt",
+        "smoothness": "good",
+        "source:name": "local knowledge",
+        "surface": "asphalt",
+        "taxi": "yes"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1229042,
+            52.2042081
+          ],
+          [
+            0.1229692,
+            52.2041716
+          ],
+          [
+            0.1230222,
+            52.2041581
+          ],
+          [
+            0.123091,
+            52.204149
+          ],
+          [
+            0.1231559,
+            52.2041531
+          ],
+          [
+            0.1232958,
+            52.2041912
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "est_width": "1.2",
+        "highway": "cycleway",
+        "oneway": "yes",
+        "osm_id": 947874750,
+        "osm_type": "way",
+        "surface": "asphalt"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1232958,
+            52.2041912
+          ],
+          [
+            0.123043,
+            52.2040389
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "access": "destination",
+        "bicycle": "yes",
+        "fixme": "Citi7 to be added",
+        "foot": "yes",
+        "highway": "residential",
+        "lit": "yes",
+        "maxspeed": "20 mph",
+        "name": "Emmanuel Street",
+        "name:etymology:wikidata": "Q797892",
+        "oneway": "yes",
+        "osm_id": 947874751,
+        "osm_type": "way",
+        "psv": "yes",
+        "sidewalk": "both",
+        "sidewalk:both:surface": "paving_stones",
+        "smoothness": "good",
+        "source:name": "local knowledge",
+        "surface": "asphalt",
+        "taxi": "yes"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1236624,
+            52.2044087
+          ],
+          [
+            0.1235589,
+            52.2044697
+          ],
+          [
+            0.1234879,
+            52.2045037
+          ],
+          [
+            0.1234538,
+            52.2045196
+          ],
+          [
+            0.1234057,
+            52.2045348
+          ],
+          [
+            0.1233785,
+            52.2045385
+          ],
+          [
+            0.1233365,
+            52.2045376
+          ],
+          [
+            0.1233115,
+            52.20453
+          ],
+          [
+            0.1232544,
+            52.2045094
+          ],
+          [
+            0.1231833,
+            52.2044822
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "highway": "service",
+        "osm_id": 964521572,
+        "osm_type": "way",
+        "surface": "paving_stones"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1215042,
+            52.2038088
+          ],
+          [
+            0.1213104,
+            52.2037347
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "access": "private",
+        "foot": "permissive",
+        "highway": "footway",
+        "indoor": "yes",
+        "level": "1",
+        "osm_id": 1038848948,
+        "osm_type": "way"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.121673,
+            52.2042076
+          ],
+          [
+            0.1216561,
+            52.2041979
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "highway": "footway",
+        "indoor": "yes",
+        "level": "2",
+        "osm_id": 1038848949,
+        "osm_type": "way"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1216596,
+            52.2042174
+          ],
+          [
+            0.1216433,
+            52.2042076
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "highway": "footway",
+        "indoor": "yes",
+        "level": "2",
+        "osm_id": 1038848950,
+        "osm_type": "way"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1215459,
+            52.2041501
+          ],
+          [
+            0.1215711,
+            52.204164
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "highway": "footway",
+        "level": "1",
+        "osm_id": 1038848951,
+        "osm_type": "way"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1215614,
+            52.204141
+          ],
+          [
+            0.121587,
+            52.2041548
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "highway": "footway",
+        "level": "1",
+        "osm_id": 1038848952,
+        "osm_type": "way"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.121587,
+            52.2041548
+          ],
+          [
+            0.1216561,
+            52.2041979
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "conveying": "yes",
+        "highway": "steps",
+        "incline": "up",
+        "level": "1;2",
+        "osm_id": 1038848953,
+        "osm_type": "way"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1215711,
+            52.204164
+          ],
+          [
+            0.1216433,
+            52.2042076
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "conveying": "yes",
+        "highway": "steps",
+        "incline": "up",
+        "level": "1;2",
+        "osm_id": 1038848954,
+        "osm_type": "way"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1219417,
+            52.2039798
+          ],
+          [
+            0.1217555,
+            52.2038795
+          ],
+          [
+            0.1215314,
+            52.2038164
+          ],
+          [
+            0.1215042,
+            52.2038088
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "access": "private",
+        "foot": "permissive",
+        "highway": "footway",
+        "indoor": "yes",
+        "level": "1",
+        "osm_id": 1038848955,
+        "osm_type": "way"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1217602,
+            52.2041152
+          ],
+          [
+            0.1217424,
+            52.2041028
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "foot": "permissive",
+        "highway": "footway",
+        "indoor": "yes",
+        "level": "1",
+        "osm_id": 1038848956,
+        "osm_type": "way"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1217364,
+            52.2041287
+          ],
+          [
+            0.1217176,
+            52.2041169
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "foot": "permissive",
+        "highway": "footway",
+        "indoor": "yes",
+        "level": "1",
+        "osm_id": 1038848957,
+        "osm_type": "way"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1217424,
+            52.2041028
+          ],
+          [
+            0.1216144,
+            52.2040289
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "access": "private",
+        "conveying": "forward",
+        "foot": "permissive",
+        "highway": "steps",
+        "incline": "down",
+        "indoor": "yes",
+        "level": "0;1",
+        "osm_id": 1038848958,
+        "osm_type": "way"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1215911,
+            52.204045
+          ],
+          [
+            0.1217176,
+            52.2041169
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "access": "private",
+        "conveying": "forward",
+        "foot": "permissive",
+        "highway": "steps",
+        "incline": "up",
+        "indoor": "yes",
+        "level": "0;1",
+        "osm_id": 1038848959,
+        "osm_type": "way"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1215498,
+            52.2039882
+          ],
+          [
+            0.1216144,
+            52.2040289
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "access": "private",
+        "foot": "permissive",
+        "highway": "footway",
+        "indoor": "yes",
+        "level": "0",
+        "osm_id": 1038848960,
+        "osm_type": "way",
+        "surface": "paved"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1215224,
+            52.2040035
+          ],
+          [
+            0.1215911,
+            52.204045
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "access": "private",
+        "foot": "permissive",
+        "highway": "footway",
+        "indoor": "yes",
+        "level": "0",
+        "osm_id": 1038848961,
+        "osm_type": "way",
+        "surface": "paved"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1221726,
+            52.2048865
+          ],
+          [
+            0.1221,
+            52.2048647
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "highway": "service",
+        "layer": "-1",
+        "maxheight:signed": "no",
+        "name": "Post Office Terrace",
+        "osm_id": 1039074776,
+        "osm_type": "way",
+        "source": "survey",
+        "tunnel": "building_passage"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1223123,
+            52.2049065
+          ],
+          [
+            0.1221726,
+            52.2048865
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "highway": "service",
+        "name": "Post Office Terrace",
+        "osm_id": 1039074777,
+        "osm_type": "way",
+        "source": "survey",
+        "surface": "asphalt"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1215042,
+            52.2038088
+          ],
+          [
+            0.1214675,
+            52.203836
+          ],
+          [
+            0.1212693,
+            52.2039783
+          ],
+          [
+            0.1211286,
+            52.2041031
+          ],
+          [
+            0.1209877,
+            52.2042346
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "access": "private",
+        "foot": "permissive",
+        "highway": "footway",
+        "indoor": "yes",
+        "level": "1",
+        "lit": "yes",
+        "osm_id": 1039094500,
+        "osm_type": "way"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1212553,
+            52.2043883
+          ],
+          [
+            0.1213498,
+            52.2043069
+          ],
+          [
+            0.1214732,
+            52.2042045
+          ],
+          [
+            0.1215459,
+            52.2041501
+          ],
+          [
+            0.1215614,
+            52.204141
+          ],
+          [
+            0.1216013,
+            52.2041146
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "access": "private",
+        "foot": "permissive",
+        "highway": "footway",
+        "indoor": "yes",
+        "level": "1",
+        "osm_id": 1039094501,
+        "osm_type": "way"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1223123,
+            52.2049065
+          ],
+          [
+            0.1222203,
+            52.204998
+          ],
+          [
+            0.1219086,
+            52.205242
+          ],
+          [
+            0.1218039,
+            52.2052927
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "access": "destination",
+        "bicycle": "yes",
+        "cycleway:lane": "pictogram",
+        "cycleway:right": "lane",
+        "description": "No motor vehicles except for access",
+        "foot": "yes",
+        "highway": "residential",
+        "lit": "yes",
+        "maxspeed": "20 mph",
+        "name": "Saint Andrew's Street",
+        "name:etymology:wikidata": "Q327116",
+        "note": "this street is not one way, despite appearances; cycles can use it both ways and there is no marked lane (along most of it) but there are now contraflow arrows",
+        "oneway": "yes",
+        "oneway:bicycle": "no",
+        "osm_id": 1039414785,
+        "osm_type": "way",
+        "psv": "yes",
+        "sidewalk": "both",
+        "sidewalk:both:surface": "paving_stones",
+        "source:oneway": "sign at southern end",
+        "surface": "asphalt",
+        "taxi": "yes",
+        "width": "4",
+        "wikidata": "Q7592407",
+        "wikimedia_commons": "Category:St Andrew's Street, Cambridge",
+        "wikipedia": "en:St Andrew's Street, Cambridge"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1216013,
+            52.2041146
+          ],
+          [
+            0.1216838,
+            52.2041606
+          ],
+          [
+            0.1217364,
+            52.2041287
+          ],
+          [
+            0.1217602,
+            52.2041152
+          ],
+          [
+            0.1218534,
+            52.2040581
+          ],
+          [
+            0.1219417,
+            52.2039798
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "access": "private",
+        "foot": "permissive",
+        "highway": "footway",
+        "indoor": "yes",
+        "level": "1",
+        "osm_id": 1043485608,
+        "osm_type": "way"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1206964,
+            52.2036931
+          ],
+          [
+            0.1207363,
+            52.2037617
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "highway": "service",
+        "oneway": "yes",
+        "osm_id": 1183470715,
+        "osm_type": "way",
+        "surface": "asphalt"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1211778,
+            52.2035971
+          ],
+          [
+            0.1210503,
+            52.2034879
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "highway": "service",
+        "layer": "-1",
+        "oneway": "yes",
+        "osm_id": 1183470716,
+        "osm_type": "way",
+        "tunnel": "yes"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1237757,
+            52.2040629
+          ],
+          [
+            0.1237065,
+            52.2041215
+          ],
+          [
+            0.1236861,
+            52.2041388
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "highway": "footway",
+        "osm_id": 1193287991,
+        "osm_type": "way"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1236735,
+            52.2038947
+          ],
+          [
+            0.1235241,
+            52.2040602
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "highway": "footway",
+        "osm_id": 1193287992,
+        "osm_type": "way"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1186494,
+            52.2055432
+          ],
+          [
+            0.1186673,
+            52.205514
+          ],
+          [
+            0.1187207,
+            52.2051515
+          ],
+          [
+            0.1187472,
+            52.2050955
+          ],
+          [
+            0.1187706,
+            52.2050526
+          ],
+          [
+            0.1187862,
+            52.2050309
+          ],
+          [
+            0.1188018,
+            52.2050183
+          ],
+          [
+            0.1188485,
+            52.2050165
+          ],
+          [
+            0.119148,
+            52.2050376
+          ],
+          [
+            0.1194346,
+            52.2050557
+          ],
+          [
+            0.1195721,
+            52.2050644
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "highway": "footway",
+        "lit": "yes",
+        "name": "Market Hill",
+        "osm_id": 1212634130,
+        "osm_type": "way",
+        "surface": "paving_stones"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1196188,
+            52.2048819
+          ],
+          [
+            0.1196604,
+            52.2048915
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "highway": "footway",
+        "osm_id": 1212634133,
+        "osm_type": "way",
+        "surface": "paving_stones"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1192851,
+            52.2057762
+          ],
+          [
+            0.1193241,
+            52.2057439
+          ],
+          [
+            0.1193506,
+            52.2057129
+          ],
+          [
+            0.1193655,
+            52.2056825
+          ],
+          [
+            0.1194707,
+            52.20517
+          ],
+          [
+            0.1194726,
+            52.2051293
+          ],
+          [
+            0.1194751,
+            52.2051008
+          ],
+          [
+            0.1194741,
+            52.2050861
+          ],
+          [
+            0.1194661,
+            52.2050745
+          ],
+          [
+            0.1194533,
+            52.2050639
+          ],
+          [
+            0.1194346,
+            52.2050557
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "highway": "footway",
+        "name": "Market Hill",
+        "osm_id": 1212634134,
+        "osm_type": "way",
+        "surface": "paving_stones"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1237757,
+            52.2040629
+          ],
+          [
+            0.1239044,
+            52.2041802
+          ],
+          [
+            0.1239323,
+            52.2042017
+          ],
+          [
+            0.1238057,
+            52.2043283
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "highway": "footway",
+        "layer": "-1",
+        "osm_id": 1263759047,
+        "osm_type": "way"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1240421,
+            52.2040242
+          ],
+          [
+            0.1241552,
+            52.2039082
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "highway": "footway",
+        "layer": "-1",
+        "osm_id": 1263759048,
+        "osm_type": "way"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1215574,
+            52.2037984
+          ],
+          [
+            0.121526,
+            52.2038265
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "highway": "footway",
+        "level": "0",
+        "osm_id": 1301086366,
+        "osm_type": "way",
+        "surface": "paving_stones"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1210503,
+            52.2034879
+          ],
+          [
+            0.1210145,
+            52.2034789
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "highway": "service",
+        "oneway": "yes",
+        "osm_id": 1366622267,
+        "osm_type": "way",
+        "surface": "asphalt"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1201041,
+            52.2041799
+          ],
+          [
+            0.1200559,
+            52.2042679
+          ],
+          [
+            0.1201177,
+            52.2043219
+          ],
+          [
+            0.1201934,
+            52.2043001
+          ],
+          [
+            0.1201842,
+            52.2042196
+          ],
+          [
+            0.1202234,
+            52.204087
+          ],
+          [
+            0.1201041,
+            52.2041799
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "highway": "services",
+        "osm_id": 1366622751,
+        "osm_type": "way",
+        "toilets": "no"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1218554,
+            52.2031405
+          ],
+          [
+            0.1218564,
+            52.2031972
+          ],
+          [
+            0.1218645,
+            52.2032078
+          ],
+          [
+            0.1218834,
+            52.2032177
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "highway": "service",
+        "maxheight": "2.7",
+        "motor_vehicle": "customers",
+        "osm_id": 1366626354,
+        "osm_type": "way",
+        "service": "driveway",
+        "smoothness": "excellent",
+        "surface": "bricks"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1220893,
+            52.2032683
+          ],
+          [
+            0.1221175,
+            52.2032723
+          ],
+          [
+            0.1221591,
+            52.2032697
+          ],
+          [
+            0.1222247,
+            52.2032332
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "highway": "service",
+        "maxheight": "2.7",
+        "motor_vehicle": "customers",
+        "osm_id": 1366626355,
+        "osm_type": "way",
+        "service": "driveway",
+        "smoothness": "excellent",
+        "surface": "bricks"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1206964,
+            52.2036931
+          ],
+          [
+            0.1203504,
+            52.2039839
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "alt_name": "Woodburn Way",
+        "cyclestreets_id": "11730",
+        "cycleway:left": "no",
+        "cycleway:right": "lane",
+        "cycleway:right:oneway": "-1",
+        "cycleway:right:width": "1.25",
+        "highway": "unclassified",
+        "lanes": "1",
+        "lit": "yes",
+        "maxspeed": "20 mph",
+        "name": "Corn Exchange Street",
+        "oneway": "yes",
+        "oneway:bicycle": "no",
+        "osm_id": 1366627900,
+        "osm_type": "way",
+        "sidewalk": "left",
+        "source:alt_name": "https://www.camcycle.org.uk/magazine/newsletter75/article7/",
+        "source:name": "local knowledge",
+        "surface": "asphalt",
+        "wikidata": "Q5171025",
+        "wikimedia_commons": "Category:Corn Exchange Street, Cambridge",
+        "wikipedia": "en:Corn Exchange Street"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1203504,
+            52.2039839
+          ],
+          [
+            0.1202517,
+            52.2040038
+          ],
+          [
+            0.1200018,
+            52.2042194
+          ],
+          [
+            0.1200242,
+            52.2042421
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "footway": "sidewalk",
+        "highway": "footway",
+        "level": "1",
+        "osm_id": 1366627902,
+        "osm_type": "way",
+        "surface": "asphalt",
+        "width": "1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1202818,
+            52.2040415
+          ],
+          [
+            0.1202234,
+            52.204087
+          ],
+          [
+            0.1201041,
+            52.2041799
+          ],
+          [
+            0.1200242,
+            52.2042421
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "alt_name": "Woodburn Way",
+        "cyclestreets_id": "11730",
+        "cycleway:left": "no",
+        "cycleway:right": "lane",
+        "cycleway:right:oneway": "-1",
+        "cycleway:right:width": "1.25",
+        "highway": "unclassified",
+        "lanes": "1",
+        "lit": "yes",
+        "maxspeed": "20 mph",
+        "name": "Corn Exchange Street",
+        "oneway": "yes",
+        "oneway:bicycle": "no",
+        "osm_id": 1366627903,
+        "osm_type": "way",
+        "sidewalk": "no",
+        "source:alt_name": "https://www.camcycle.org.uk/magazine/newsletter75/article7/",
+        "source:name": "local knowledge",
+        "surface": "asphalt",
+        "wikidata": "Q5171025",
+        "wikimedia_commons": "Category:Corn Exchange Street, Cambridge",
+        "wikipedia": "en:Corn Exchange Street"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1203504,
+            52.2039839
+          ],
+          [
+            0.1203165,
+            52.2040123
+          ],
+          [
+            0.1202818,
+            52.2040415
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "alt_name": "Woodburn Way",
+        "cyclestreets_id": "11730",
+        "cycleway:left": "lane",
+        "cycleway:left:oneway": "yes",
+        "cycleway:right:oneway": "-1",
+        "cycleway:right:width": "1.25",
+        "highway": "unclassified",
+        "lanes": "1",
+        "lit": "yes",
+        "maxspeed": "20 mph",
+        "name": "Corn Exchange Street",
+        "oneway": "yes",
+        "oneway:bicycle": "no",
+        "osm_id": 1366628986,
+        "osm_type": "way",
+        "sidewalk": "no",
+        "source:alt_name": "https://www.camcycle.org.uk/magazine/newsletter75/article7/",
+        "source:name": "local knowledge",
+        "surface": "asphalt",
+        "wikidata": "Q5171025",
+        "wikimedia_commons": "Category:Corn Exchange Street, Cambridge",
+        "wikipedia": "en:Corn Exchange Street"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1197966,
+            52.2031959
+          ],
+          [
+            0.1197864,
+            52.2032116
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "highway": "footway",
+        "osm_id": 1372058914,
+        "osm_type": "way",
+        "surface": "metal"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1211374,
+            52.2032677
+          ],
+          [
+            0.1211079,
+            52.2032597
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "highway": "footway",
+        "osm_id": 1373378886,
+        "osm_type": "way"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.120835,
+            52.2046771
+          ],
+          [
+            0.120797,
+            52.2047018
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "access": "private",
+        "foot": "permissive",
+        "highway": "footway",
+        "indoor": "yes",
+        "level": "0",
+        "name": "Grand Arcade",
+        "osm_id": 1414723264,
+        "osm_type": "way",
+        "source:name": "local knowledge",
+        "surface": "paved"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1207691,
+            52.2047893
+          ],
+          [
+            0.1208259,
+            52.2047108
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "conveying": "forward",
+        "highway": "steps",
+        "incline": "down",
+        "level": "0;1",
+        "osm_id": 1414723265,
+        "osm_type": "way"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1215574,
+            52.2037984
+          ],
+          [
+            0.1215314,
+            52.2038164
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "highway": "footway",
+        "level": "1",
+        "osm_id": 1415126497,
+        "osm_type": "way",
+        "surface": "paving_stones"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.1215561,
+            52.2051836
+          ],
+          [
+            0.1212605,
+            52.2051195
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "highway": "service",
+        "osm_id": 1430545687,
+        "osm_type": "way",
+        "service": "alley",
+        "surface": "concrete:plates"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            0.121485,
+            52.2049398
+          ],
+          [
+            0.1215904,
+            52.2049619
+          ]
+        ],
+        "type": "LineString"
+      },
+      "properties": {
+        "highway": "footway",
+        "osm_id": 1455814630,
+        "osm_type": "way"
+      },
+      "type": "Feature"
+    }
+  ],
+  "type": "FeatureCollection"
+}

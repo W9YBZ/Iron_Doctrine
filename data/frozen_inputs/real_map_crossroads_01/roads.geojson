@@ -1,0 +1,50 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "main_east_west",
+        "highway": "secondary",
+        "name": "Main Street"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [0.0, 90.0],
+          [320.0, 90.0]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "cross_north_south",
+        "highway": "secondary",
+        "name": "Cross Avenue"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [160.0, 0.0],
+          [160.0, 240.0]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "warehouse_branch",
+        "highway": "service",
+        "name": "Warehouse Spur"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [240.0, 90.0],
+          [240.0, 240.0]
+        ]
+      }
+    }
+  ]
+}

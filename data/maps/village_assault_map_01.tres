@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="MapDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://src/sim/data/map_definition.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+map_id = "village_assault_map_01"
+display_name = "Village Assault Map"
+map_size = Vector2i(24, 18)
+cell_size = 64
+ground_rows = PackedStringArray("........................", "...rrr..................", "....rrr...........hhh...", "....rrr...........hhh...", "....r.............hhh...", "....r...................", "....r...................", "....r...................", "....r...................", "....r...................", "..............u.....rrr.", "..............hh....rrr.", "..............hh....rrr.", "........................", "........................", "........................", "........................", "........................")
+feature_rows = PackedStringArray("........................", "........................", "..ff....................", "..ff....................", "..ff......bbbb..........", "..........bbbb..........", "..........bbbb..........", "........................", "...........fff..........", "...........fff..........", "...........fff....bbb...", "...................bbb..", "...................bbb..", "....bbb.................", "....bbb.................", "........................", "........................", "........................")
+named_anchors = {
+"ridge_alpha": Vector2(1216, 192),
+"village_center": Vector2(864, 640)
+}
+feature_metadata = {
+"10:4": {
+"entry_label": "north square house",
+"label": "Village Square House"
+},
+"19:10": {
+"entry_label": "roadside barn",
+"label": "Roadside Barn"
+}
+}

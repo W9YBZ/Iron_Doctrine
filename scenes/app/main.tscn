@@ -1,0 +1,27 @@
+[gd_scene load_steps=8 format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/battlefield/battlefield_root.tscn" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/ui/hud.tscn" id="2"]
+[ext_resource type="PackedScene" path="res://scenes/ui/unit_panel.tscn" id="3"]
+[ext_resource type="PackedScene" path="res://scenes/ui/doctrine_panel.tscn" id="4"]
+[ext_resource type="PackedScene" path="res://scenes/ui/replay_panel.tscn" id="5"]
+[ext_resource type="PackedScene" path="res://scenes/debug/event_log_panel.tscn" id="6"]
+[ext_resource type="PackedScene" path="res://scenes/ui/benchmark_panel.tscn" id="7"]
+
+[node name="Main" type="Node"]
+
+[node name="BattlefieldRoot" parent="." instance=ExtResource("1")]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="HUD" parent="CanvasLayer" instance=ExtResource("2")]
+
+[node name="UnitPanel" parent="CanvasLayer" instance=ExtResource("3")]
+
+[node name="DoctrinePanel" parent="CanvasLayer" instance=ExtResource("4")]
+
+[node name="ReplayPanel" parent="CanvasLayer" instance=ExtResource("5")]
+
+[node name="EventLogPanel" parent="CanvasLayer" instance=ExtResource("6")]
+
+[node name="BenchmarkPanel" parent="CanvasLayer" instance=ExtResource("7")]

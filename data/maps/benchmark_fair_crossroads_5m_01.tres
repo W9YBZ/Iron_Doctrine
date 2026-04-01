@@ -1,0 +1,114 @@
+[gd_resource type="Resource" script_class="MapDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://src/sim/data/map_definition.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+map_id = "benchmark_fair_crossroads_5m_01"
+display_name = "Benchmark Fair Crossroads 5m"
+map_size = Vector2i(48, 32)
+cell_size = 16
+meters_per_cell = 5.0
+ground_rows = PackedStringArray(".......................rr.......................", ".......................rr.......................", ".......................rr.......................", ".......................rr.......................", ".......................rr.......................", ".......................rr.......................", ".......................rr.......................", ".......................rr.......................", ".......................rr.......................", ".......................rr.......................", ".......................rr.......................", ".......................rr.......................", ".......................rr.......................", ".......................rr.......................", ".......................rr.......................", "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr", "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr", ".......................rr.......................", ".......................rr.......................", ".......................rr.......................", ".......................rr.......................", ".......................rr.......................", ".......................rr.......................", ".......................rr.......................", ".......................rr.......................", ".......................rr.......................", ".......................rr.......................", ".......................rr.......................", ".......................rr.......................", ".......................rr.......................", ".......................rr.......................", ".......................rr.......................")
+feature_rows = PackedStringArray("................................................", "................................................", "................................................", "................................................", "....ffff................................ffff....", "....ffff................................ffff....", "....ffff................................ffff....", "....ffff................................ffff....", "................................................", "...................bbb....bbb...................", ".........eeeeebbb..bbb....bbb..bbbeeeee.........", "..............bbb..bbb....bbb..bbb..............", "..............bbb..............bbb..............", "......bbb..............................bbb......", "......bbb...........ee....ee...........bbb......", "................................................", "................................................", "......bbb...........ee....ee...........bbb......", "......bbb..............................bbb......", "..............bbb..............bbb..............", "..............bbb..bbb....bbb..bbb..............", ".........eeeeebbb..bbb....bbb..bbbeeeee.........", "...................bbb....bbb...................", "................................................", "....ffff................................ffff....", "....ffff................................ffff....", "....ffff................................ffff....", "....ffff................................ffff....", "................................................", "................................................", "................................................", "................................................")
+named_anchors = {
+"crossroads_center": Vector2(384, 256),
+"east_spawn": Vector2(680, 264),
+"east_strongpoint": Vector2(520, 264),
+"north_approach": Vector2(384, 136),
+"south_approach": Vector2(384, 376),
+"west_spawn": Vector2(88, 264),
+"west_strongpoint": Vector2(248, 264)
+}
+feature_metadata = {
+"15:11": {
+"building": "benchmark",
+"entry_side": "east",
+"entry_label": "west inner north",
+"label": "West Inner North",
+"source_id": "west_north_1"
+},
+"15:20": {
+"building": "benchmark",
+"entry_side": "east",
+"entry_label": "west inner south",
+"label": "West Inner South",
+"source_id": "west_south_1"
+},
+"20:10": {
+"building": "benchmark",
+"entry_side": "east",
+"entry_label": "west inner forward",
+"label": "West Inner Forward",
+"source_id": "west_north_2"
+},
+"20:21": {
+"building": "benchmark",
+"entry_side": "east",
+"entry_label": "west inner rear",
+"label": "West Inner Rear",
+"source_id": "west_south_2"
+},
+"27:10": {
+"building": "benchmark",
+"entry_side": "west",
+"entry_label": "east inner forward",
+"label": "East Inner Forward",
+"source_id": "east_north_1"
+},
+"27:21": {
+"building": "benchmark",
+"entry_side": "west",
+"entry_label": "east inner rear",
+"label": "East Inner Rear",
+"source_id": "east_south_1"
+},
+"32:11": {
+"building": "benchmark",
+"entry_side": "west",
+"entry_label": "east inner north",
+"label": "East Inner North",
+"source_id": "east_north_2"
+},
+"32:20": {
+"building": "benchmark",
+"entry_side": "west",
+"entry_label": "east inner south",
+"label": "East Inner South",
+"source_id": "east_south_2"
+},
+"7:13": {
+"building": "benchmark",
+"entry_side": "east",
+"entry_label": "west spawn north",
+"label": "West Spawn North",
+"source_id": "west_spawn_north"
+},
+"7:17": {
+"building": "benchmark",
+"entry_side": "east",
+"entry_label": "west spawn south",
+"label": "West Spawn South",
+"source_id": "west_spawn_south"
+},
+"40:13": {
+"building": "benchmark",
+"entry_side": "west",
+"entry_label": "east spawn north",
+"label": "East Spawn North",
+"source_id": "east_spawn_north"
+},
+"40:17": {
+"building": "benchmark",
+"entry_side": "west",
+"entry_label": "east spawn south",
+"label": "East Spawn South",
+"source_id": "east_spawn_south"
+}
+}
+source_metadata = {
+"benchmark_role": "fair_symmetric_authored_map",
+"design_notes": "Mirrored vertical layout with neutral central crossroads, mirrored strongpoints, mirrored spawn houses, and equal road access.",
+"source_kind": "authored_benchmark_map",
+"symmetry": "vertical_mirror"
+}

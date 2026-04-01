@@ -1,0 +1,2723 @@
+{
+  "cell_size": 64,
+  "display_name": "OSM Cambridge Hobson 01",
+  "feature_metadata": {
+    "0:0": {
+      "building": "university",
+      "center_x_meters": -135.921,
+      "center_y_meters": -113.23,
+      "label": "Cockcroft Building",
+      "source_id": "Cockcroft Building"
+    },
+    "0:1": {
+      "building": "university",
+      "center_x_meters": -135.921,
+      "center_y_meters": -113.23,
+      "label": "Cockcroft Building",
+      "source_id": "Cockcroft Building"
+    },
+    "0:11": {
+      "building": "yes",
+      "center_x_meters": -151.223,
+      "center_y_meters": 111.874,
+      "label": "Building 60",
+      "source_id": "building_60"
+    },
+    "0:12": {
+      "building": "retail",
+      "center_x_meters": -149.889,
+      "center_y_meters": 118.733,
+      "label": "Building 61",
+      "source_id": "building_61"
+    },
+    "0:4": {
+      "building": "yes",
+      "center_x_meters": -136.379,
+      "center_y_meters": -15.558,
+      "label": "Corn Exchange",
+      "source_id": "Corn Exchange"
+    },
+    "0:5": {
+      "building": "university",
+      "center_x_meters": -152.39,
+      "center_y_meters": -18.718,
+      "label": "4 Parsons Court",
+      "source_id": "4 Parsons Court"
+    },
+    "0:6": {
+      "building": "yes",
+      "center_x_meters": -136.379,
+      "center_y_meters": -15.558,
+      "label": "Corn Exchange",
+      "source_id": "Corn Exchange"
+    },
+    "0:7": {
+      "building": "yes",
+      "center_x_meters": -136.379,
+      "center_y_meters": -15.558,
+      "label": "Corn Exchange",
+      "source_id": "Corn Exchange"
+    },
+    "10:0": {
+      "building": "hotel",
+      "center_x_meters": -12.054,
+      "center_y_meters": -92.127,
+      "label": "Hilton Cambridge City Centre",
+      "source_id": "Hilton Cambridge City Centre"
+    },
+    "10:1": {
+      "building": "hotel",
+      "center_x_meters": -12.054,
+      "center_y_meters": -92.127,
+      "label": "Hilton Cambridge City Centre",
+      "source_id": "Hilton Cambridge City Centre"
+    },
+    "10:10": {
+      "building": "university",
+      "center_x_meters": 54.731,
+      "center_y_meters": 99.703,
+      "label": "Christ's College Library",
+      "source_id": "Christ's College Library"
+    },
+    "10:11": {
+      "building": "university",
+      "center_x_meters": 54.731,
+      "center_y_meters": 99.703,
+      "label": "Christ's College Library",
+      "source_id": "Christ's College Library"
+    },
+    "10:2": {
+      "building": "retail",
+      "center_x_meters": 54.254,
+      "center_y_meters": -60.974,
+      "label": "John Lewis",
+      "source_id": "John Lewis"
+    },
+    "10:3": {
+      "building": "retail",
+      "center_x_meters": 54.254,
+      "center_y_meters": -60.974,
+      "label": "John Lewis",
+      "source_id": "John Lewis"
+    },
+    "10:4": {
+      "building": "retail",
+      "center_x_meters": 6.209,
+      "center_y_meters": -20.736,
+      "label": "Grand Arcade",
+      "source_id": "Grand Arcade"
+    },
+    "10:5": {
+      "building": "retail",
+      "center_x_meters": 6.209,
+      "center_y_meters": -20.736,
+      "label": "Grand Arcade",
+      "source_id": "Grand Arcade"
+    },
+    "10:6": {
+      "building": "civic",
+      "center_x_meters": 35.392,
+      "center_y_meters": 7.333,
+      "label": "Building 49",
+      "source_id": "building_49"
+    },
+    "10:7": {
+      "building": "retail",
+      "center_x_meters": 29.391,
+      "center_y_meters": 32.329,
+      "label": "Building 83",
+      "source_id": "building_83"
+    },
+    "10:8": {
+      "building": "retail",
+      "center_x_meters": 29.391,
+      "center_y_meters": 32.329,
+      "label": "Building 83",
+      "source_id": "building_83"
+    },
+    "10:9": {
+      "building": "retail",
+      "center_x_meters": 21.292,
+      "center_y_meters": 36.446,
+      "label": "Building 50",
+      "source_id": "building_50"
+    },
+    "11:0": {
+      "building": "retail",
+      "center_x_meters": 86.933,
+      "center_y_meters": -114.566,
+      "label": "Building 39",
+      "source_id": "building_39"
+    },
+    "11:1": {
+      "building": "retail",
+      "center_x_meters": 54.254,
+      "center_y_meters": -60.974,
+      "label": "John Lewis",
+      "source_id": "John Lewis"
+    },
+    "11:10": {
+      "building": "university",
+      "center_x_meters": 54.731,
+      "center_y_meters": 99.703,
+      "label": "Christ's College Library",
+      "source_id": "Christ's College Library"
+    },
+    "11:11": {
+      "building": "university",
+      "center_x_meters": 54.731,
+      "center_y_meters": 99.703,
+      "label": "Christ's College Library",
+      "source_id": "Christ's College Library"
+    },
+    "11:12": {
+      "building": "university",
+      "center_x_meters": 54.731,
+      "center_y_meters": 99.703,
+      "label": "Christ's College Library",
+      "source_id": "Christ's College Library"
+    },
+    "11:2": {
+      "building": "retail",
+      "center_x_meters": 54.254,
+      "center_y_meters": -60.974,
+      "label": "John Lewis",
+      "source_id": "John Lewis"
+    },
+    "11:3": {
+      "building": "retail",
+      "center_x_meters": 78.635,
+      "center_y_meters": -49.751,
+      "label": "Building 79",
+      "source_id": "building_79"
+    },
+    "11:4": {
+      "building": "retail",
+      "center_x_meters": 72.172,
+      "center_y_meters": -33.636,
+      "label": "Building 81",
+      "source_id": "building_81"
+    },
+    "11:5": {
+      "building": "retail",
+      "center_x_meters": 72.172,
+      "center_y_meters": -33.636,
+      "label": "Building 81",
+      "source_id": "building_81"
+    },
+    "11:6": {
+      "building": "civic",
+      "center_x_meters": 35.392,
+      "center_y_meters": 7.333,
+      "label": "Building 49",
+      "source_id": "building_49"
+    },
+    "11:7": {
+      "building": "civic",
+      "center_x_meters": 35.392,
+      "center_y_meters": 7.333,
+      "label": "Building 49",
+      "source_id": "building_49"
+    },
+    "11:8": {
+      "building": "retail",
+      "center_x_meters": 83.811,
+      "center_y_meters": 13.834,
+      "label": "Christ's Lane",
+      "source_id": "Christ's Lane"
+    },
+    "11:9": {
+      "building": "retail",
+      "center_x_meters": 83.811,
+      "center_y_meters": 13.834,
+      "label": "Christ's Lane",
+      "source_id": "Christ's Lane"
+    },
+    "12:0": {
+      "building": "retail",
+      "center_x_meters": 86.933,
+      "center_y_meters": -114.566,
+      "label": "Building 39",
+      "source_id": "building_39"
+    },
+    "12:1": {
+      "building": "retail",
+      "center_x_meters": 86.933,
+      "center_y_meters": -114.566,
+      "label": "Building 39",
+      "source_id": "building_39"
+    },
+    "12:2": {
+      "building": "retail",
+      "center_x_meters": 54.254,
+      "center_y_meters": -60.974,
+      "label": "John Lewis",
+      "source_id": "John Lewis"
+    },
+    "12:3": {
+      "building": "retail",
+      "center_x_meters": 78.635,
+      "center_y_meters": -49.751,
+      "label": "Building 79",
+      "source_id": "building_79"
+    },
+    "12:4": {
+      "building": "retail",
+      "center_x_meters": 72.172,
+      "center_y_meters": -33.636,
+      "label": "Building 81",
+      "source_id": "building_81"
+    },
+    "12:5": {
+      "building": "retail",
+      "center_x_meters": 72.172,
+      "center_y_meters": -33.636,
+      "label": "Building 81",
+      "source_id": "building_81"
+    },
+    "12:6": {
+      "building": "retail",
+      "center_x_meters": 83.811,
+      "center_y_meters": 13.834,
+      "label": "Christ's Lane",
+      "source_id": "Christ's Lane"
+    },
+    "12:7": {
+      "building": "retail",
+      "center_x_meters": 83.811,
+      "center_y_meters": 13.834,
+      "label": "Christ's Lane",
+      "source_id": "Christ's Lane"
+    },
+    "12:8": {
+      "building": "retail",
+      "center_x_meters": 83.811,
+      "center_y_meters": 13.834,
+      "label": "Christ's Lane",
+      "source_id": "Christ's Lane"
+    },
+    "12:9": {
+      "building": "retail",
+      "center_x_meters": 83.811,
+      "center_y_meters": 13.834,
+      "label": "Christ's Lane",
+      "source_id": "Christ's Lane"
+    },
+    "13:0": {
+      "building": "retail",
+      "center_x_meters": 86.933,
+      "center_y_meters": -114.566,
+      "label": "Building 39",
+      "source_id": "building_39"
+    },
+    "13:1": {
+      "building": "retail",
+      "center_x_meters": 86.933,
+      "center_y_meters": -114.566,
+      "label": "Building 39",
+      "source_id": "building_39"
+    },
+    "13:2": {
+      "building": "retail",
+      "center_x_meters": 54.254,
+      "center_y_meters": -60.974,
+      "label": "John Lewis",
+      "source_id": "John Lewis"
+    },
+    "13:3": {
+      "building": "retail",
+      "center_x_meters": 54.254,
+      "center_y_meters": -60.974,
+      "label": "John Lewis",
+      "source_id": "John Lewis"
+    },
+    "13:4": {
+      "building": "university",
+      "center_x_meters": 118.313,
+      "center_y_meters": -37.054,
+      "label": "Upper Hall",
+      "source_id": "Upper Hall"
+    },
+    "13:5": {
+      "building": "university",
+      "center_x_meters": 118.313,
+      "center_y_meters": -37.054,
+      "label": "Upper Hall",
+      "source_id": "Upper Hall"
+    },
+    "13:6": {
+      "building": "retail",
+      "center_x_meters": 83.811,
+      "center_y_meters": 13.834,
+      "label": "Christ's Lane",
+      "source_id": "Christ's Lane"
+    },
+    "13:7": {
+      "building": "retail",
+      "center_x_meters": 83.811,
+      "center_y_meters": 13.834,
+      "label": "Christ's Lane",
+      "source_id": "Christ's Lane"
+    },
+    "13:8": {
+      "building": "residential",
+      "center_x_meters": 110.805,
+      "center_y_meters": 38.96,
+      "label": "New Court Cloisters",
+      "source_id": "New Court Cloisters"
+    },
+    "13:9": {
+      "building": "residential",
+      "center_x_meters": 110.805,
+      "center_y_meters": 38.96,
+      "label": "New Court Cloisters",
+      "source_id": "New Court Cloisters"
+    },
+    "14:0": {
+      "building": "apartments",
+      "center_x_meters": 111.659,
+      "center_y_meters": -109.545,
+      "label": "Building 38",
+      "source_id": "building_38"
+    },
+    "14:1": {
+      "building": "apartments",
+      "center_x_meters": 111.659,
+      "center_y_meters": -109.545,
+      "label": "Building 38",
+      "source_id": "building_38"
+    },
+    "14:2": {
+      "building": "university",
+      "center_x_meters": 129.525,
+      "center_y_meters": -78.152,
+      "label": "Porters' Lodge",
+      "source_id": "Porters' Lodge"
+    },
+    "14:3": {
+      "building": "university",
+      "center_x_meters": 118.313,
+      "center_y_meters": -37.054,
+      "label": "Upper Hall",
+      "source_id": "Upper Hall"
+    },
+    "14:4": {
+      "building": "university",
+      "center_x_meters": 118.313,
+      "center_y_meters": -37.054,
+      "label": "Upper Hall",
+      "source_id": "Upper Hall"
+    },
+    "14:5": {
+      "building": "university",
+      "center_x_meters": 118.313,
+      "center_y_meters": -37.054,
+      "label": "Upper Hall",
+      "source_id": "Upper Hall"
+    },
+    "14:6": {
+      "building": "retail",
+      "center_x_meters": 83.811,
+      "center_y_meters": 13.834,
+      "label": "Christ's Lane",
+      "source_id": "Christ's Lane"
+    },
+    "14:7": {
+      "building": "retail",
+      "center_x_meters": 83.811,
+      "center_y_meters": 13.834,
+      "label": "Christ's Lane",
+      "source_id": "Christ's Lane"
+    },
+    "14:8": {
+      "building": "residential",
+      "center_x_meters": 110.805,
+      "center_y_meters": 38.96,
+      "label": "New Court Cloisters",
+      "source_id": "New Court Cloisters"
+    },
+    "15:1": {
+      "building": "university",
+      "center_x_meters": 132.101,
+      "center_y_meters": -78.369,
+      "label": "Essex Building",
+      "source_id": "Essex Building"
+    },
+    "15:2": {
+      "building": "university",
+      "center_x_meters": 129.525,
+      "center_y_meters": -78.152,
+      "label": "Porters' Lodge",
+      "source_id": "Porters' Lodge"
+    },
+    "15:3": {
+      "building": "university",
+      "center_x_meters": 143.293,
+      "center_y_meters": -43.07,
+      "label": "Hall",
+      "source_id": "Hall"
+    },
+    "15:4": {
+      "building": "university",
+      "center_x_meters": 154.15,
+      "center_y_meters": -20.791,
+      "label": "Old Library",
+      "source_id": "Old Library"
+    },
+    "15:5": {
+      "building": "university",
+      "center_x_meters": 154.15,
+      "center_y_meters": -20.791,
+      "label": "Old Library",
+      "source_id": "Old Library"
+    },
+    "15:6": {
+      "building": "university",
+      "center_x_meters": 140.285,
+      "center_y_meters": -2.329,
+      "label": "EMMA042",
+      "source_id": "EMMA042"
+    },
+    "15:7": {
+      "building": "university",
+      "center_x_meters": 140.285,
+      "center_y_meters": -2.329,
+      "label": "EMMA042",
+      "source_id": "EMMA042"
+    },
+    "15:8": {
+      "building": "residential",
+      "center_x_meters": 110.805,
+      "center_y_meters": 38.96,
+      "label": "New Court Cloisters",
+      "source_id": "New Court Cloisters"
+    },
+    "16:3": {
+      "building": "university",
+      "center_x_meters": 143.293,
+      "center_y_meters": -43.07,
+      "label": "Hall",
+      "source_id": "Hall"
+    },
+    "16:4": {
+      "building": "university",
+      "center_x_meters": 154.15,
+      "center_y_meters": -20.791,
+      "label": "Old Library",
+      "source_id": "Old Library"
+    },
+    "16:5": {
+      "building": "university",
+      "center_x_meters": 154.15,
+      "center_y_meters": -20.791,
+      "label": "Old Library",
+      "source_id": "Old Library"
+    },
+    "16:6": {
+      "building": "university",
+      "center_x_meters": 154.15,
+      "center_y_meters": -20.791,
+      "label": "Old Library",
+      "source_id": "Old Library"
+    },
+    "1:0": {
+      "building": "university",
+      "center_x_meters": -135.921,
+      "center_y_meters": -113.23,
+      "label": "Cockcroft Building",
+      "source_id": "Cockcroft Building"
+    },
+    "1:1": {
+      "building": "university",
+      "center_x_meters": -135.921,
+      "center_y_meters": -113.23,
+      "label": "Cockcroft Building",
+      "source_id": "Cockcroft Building"
+    },
+    "1:10": {
+      "building": "retail",
+      "center_x_meters": -57.339,
+      "center_y_meters": 54.98,
+      "label": "Lion Yard",
+      "source_id": "Lion Yard"
+    },
+    "1:11": {
+      "building": "retail",
+      "center_x_meters": -127.088,
+      "center_y_meters": 101.278,
+      "label": "Building 71",
+      "source_id": "building_71"
+    },
+    "1:12": {
+      "building": "retail",
+      "center_x_meters": -122.397,
+      "center_y_meters": 105.785,
+      "label": "Building 66",
+      "source_id": "building_66"
+    },
+    "1:4": {
+      "building": "yes",
+      "center_x_meters": -136.379,
+      "center_y_meters": -15.558,
+      "label": "Corn Exchange",
+      "source_id": "Corn Exchange"
+    },
+    "1:5": {
+      "building": "university",
+      "center_x_meters": -152.39,
+      "center_y_meters": -18.718,
+      "label": "4 Parsons Court",
+      "source_id": "4 Parsons Court"
+    },
+    "1:6": {
+      "building": "yes",
+      "center_x_meters": -136.379,
+      "center_y_meters": -15.558,
+      "label": "Corn Exchange",
+      "source_id": "Corn Exchange"
+    },
+    "1:7": {
+      "building": "retail",
+      "center_x_meters": -128.392,
+      "center_y_meters": 27.674,
+      "label": "Building 16",
+      "source_id": "building_16"
+    },
+    "1:8": {
+      "building": "yes",
+      "center_x_meters": -122.399,
+      "center_y_meters": 47.107,
+      "label": "Building 17",
+      "source_id": "building_17"
+    },
+    "1:9": {
+      "building": "retail",
+      "center_x_meters": -57.339,
+      "center_y_meters": 54.98,
+      "label": "Lion Yard",
+      "source_id": "Lion Yard"
+    },
+    "2:0": {
+      "building": "university",
+      "center_x_meters": -135.921,
+      "center_y_meters": -113.23,
+      "label": "Cockcroft Building",
+      "source_id": "Cockcroft Building"
+    },
+    "2:1": {
+      "building": "university",
+      "center_x_meters": -135.921,
+      "center_y_meters": -113.23,
+      "label": "Cockcroft Building",
+      "source_id": "Cockcroft Building"
+    },
+    "2:10": {
+      "building": "retail",
+      "center_x_meters": -57.339,
+      "center_y_meters": 54.98,
+      "label": "Lion Yard",
+      "source_id": "Lion Yard"
+    },
+    "2:11": {
+      "building": "retail",
+      "center_x_meters": -112.07,
+      "center_y_meters": 110.007,
+      "label": "Building 74",
+      "source_id": "building_74"
+    },
+    "2:12": {
+      "building": "retail",
+      "center_x_meters": -112.07,
+      "center_y_meters": 110.007,
+      "label": "Building 74",
+      "source_id": "building_74"
+    },
+    "2:4": {
+      "building": "yes",
+      "center_x_meters": -136.379,
+      "center_y_meters": -15.558,
+      "label": "Corn Exchange",
+      "source_id": "Corn Exchange"
+    },
+    "2:5": {
+      "building": "yes",
+      "center_x_meters": -136.379,
+      "center_y_meters": -15.558,
+      "label": "Corn Exchange",
+      "source_id": "Corn Exchange"
+    },
+    "2:6": {
+      "building": "yes",
+      "center_x_meters": -121.994,
+      "center_y_meters": 17.096,
+      "label": "Building 57",
+      "source_id": "building_57"
+    },
+    "2:7": {
+      "building": "yes",
+      "center_x_meters": -121.994,
+      "center_y_meters": 17.096,
+      "label": "Building 57",
+      "source_id": "building_57"
+    },
+    "2:8": {
+      "building": "yes",
+      "center_x_meters": -119.826,
+      "center_y_meters": 37.21,
+      "label": "Building 56",
+      "source_id": "building_56"
+    },
+    "2:9": {
+      "building": "office",
+      "center_x_meters": -116.807,
+      "center_y_meters": 60.941,
+      "label": "Building 18",
+      "source_id": "building_18"
+    },
+    "3:10": {
+      "building": "retail",
+      "center_x_meters": -57.339,
+      "center_y_meters": 54.98,
+      "label": "Lion Yard",
+      "source_id": "Lion Yard"
+    },
+    "3:11": {
+      "building": "retail",
+      "center_x_meters": -112.07,
+      "center_y_meters": 110.007,
+      "label": "Building 74",
+      "source_id": "building_74"
+    },
+    "3:12": {
+      "building": "retail",
+      "center_x_meters": -112.07,
+      "center_y_meters": 110.007,
+      "label": "Building 74",
+      "source_id": "building_74"
+    },
+    "3:2": {
+      "building": "yes",
+      "center_x_meters": -79.891,
+      "center_y_meters": -31.615,
+      "label": "Building 04",
+      "source_id": "building_04"
+    },
+    "3:3": {
+      "building": "yes",
+      "center_x_meters": -79.891,
+      "center_y_meters": -31.615,
+      "label": "Building 04",
+      "source_id": "building_04"
+    },
+    "3:4": {
+      "building": "parking",
+      "center_x_meters": -55.321,
+      "center_y_meters": -50.269,
+      "label": "Grand Arcade",
+      "source_id": "Grand Arcade"
+    },
+    "3:5": {
+      "building": "parking",
+      "center_x_meters": -55.321,
+      "center_y_meters": -50.269,
+      "label": "Grand Arcade",
+      "source_id": "Grand Arcade"
+    },
+    "3:6": {
+      "building": "parking",
+      "center_x_meters": -55.321,
+      "center_y_meters": -50.269,
+      "label": "Grand Arcade",
+      "source_id": "Grand Arcade"
+    },
+    "3:7": {
+      "building": "parking",
+      "center_x_meters": -55.321,
+      "center_y_meters": -50.269,
+      "label": "Grand Arcade",
+      "source_id": "Grand Arcade"
+    },
+    "3:8": {
+      "building": "chapel",
+      "center_x_meters": -109.893,
+      "center_y_meters": 35.558,
+      "label": "Cambridge University Catholic Chaplaincy, Chapel of St John Fisher",
+      "source_id": "Cambridge University Catholic Chaplaincy, Chapel of St John Fisher"
+    },
+    "3:9": {
+      "building": "office",
+      "center_x_meters": -116.807,
+      "center_y_meters": 60.941,
+      "label": "Building 18",
+      "source_id": "building_18"
+    },
+    "4:10": {
+      "building": "retail",
+      "center_x_meters": -57.339,
+      "center_y_meters": 54.98,
+      "label": "Lion Yard",
+      "source_id": "Lion Yard"
+    },
+    "4:11": {
+      "building": "retail",
+      "center_x_meters": -91.7,
+      "center_y_meters": 108.069,
+      "label": "Building 69",
+      "source_id": "building_69"
+    },
+    "4:12": {
+      "building": "retail",
+      "center_x_meters": -91.7,
+      "center_y_meters": 108.069,
+      "label": "Building 69",
+      "source_id": "building_69"
+    },
+    "4:2": {
+      "building": "yes",
+      "center_x_meters": -79.891,
+      "center_y_meters": -31.615,
+      "label": "Building 04",
+      "source_id": "building_04"
+    },
+    "4:3": {
+      "building": "retail",
+      "center_x_meters": 6.209,
+      "center_y_meters": -20.736,
+      "label": "Grand Arcade",
+      "source_id": "Grand Arcade"
+    },
+    "4:4": {
+      "building": "retail",
+      "center_x_meters": 6.209,
+      "center_y_meters": -20.736,
+      "label": "Grand Arcade",
+      "source_id": "Grand Arcade"
+    },
+    "4:5": {
+      "building": "retail",
+      "center_x_meters": 6.209,
+      "center_y_meters": -20.736,
+      "label": "Grand Arcade",
+      "source_id": "Grand Arcade"
+    },
+    "4:6": {
+      "building": "retail",
+      "center_x_meters": 6.209,
+      "center_y_meters": -20.736,
+      "label": "Grand Arcade",
+      "source_id": "Grand Arcade"
+    },
+    "4:7": {
+      "building": "retail",
+      "center_x_meters": 6.209,
+      "center_y_meters": -20.736,
+      "label": "Grand Arcade",
+      "source_id": "Grand Arcade"
+    },
+    "4:8": {
+      "building": "retail",
+      "center_x_meters": -57.339,
+      "center_y_meters": 54.98,
+      "label": "Lion Yard",
+      "source_id": "Lion Yard"
+    },
+    "4:9": {
+      "building": "retail",
+      "center_x_meters": -57.339,
+      "center_y_meters": 54.98,
+      "label": "Lion Yard",
+      "source_id": "Lion Yard"
+    },
+    "5:1": {
+      "building": "hotel",
+      "center_x_meters": -12.054,
+      "center_y_meters": -92.127,
+      "label": "Hilton Cambridge City Centre",
+      "source_id": "Hilton Cambridge City Centre"
+    },
+    "5:10": {
+      "building": "retail",
+      "center_x_meters": -57.339,
+      "center_y_meters": 54.98,
+      "label": "Lion Yard",
+      "source_id": "Lion Yard"
+    },
+    "5:11": {
+      "building": "retail",
+      "center_x_meters": -72.68,
+      "center_y_meters": 119.018,
+      "label": "Building 65",
+      "source_id": "building_65"
+    },
+    "5:12": {
+      "building": "retail",
+      "center_x_meters": -61.954,
+      "center_y_meters": 123.462,
+      "label": "Building 68",
+      "source_id": "building_68"
+    },
+    "5:2": {
+      "building": "parking",
+      "center_x_meters": -55.321,
+      "center_y_meters": -50.269,
+      "label": "Grand Arcade",
+      "source_id": "Grand Arcade"
+    },
+    "5:3": {
+      "building": "retail",
+      "center_x_meters": 6.209,
+      "center_y_meters": -20.736,
+      "label": "Grand Arcade",
+      "source_id": "Grand Arcade"
+    },
+    "5:4": {
+      "building": "retail",
+      "center_x_meters": 6.209,
+      "center_y_meters": -20.736,
+      "label": "Grand Arcade",
+      "source_id": "Grand Arcade"
+    },
+    "5:5": {
+      "building": "retail",
+      "center_x_meters": 6.209,
+      "center_y_meters": -20.736,
+      "label": "Grand Arcade",
+      "source_id": "Grand Arcade"
+    },
+    "5:6": {
+      "building": "retail",
+      "center_x_meters": 6.209,
+      "center_y_meters": -20.736,
+      "label": "Grand Arcade",
+      "source_id": "Grand Arcade"
+    },
+    "5:7": {
+      "building": "retail",
+      "center_x_meters": 6.209,
+      "center_y_meters": -20.736,
+      "label": "Grand Arcade",
+      "source_id": "Grand Arcade"
+    },
+    "5:8": {
+      "building": "retail",
+      "center_x_meters": -57.339,
+      "center_y_meters": 54.98,
+      "label": "Lion Yard",
+      "source_id": "Lion Yard"
+    },
+    "5:9": {
+      "building": "retail",
+      "center_x_meters": -57.339,
+      "center_y_meters": 54.98,
+      "label": "Lion Yard",
+      "source_id": "Lion Yard"
+    },
+    "6:1": {
+      "building": "hotel",
+      "center_x_meters": -12.054,
+      "center_y_meters": -92.127,
+      "label": "Hilton Cambridge City Centre",
+      "source_id": "Hilton Cambridge City Centre"
+    },
+    "6:10": {
+      "building": "retail",
+      "center_x_meters": -57.339,
+      "center_y_meters": 54.98,
+      "label": "Lion Yard",
+      "source_id": "Lion Yard"
+    },
+    "6:12": {
+      "building": "retail",
+      "center_x_meters": -57.339,
+      "center_y_meters": 54.98,
+      "label": "Lion Yard",
+      "source_id": "Lion Yard"
+    },
+    "6:2": {
+      "building": "parking",
+      "center_x_meters": -55.321,
+      "center_y_meters": -50.269,
+      "label": "Grand Arcade",
+      "source_id": "Grand Arcade"
+    },
+    "6:3": {
+      "building": "retail",
+      "center_x_meters": 6.209,
+      "center_y_meters": -20.736,
+      "label": "Grand Arcade",
+      "source_id": "Grand Arcade"
+    },
+    "6:4": {
+      "building": "retail",
+      "center_x_meters": 6.209,
+      "center_y_meters": -20.736,
+      "label": "Grand Arcade",
+      "source_id": "Grand Arcade"
+    },
+    "6:5": {
+      "building": "retail",
+      "center_x_meters": 6.209,
+      "center_y_meters": -20.736,
+      "label": "Grand Arcade",
+      "source_id": "Grand Arcade"
+    },
+    "6:6": {
+      "building": "retail",
+      "center_x_meters": 6.209,
+      "center_y_meters": -20.736,
+      "label": "Grand Arcade",
+      "source_id": "Grand Arcade"
+    },
+    "6:7": {
+      "building": "retail",
+      "center_x_meters": 6.209,
+      "center_y_meters": -20.736,
+      "label": "Grand Arcade",
+      "source_id": "Grand Arcade"
+    },
+    "6:8": {
+      "building": "retail",
+      "center_x_meters": -57.339,
+      "center_y_meters": 54.98,
+      "label": "Lion Yard",
+      "source_id": "Lion Yard"
+    },
+    "6:9": {
+      "building": "retail",
+      "center_x_meters": -57.339,
+      "center_y_meters": 54.98,
+      "label": "Lion Yard",
+      "source_id": "Lion Yard"
+    },
+    "7:0": {
+      "building": "hotel",
+      "center_x_meters": -12.054,
+      "center_y_meters": -92.127,
+      "label": "Hilton Cambridge City Centre",
+      "source_id": "Hilton Cambridge City Centre"
+    },
+    "7:1": {
+      "building": "hotel",
+      "center_x_meters": -12.054,
+      "center_y_meters": -92.127,
+      "label": "Hilton Cambridge City Centre",
+      "source_id": "Hilton Cambridge City Centre"
+    },
+    "7:10": {
+      "building": "church",
+      "center_x_meters": -0.767,
+      "center_y_meters": 77.622,
+      "label": "St Andrew The Great",
+      "source_id": "St Andrew The Great"
+    },
+    "7:11": {
+      "building": "retail",
+      "center_x_meters": -57.339,
+      "center_y_meters": 54.98,
+      "label": "Lion Yard",
+      "source_id": "Lion Yard"
+    },
+    "7:12": {
+      "building": "retail",
+      "center_x_meters": -57.339,
+      "center_y_meters": 54.98,
+      "label": "Lion Yard",
+      "source_id": "Lion Yard"
+    },
+    "7:2": {
+      "building": "parking",
+      "center_x_meters": -55.321,
+      "center_y_meters": -50.269,
+      "label": "Grand Arcade",
+      "source_id": "Grand Arcade"
+    },
+    "7:3": {
+      "building": "retail",
+      "center_x_meters": 6.209,
+      "center_y_meters": -20.736,
+      "label": "Grand Arcade",
+      "source_id": "Grand Arcade"
+    },
+    "7:4": {
+      "building": "retail",
+      "center_x_meters": 6.209,
+      "center_y_meters": -20.736,
+      "label": "Grand Arcade",
+      "source_id": "Grand Arcade"
+    },
+    "7:5": {
+      "building": "retail",
+      "center_x_meters": 6.209,
+      "center_y_meters": -20.736,
+      "label": "Grand Arcade",
+      "source_id": "Grand Arcade"
+    },
+    "7:6": {
+      "building": "retail",
+      "center_x_meters": -5.119,
+      "center_y_meters": 18.758,
+      "label": "Building 44",
+      "source_id": "building_44"
+    },
+    "7:7": {
+      "building": "retail",
+      "center_x_meters": -5.119,
+      "center_y_meters": 18.758,
+      "label": "Building 44",
+      "source_id": "building_44"
+    },
+    "7:8": {
+      "building": "retail",
+      "center_x_meters": -5.119,
+      "center_y_meters": 18.758,
+      "label": "Building 44",
+      "source_id": "building_44"
+    },
+    "7:9": {
+      "building": "church",
+      "center_x_meters": -0.767,
+      "center_y_meters": 77.622,
+      "label": "St Andrew The Great",
+      "source_id": "St Andrew The Great"
+    },
+    "8:0": {
+      "building": "roof",
+      "center_x_meters": 11.749,
+      "center_y_meters": -118.158,
+      "label": "Building 84",
+      "source_id": "building_84"
+    },
+    "8:1": {
+      "building": "hotel",
+      "center_x_meters": -12.054,
+      "center_y_meters": -92.127,
+      "label": "Hilton Cambridge City Centre",
+      "source_id": "Hilton Cambridge City Centre"
+    },
+    "8:10": {
+      "building": "church",
+      "center_x_meters": -0.767,
+      "center_y_meters": 77.622,
+      "label": "St Andrew The Great",
+      "source_id": "St Andrew The Great"
+    },
+    "8:11": {
+      "building": "church",
+      "center_x_meters": -0.767,
+      "center_y_meters": 77.622,
+      "label": "St Andrew The Great",
+      "source_id": "St Andrew The Great"
+    },
+    "8:12": {
+      "building": "retail",
+      "center_x_meters": -57.339,
+      "center_y_meters": 54.98,
+      "label": "Lion Yard",
+      "source_id": "Lion Yard"
+    },
+    "8:2": {
+      "building": "hotel",
+      "center_x_meters": -12.054,
+      "center_y_meters": -92.127,
+      "label": "Hilton Cambridge City Centre",
+      "source_id": "Hilton Cambridge City Centre"
+    },
+    "8:3": {
+      "building": "retail",
+      "center_x_meters": 6.209,
+      "center_y_meters": -20.736,
+      "label": "Grand Arcade",
+      "source_id": "Grand Arcade"
+    },
+    "8:4": {
+      "building": "retail",
+      "center_x_meters": 6.209,
+      "center_y_meters": -20.736,
+      "label": "Grand Arcade",
+      "source_id": "Grand Arcade"
+    },
+    "8:5": {
+      "building": "retail",
+      "center_x_meters": 6.209,
+      "center_y_meters": -20.736,
+      "label": "Grand Arcade",
+      "source_id": "Grand Arcade"
+    },
+    "8:6": {
+      "building": "retail",
+      "center_x_meters": -5.119,
+      "center_y_meters": 18.758,
+      "label": "Building 44",
+      "source_id": "building_44"
+    },
+    "8:7": {
+      "building": "retail",
+      "center_x_meters": 21.292,
+      "center_y_meters": 36.446,
+      "label": "Building 50",
+      "source_id": "building_50"
+    },
+    "8:8": {
+      "building": "retail",
+      "center_x_meters": 21.292,
+      "center_y_meters": 36.446,
+      "label": "Building 50",
+      "source_id": "building_50"
+    },
+    "8:9": {
+      "building": "retail",
+      "center_x_meters": 17.973,
+      "center_y_meters": 56.292,
+      "label": "Building 43",
+      "source_id": "building_43"
+    },
+    "9:0": {
+      "building": "roof",
+      "center_x_meters": 11.749,
+      "center_y_meters": -118.158,
+      "label": "Building 84",
+      "source_id": "building_84"
+    },
+    "9:1": {
+      "building": "hotel",
+      "center_x_meters": -12.054,
+      "center_y_meters": -92.127,
+      "label": "Hilton Cambridge City Centre",
+      "source_id": "Hilton Cambridge City Centre"
+    },
+    "9:10": {
+      "building": "church",
+      "center_x_meters": -0.767,
+      "center_y_meters": 77.622,
+      "label": "St Andrew The Great",
+      "source_id": "St Andrew The Great"
+    },
+    "9:11": {
+      "building": "church",
+      "center_x_meters": -0.767,
+      "center_y_meters": 77.622,
+      "label": "St Andrew The Great",
+      "source_id": "St Andrew The Great"
+    },
+    "9:12": {
+      "building": "retail",
+      "center_x_meters": -57.339,
+      "center_y_meters": 54.98,
+      "label": "Lion Yard",
+      "source_id": "Lion Yard"
+    },
+    "9:2": {
+      "building": "hotel",
+      "center_x_meters": -12.054,
+      "center_y_meters": -92.127,
+      "label": "Hilton Cambridge City Centre",
+      "source_id": "Hilton Cambridge City Centre"
+    },
+    "9:3": {
+      "building": "retail",
+      "center_x_meters": 54.254,
+      "center_y_meters": -60.974,
+      "label": "John Lewis",
+      "source_id": "John Lewis"
+    },
+    "9:4": {
+      "building": "retail",
+      "center_x_meters": 6.209,
+      "center_y_meters": -20.736,
+      "label": "Grand Arcade",
+      "source_id": "Grand Arcade"
+    },
+    "9:5": {
+      "building": "retail",
+      "center_x_meters": 6.209,
+      "center_y_meters": -20.736,
+      "label": "Grand Arcade",
+      "source_id": "Grand Arcade"
+    },
+    "9:6": {
+      "building": "retail",
+      "center_x_meters": 28.302,
+      "center_y_meters": 21.657,
+      "label": "Building 51",
+      "source_id": "building_51"
+    },
+    "9:7": {
+      "building": "retail",
+      "center_x_meters": 29.391,
+      "center_y_meters": 32.329,
+      "label": "Building 83",
+      "source_id": "building_83"
+    },
+    "9:8": {
+      "building": "retail",
+      "center_x_meters": 29.391,
+      "center_y_meters": 32.329,
+      "label": "Building 83",
+      "source_id": "building_83"
+    },
+    "9:9": {
+      "building": "retail",
+      "center_x_meters": 17.973,
+      "center_y_meters": 56.292,
+      "label": "Building 43",
+      "source_id": "building_43"
+    }
+  },
+  "feature_rows": [
+    "bbb....bbbbbbbb..",
+    "bbb..bbbbbbbbbbb.",
+    "...bbbbbbbbbbbbb.",
+    "...bbbbbbbbbbbbbb",
+    "bbbbbbbbbbbbbbbbb",
+    "bbbbbbbbbbbbbbbbb",
+    "bbbbbbbbbbbbbbbbb",
+    "bbbbbbbbbbbbbbbb.",
+    ".bbbbbbbbbbbbbbb.",
+    ".bbbbbbbbbbbbb...",
+    ".bbbbbbbbbbb.....",
+    "bbbbbb.bbbbb.....",
+    "bbbbbbbbbb.b....."
+  ],
+  "ground_rows": [
+    "......rrrrr....r.",
+    ".....rrr.rrrrrr..",
+    "....rrr..r...rr..",
+    "....rrr.r....r...",
+    "...rr.......rr...",
+    ".rrr........rr.rr",
+    "rrr........rrrrrr",
+    "rr......r..r.rrr.",
+    ".r.....rr.rr...rr",
+    ".r......rrr.....r",
+    ".........rr......",
+    "......rrrr.....rr",
+    "........r.....rr."
+  ],
+  "map_id": "osm_cambridge_hobson_01",
+  "map_size": {
+    "x": 17,
+    "y": 13
+  },
+  "meters_per_cell": 20.0,
+  "named_anchors": {
+    "building_4_parsons_court": {
+      "x": 32.0,
+      "y": 352.0
+    },
+    "building_building_04": {
+      "x": 288.0,
+      "y": 288.0
+    },
+    "building_building_16": {
+      "x": 160.0,
+      "y": 480.0
+    },
+    "building_building_17": {
+      "x": 160.0,
+      "y": 544.0
+    },
+    "building_building_18": {
+      "x": 160.0,
+      "y": 608.0
+    },
+    "building_building_36": {
+      "x": 928.0,
+      "y": 32.0
+    },
+    "building_building_38": {
+      "x": 928.0,
+      "y": 96.0
+    },
+    "building_building_39": {
+      "x": 800.0,
+      "y": 32.0
+    },
+    "building_building_43": {
+      "x": 608.0,
+      "y": 608.0
+    },
+    "building_building_44": {
+      "x": 544.0,
+      "y": 480.0
+    },
+    "building_building_49": {
+      "x": 672.0,
+      "y": 416.0
+    },
+    "building_building_50": {
+      "x": 608.0,
+      "y": 544.0
+    },
+    "building_building_51": {
+      "x": 608.0,
+      "y": 480.0
+    },
+    "building_building_56": {
+      "x": 160.0,
+      "y": 544.0
+    },
+    "building_building_57": {
+      "x": 160.0,
+      "y": 480.0
+    },
+    "building_building_58": {
+      "x": 96.0,
+      "y": 736.0
+    },
+    "building_building_59": {
+      "x": 96.0,
+      "y": 736.0
+    },
+    "building_building_60": {
+      "x": 32.0,
+      "y": 800.0
+    },
+    "building_building_61": {
+      "x": 96.0,
+      "y": 800.0
+    },
+    "building_building_63": {
+      "x": 352.0,
+      "y": 800.0
+    },
+    "building_building_64": {
+      "x": 224.0,
+      "y": 800.0
+    },
+    "building_building_65": {
+      "x": 288.0,
+      "y": 800.0
+    },
+    "building_building_66": {
+      "x": 160.0,
+      "y": 736.0
+    },
+    "building_building_67": {
+      "x": 96.0,
+      "y": 736.0
+    },
+    "building_building_68": {
+      "x": 352.0,
+      "y": 800.0
+    },
+    "building_building_69": {
+      "x": 224.0,
+      "y": 736.0
+    },
+    "building_building_71": {
+      "x": 160.0,
+      "y": 736.0
+    },
+    "building_building_73": {
+      "x": 160.0,
+      "y": 736.0
+    },
+    "building_building_74": {
+      "x": 160.0,
+      "y": 800.0
+    },
+    "building_building_75": {
+      "x": 800.0,
+      "y": 224.0
+    },
+    "building_building_76": {
+      "x": 800.0,
+      "y": 288.0
+    },
+    "building_building_77": {
+      "x": 736.0,
+      "y": 352.0
+    },
+    "building_building_78": {
+      "x": 736.0,
+      "y": 352.0
+    },
+    "building_building_79": {
+      "x": 800.0,
+      "y": 288.0
+    },
+    "building_building_80": {
+      "x": 800.0,
+      "y": 288.0
+    },
+    "building_building_81": {
+      "x": 800.0,
+      "y": 288.0
+    },
+    "building_building_83": {
+      "x": 608.0,
+      "y": 544.0
+    },
+    "building_building_84": {
+      "x": 608.0,
+      "y": 32.0
+    },
+    "building_cambridge_central_telephone_exchange": {
+      "x": 544.0,
+      "y": 544.0
+    },
+    "building_cambridge_tap": {
+      "x": 864.0,
+      "y": 96.0
+    },
+    "building_cambridge_university_catholic_chaplaincy,_chapel_of_st_john_fisher": {
+      "x": 224.0,
+      "y": 544.0
+    },
+    "building_christ's_college_library": {
+      "x": 736.0,
+      "y": 736.0
+    },
+    "building_christ's_lane": {
+      "x": 800.0,
+      "y": 480.0
+    },
+    "building_cockcroft_building": {
+      "x": 96.0,
+      "y": 32.0
+    },
+    "building_corn_exchange": {
+      "x": 96.0,
+      "y": 352.0
+    },
+    "building_emma042": {
+      "x": 992.0,
+      "y": 416.0
+    },
+    "building_essex_building": {
+      "x": 992.0,
+      "y": 160.0
+    },
+    "building_grand_arcade": {
+      "x": 544.0,
+      "y": 352.0
+    },
+    "building_hall": {
+      "x": 992.0,
+      "y": 288.0
+    },
+    "building_hilton_cambridge_city_centre": {
+      "x": 480.0,
+      "y": 96.0
+    },
+    "building_john_lewis": {
+      "x": 736.0,
+      "y": 224.0
+    },
+    "building_lion_yard": {
+      "x": 352.0,
+      "y": 608.0
+    },
+    "building_new_court": {
+      "x": 928.0,
+      "y": 352.0
+    },
+    "building_new_court_cloisters": {
+      "x": 928.0,
+      "y": 544.0
+    },
+    "building_old_library": {
+      "x": 1056.0,
+      "y": 352.0
+    },
+    "building_porters'_lodge": {
+      "x": 928.0,
+      "y": 160.0
+    },
+    "building_st_andrew_the_great": {
+      "x": 544.0,
+      "y": 672.0
+    },
+    "building_upper_hall": {
+      "x": 928.0,
+      "y": 288.0
+    },
+    "map_center": {
+      "x": 544.0,
+      "y": 416.0
+    },
+    "road_junction_01": {
+      "x": 32.0,
+      "y": 416.0
+    },
+    "road_junction_02": {
+      "x": 32.0,
+      "y": 480.0
+    },
+    "road_junction_03": {
+      "x": 96.0,
+      "y": 352.0
+    },
+    "road_junction_04": {
+      "x": 96.0,
+      "y": 416.0
+    },
+    "road_junction_05": {
+      "x": 96.0,
+      "y": 480.0
+    },
+    "road_junction_06": {
+      "x": 160.0,
+      "y": 352.0
+    },
+    "road_junction_07": {
+      "x": 160.0,
+      "y": 416.0
+    },
+    "road_junction_08": {
+      "x": 224.0,
+      "y": 288.0
+    },
+    "road_junction_09": {
+      "x": 224.0,
+      "y": 352.0
+    },
+    "road_junction_10": {
+      "x": 288.0,
+      "y": 160.0
+    },
+    "road_junction_11": {
+      "x": 288.0,
+      "y": 224.0
+    },
+    "road_junction_12": {
+      "x": 288.0,
+      "y": 288.0
+    },
+    "road_junction_13": {
+      "x": 352.0,
+      "y": 96.0
+    },
+    "road_junction_14": {
+      "x": 352.0,
+      "y": 160.0
+    },
+    "road_junction_15": {
+      "x": 352.0,
+      "y": 224.0
+    },
+    "road_junction_16": {
+      "x": 416.0,
+      "y": 32.0
+    },
+    "road_junction_17": {
+      "x": 416.0,
+      "y": 96.0
+    },
+    "road_junction_18": {
+      "x": 416.0,
+      "y": 160.0
+    },
+    "road_junction_19": {
+      "x": 416.0,
+      "y": 224.0
+    },
+    "road_junction_20": {
+      "x": 480.0,
+      "y": 32.0
+    },
+    "road_junction_21": {
+      "x": 480.0,
+      "y": 96.0
+    },
+    "road_junction_22": {
+      "x": 544.0,
+      "y": 544.0
+    },
+    "road_junction_23": {
+      "x": 544.0,
+      "y": 608.0
+    },
+    "road_junction_24": {
+      "x": 544.0,
+      "y": 736.0
+    },
+    "road_junction_25": {
+      "x": 608.0,
+      "y": 32.0
+    },
+    "road_junction_26": {
+      "x": 608.0,
+      "y": 96.0
+    },
+    "road_junction_27": {
+      "x": 608.0,
+      "y": 608.0
+    },
+    "road_junction_28": {
+      "x": 608.0,
+      "y": 672.0
+    },
+    "road_junction_29": {
+      "x": 608.0,
+      "y": 736.0
+    },
+    "road_junction_30": {
+      "x": 672.0,
+      "y": 32.0
+    },
+    "road_junction_31": {
+      "x": 672.0,
+      "y": 96.0
+    },
+    "road_junction_32": {
+      "x": 672.0,
+      "y": 544.0
+    },
+    "road_junction_33": {
+      "x": 672.0,
+      "y": 608.0
+    },
+    "road_junction_34": {
+      "x": 672.0,
+      "y": 672.0
+    },
+    "road_junction_35": {
+      "x": 736.0,
+      "y": 416.0
+    },
+    "road_junction_36": {
+      "x": 736.0,
+      "y": 544.0
+    },
+    "road_junction_37": {
+      "x": 800.0,
+      "y": 288.0
+    },
+    "road_junction_38": {
+      "x": 800.0,
+      "y": 352.0
+    },
+    "road_junction_39": {
+      "x": 800.0,
+      "y": 416.0
+    },
+    "road_junction_40": {
+      "x": 864.0,
+      "y": 96.0
+    },
+    "road_junction_41": {
+      "x": 864.0,
+      "y": 160.0
+    },
+    "road_junction_42": {
+      "x": 864.0,
+      "y": 288.0
+    },
+    "road_junction_43": {
+      "x": 864.0,
+      "y": 352.0
+    },
+    "road_junction_44": {
+      "x": 864.0,
+      "y": 416.0
+    },
+    "road_junction_45": {
+      "x": 864.0,
+      "y": 480.0
+    },
+    "road_junction_46": {
+      "x": 928.0,
+      "y": 96.0
+    },
+    "road_junction_47": {
+      "x": 928.0,
+      "y": 160.0
+    },
+    "road_junction_48": {
+      "x": 928.0,
+      "y": 416.0
+    },
+    "road_junction_49": {
+      "x": 928.0,
+      "y": 480.0
+    },
+    "road_junction_50": {
+      "x": 992.0,
+      "y": 352.0
+    },
+    "road_junction_51": {
+      "x": 992.0,
+      "y": 416.0
+    },
+    "road_junction_52": {
+      "x": 992.0,
+      "y": 480.0
+    },
+    "road_junction_53": {
+      "x": 992.0,
+      "y": 544.0
+    },
+    "road_junction_54": {
+      "x": 992.0,
+      "y": 736.0
+    },
+    "road_junction_55": {
+      "x": 992.0,
+      "y": 800.0
+    },
+    "road_junction_56": {
+      "x": 1056.0,
+      "y": 352.0
+    },
+    "road_junction_57": {
+      "x": 1056.0,
+      "y": 416.0
+    },
+    "road_junction_58": {
+      "x": 1056.0,
+      "y": 544.0
+    }
+  },
+  "schema_version": "iron_doctrine_compiled_map/v1",
+  "source_metadata": {
+    "anchor_metadata": {
+      "building_4_parsons_court": {
+        "building": "university",
+        "cell": {
+          "x": 0,
+          "y": 5
+        },
+        "kind": "building_center",
+        "label": "4 Parsons Court"
+      },
+      "building_building_04": {
+        "building": "yes",
+        "cell": {
+          "x": 4,
+          "y": 4
+        },
+        "kind": "building_center",
+        "label": "Building 04"
+      },
+      "building_building_16": {
+        "building": "retail",
+        "cell": {
+          "x": 2,
+          "y": 7
+        },
+        "kind": "building_center",
+        "label": "Building 16"
+      },
+      "building_building_17": {
+        "building": "yes",
+        "cell": {
+          "x": 2,
+          "y": 8
+        },
+        "kind": "building_center",
+        "label": "Building 17"
+      },
+      "building_building_18": {
+        "building": "office",
+        "cell": {
+          "x": 2,
+          "y": 9
+        },
+        "kind": "building_center",
+        "label": "Building 18"
+      },
+      "building_building_36": {
+        "building": "yes",
+        "cell": {
+          "x": 14,
+          "y": 0
+        },
+        "kind": "building_center",
+        "label": "Building 36"
+      },
+      "building_building_38": {
+        "building": "apartments",
+        "cell": {
+          "x": 14,
+          "y": 1
+        },
+        "kind": "building_center",
+        "label": "Building 38"
+      },
+      "building_building_39": {
+        "building": "retail",
+        "cell": {
+          "x": 12,
+          "y": 0
+        },
+        "kind": "building_center",
+        "label": "Building 39"
+      },
+      "building_building_43": {
+        "building": "retail",
+        "cell": {
+          "x": 9,
+          "y": 9
+        },
+        "kind": "building_center",
+        "label": "Building 43"
+      },
+      "building_building_44": {
+        "building": "retail",
+        "cell": {
+          "x": 8,
+          "y": 7
+        },
+        "kind": "building_center",
+        "label": "Building 44"
+      },
+      "building_building_49": {
+        "building": "civic",
+        "cell": {
+          "x": 10,
+          "y": 6
+        },
+        "kind": "building_center",
+        "label": "Building 49"
+      },
+      "building_building_50": {
+        "building": "retail",
+        "cell": {
+          "x": 9,
+          "y": 8
+        },
+        "kind": "building_center",
+        "label": "Building 50"
+      },
+      "building_building_51": {
+        "building": "retail",
+        "cell": {
+          "x": 9,
+          "y": 7
+        },
+        "kind": "building_center",
+        "label": "Building 51"
+      },
+      "building_building_56": {
+        "building": "yes",
+        "cell": {
+          "x": 2,
+          "y": 8
+        },
+        "kind": "building_center",
+        "label": "Building 56"
+      },
+      "building_building_57": {
+        "building": "yes",
+        "cell": {
+          "x": 2,
+          "y": 7
+        },
+        "kind": "building_center",
+        "label": "Building 57"
+      },
+      "building_building_58": {
+        "building": "retail",
+        "cell": {
+          "x": 1,
+          "y": 11
+        },
+        "kind": "building_center",
+        "label": "Building 58"
+      },
+      "building_building_59": {
+        "building": "yes",
+        "cell": {
+          "x": 1,
+          "y": 11
+        },
+        "kind": "building_center",
+        "label": "Building 59"
+      },
+      "building_building_60": {
+        "building": "yes",
+        "cell": {
+          "x": 0,
+          "y": 12
+        },
+        "kind": "building_center",
+        "label": "Building 60"
+      },
+      "building_building_61": {
+        "building": "retail",
+        "cell": {
+          "x": 1,
+          "y": 12
+        },
+        "kind": "building_center",
+        "label": "Building 61"
+      },
+      "building_building_63": {
+        "building": "retail",
+        "cell": {
+          "x": 5,
+          "y": 12
+        },
+        "kind": "building_center",
+        "label": "Building 63"
+      },
+      "building_building_64": {
+        "building": "retail",
+        "cell": {
+          "x": 3,
+          "y": 12
+        },
+        "kind": "building_center",
+        "label": "Building 64"
+      },
+      "building_building_65": {
+        "building": "retail",
+        "cell": {
+          "x": 4,
+          "y": 12
+        },
+        "kind": "building_center",
+        "label": "Building 65"
+      },
+      "building_building_66": {
+        "building": "retail",
+        "cell": {
+          "x": 2,
+          "y": 11
+        },
+        "kind": "building_center",
+        "label": "Building 66"
+      },
+      "building_building_67": {
+        "building": "yes",
+        "cell": {
+          "x": 1,
+          "y": 11
+        },
+        "kind": "building_center",
+        "label": "Building 67"
+      },
+      "building_building_68": {
+        "building": "retail",
+        "cell": {
+          "x": 5,
+          "y": 12
+        },
+        "kind": "building_center",
+        "label": "Building 68"
+      },
+      "building_building_69": {
+        "building": "retail",
+        "cell": {
+          "x": 3,
+          "y": 11
+        },
+        "kind": "building_center",
+        "label": "Building 69"
+      },
+      "building_building_71": {
+        "building": "retail",
+        "cell": {
+          "x": 2,
+          "y": 11
+        },
+        "kind": "building_center",
+        "label": "Building 71"
+      },
+      "building_building_73": {
+        "building": "retail",
+        "cell": {
+          "x": 2,
+          "y": 11
+        },
+        "kind": "building_center",
+        "label": "Building 73"
+      },
+      "building_building_74": {
+        "building": "retail",
+        "cell": {
+          "x": 2,
+          "y": 12
+        },
+        "kind": "building_center",
+        "label": "Building 74"
+      },
+      "building_building_75": {
+        "building": "yes",
+        "cell": {
+          "x": 12,
+          "y": 3
+        },
+        "kind": "building_center",
+        "label": "Building 75"
+      },
+      "building_building_76": {
+        "building": "retail",
+        "cell": {
+          "x": 12,
+          "y": 4
+        },
+        "kind": "building_center",
+        "label": "Building 76"
+      },
+      "building_building_77": {
+        "building": "retail",
+        "cell": {
+          "x": 11,
+          "y": 5
+        },
+        "kind": "building_center",
+        "label": "Building 77"
+      },
+      "building_building_78": {
+        "building": "apartments",
+        "cell": {
+          "x": 11,
+          "y": 5
+        },
+        "kind": "building_center",
+        "label": "Building 78"
+      },
+      "building_building_79": {
+        "building": "retail",
+        "cell": {
+          "x": 12,
+          "y": 4
+        },
+        "kind": "building_center",
+        "label": "Building 79"
+      },
+      "building_building_80": {
+        "building": "retail",
+        "cell": {
+          "x": 12,
+          "y": 4
+        },
+        "kind": "building_center",
+        "label": "Building 80"
+      },
+      "building_building_81": {
+        "building": "retail",
+        "cell": {
+          "x": 12,
+          "y": 4
+        },
+        "kind": "building_center",
+        "label": "Building 81"
+      },
+      "building_building_83": {
+        "building": "retail",
+        "cell": {
+          "x": 9,
+          "y": 8
+        },
+        "kind": "building_center",
+        "label": "Building 83"
+      },
+      "building_building_84": {
+        "building": "roof",
+        "cell": {
+          "x": 9,
+          "y": 0
+        },
+        "kind": "building_center",
+        "label": "Building 84"
+      },
+      "building_cambridge_central_telephone_exchange": {
+        "building": "yes",
+        "cell": {
+          "x": 8,
+          "y": 8
+        },
+        "kind": "building_center",
+        "label": "Cambridge Central Telephone Exchange"
+      },
+      "building_cambridge_tap": {
+        "building": "yes",
+        "cell": {
+          "x": 13,
+          "y": 1
+        },
+        "kind": "building_center",
+        "label": "Cambridge Tap"
+      },
+      "building_cambridge_university_catholic_chaplaincy,_chapel_of_st_john_fisher": {
+        "building": "chapel",
+        "cell": {
+          "x": 3,
+          "y": 8
+        },
+        "kind": "building_center",
+        "label": "Cambridge University Catholic Chaplaincy, Chapel of St John Fisher"
+      },
+      "building_christ's_college_library": {
+        "building": "university",
+        "cell": {
+          "x": 11,
+          "y": 11
+        },
+        "kind": "building_center",
+        "label": "Christ's College Library"
+      },
+      "building_christ's_lane": {
+        "building": "retail",
+        "cell": {
+          "x": 12,
+          "y": 7
+        },
+        "kind": "building_center",
+        "label": "Christ's Lane"
+      },
+      "building_cockcroft_building": {
+        "building": "university",
+        "cell": {
+          "x": 1,
+          "y": 0
+        },
+        "kind": "building_center",
+        "label": "Cockcroft Building"
+      },
+      "building_corn_exchange": {
+        "building": "yes",
+        "cell": {
+          "x": 1,
+          "y": 5
+        },
+        "kind": "building_center",
+        "label": "Corn Exchange"
+      },
+      "building_emma042": {
+        "building": "university",
+        "cell": {
+          "x": 15,
+          "y": 6
+        },
+        "kind": "building_center",
+        "label": "EMMA042"
+      },
+      "building_essex_building": {
+        "building": "university",
+        "cell": {
+          "x": 15,
+          "y": 2
+        },
+        "kind": "building_center",
+        "label": "Essex Building"
+      },
+      "building_grand_arcade": {
+        "building": "retail",
+        "cell": {
+          "x": 8,
+          "y": 5
+        },
+        "kind": "building_center",
+        "label": "Grand Arcade"
+      },
+      "building_hall": {
+        "building": "university",
+        "cell": {
+          "x": 15,
+          "y": 4
+        },
+        "kind": "building_center",
+        "label": "Hall"
+      },
+      "building_hilton_cambridge_city_centre": {
+        "building": "hotel",
+        "cell": {
+          "x": 7,
+          "y": 1
+        },
+        "kind": "building_center",
+        "label": "Hilton Cambridge City Centre"
+      },
+      "building_john_lewis": {
+        "building": "retail",
+        "cell": {
+          "x": 11,
+          "y": 3
+        },
+        "kind": "building_center",
+        "label": "John Lewis"
+      },
+      "building_lion_yard": {
+        "building": "retail",
+        "cell": {
+          "x": 5,
+          "y": 9
+        },
+        "kind": "building_center",
+        "label": "Lion Yard"
+      },
+      "building_new_court": {
+        "building": "residential",
+        "cell": {
+          "x": 14,
+          "y": 5
+        },
+        "kind": "building_center",
+        "label": "New Court"
+      },
+      "building_new_court_cloisters": {
+        "building": "residential",
+        "cell": {
+          "x": 14,
+          "y": 8
+        },
+        "kind": "building_center",
+        "label": "New Court Cloisters"
+      },
+      "building_old_library": {
+        "building": "university",
+        "cell": {
+          "x": 16,
+          "y": 5
+        },
+        "kind": "building_center",
+        "label": "Old Library"
+      },
+      "building_porters'_lodge": {
+        "building": "university",
+        "cell": {
+          "x": 14,
+          "y": 2
+        },
+        "kind": "building_center",
+        "label": "Porters' Lodge"
+      },
+      "building_st_andrew_the_great": {
+        "building": "church",
+        "cell": {
+          "x": 8,
+          "y": 10
+        },
+        "kind": "building_center",
+        "label": "St Andrew The Great"
+      },
+      "building_upper_hall": {
+        "building": "university",
+        "cell": {
+          "x": 14,
+          "y": 4
+        },
+        "kind": "building_center",
+        "label": "Upper Hall"
+      },
+      "map_center": {
+        "cell": {
+          "x": 8,
+          "y": 6
+        },
+        "kind": "map_center"
+      },
+      "road_junction_01": {
+        "cell": {
+          "x": 0,
+          "y": 6
+        },
+        "kind": "road_intersection"
+      },
+      "road_junction_02": {
+        "cell": {
+          "x": 0,
+          "y": 7
+        },
+        "kind": "road_intersection"
+      },
+      "road_junction_03": {
+        "cell": {
+          "x": 1,
+          "y": 5
+        },
+        "kind": "road_intersection"
+      },
+      "road_junction_04": {
+        "cell": {
+          "x": 1,
+          "y": 6
+        },
+        "kind": "road_intersection"
+      },
+      "road_junction_05": {
+        "cell": {
+          "x": 1,
+          "y": 7
+        },
+        "kind": "road_intersection"
+      },
+      "road_junction_06": {
+        "cell": {
+          "x": 2,
+          "y": 5
+        },
+        "kind": "road_intersection"
+      },
+      "road_junction_07": {
+        "cell": {
+          "x": 2,
+          "y": 6
+        },
+        "kind": "road_intersection"
+      },
+      "road_junction_08": {
+        "cell": {
+          "x": 3,
+          "y": 4
+        },
+        "kind": "road_intersection"
+      },
+      "road_junction_09": {
+        "cell": {
+          "x": 3,
+          "y": 5
+        },
+        "kind": "road_intersection"
+      },
+      "road_junction_10": {
+        "cell": {
+          "x": 4,
+          "y": 2
+        },
+        "kind": "road_intersection"
+      },
+      "road_junction_11": {
+        "cell": {
+          "x": 4,
+          "y": 3
+        },
+        "kind": "road_intersection"
+      },
+      "road_junction_12": {
+        "cell": {
+          "x": 4,
+          "y": 4
+        },
+        "kind": "road_intersection"
+      },
+      "road_junction_13": {
+        "cell": {
+          "x": 5,
+          "y": 1
+        },
+        "kind": "road_intersection"
+      },
+      "road_junction_14": {
+        "cell": {
+          "x": 5,
+          "y": 2
+        },
+        "kind": "road_intersection"
+      },
+      "road_junction_15": {
+        "cell": {
+          "x": 5,
+          "y": 3
+        },
+        "kind": "road_intersection"
+      },
+      "road_junction_16": {
+        "cell": {
+          "x": 6,
+          "y": 0
+        },
+        "kind": "road_intersection"
+      },
+      "road_junction_17": {
+        "cell": {
+          "x": 6,
+          "y": 1
+        },
+        "kind": "road_intersection"
+      },
+      "road_junction_18": {
+        "cell": {
+          "x": 6,
+          "y": 2
+        },
+        "kind": "road_intersection"
+      },
+      "road_junction_19": {
+        "cell": {
+          "x": 6,
+          "y": 3
+        },
+        "kind": "road_intersection"
+      },
+      "road_junction_20": {
+        "cell": {
+          "x": 7,
+          "y": 0
+        },
+        "kind": "road_intersection"
+      },
+      "road_junction_21": {
+        "cell": {
+          "x": 7,
+          "y": 1
+        },
+        "kind": "road_intersection"
+      },
+      "road_junction_22": {
+        "cell": {
+          "x": 8,
+          "y": 8
+        },
+        "kind": "road_intersection"
+      },
+      "road_junction_23": {
+        "cell": {
+          "x": 8,
+          "y": 9
+        },
+        "kind": "road_intersection"
+      },
+      "road_junction_24": {
+        "cell": {
+          "x": 8,
+          "y": 11
+        },
+        "kind": "road_intersection"
+      },
+      "road_junction_25": {
+        "cell": {
+          "x": 9,
+          "y": 0
+        },
+        "kind": "road_intersection"
+      },
+      "road_junction_26": {
+        "cell": {
+          "x": 9,
+          "y": 1
+        },
+        "kind": "road_intersection"
+      },
+      "road_junction_27": {
+        "cell": {
+          "x": 9,
+          "y": 9
+        },
+        "kind": "road_intersection"
+      },
+      "road_junction_28": {
+        "cell": {
+          "x": 9,
+          "y": 10
+        },
+        "kind": "road_intersection"
+      },
+      "road_junction_29": {
+        "cell": {
+          "x": 9,
+          "y": 11
+        },
+        "kind": "road_intersection"
+      },
+      "road_junction_30": {
+        "cell": {
+          "x": 10,
+          "y": 0
+        },
+        "kind": "road_intersection"
+      },
+      "road_junction_31": {
+        "cell": {
+          "x": 10,
+          "y": 1
+        },
+        "kind": "road_intersection"
+      },
+      "road_junction_32": {
+        "cell": {
+          "x": 10,
+          "y": 8
+        },
+        "kind": "road_intersection"
+      },
+      "road_junction_33": {
+        "cell": {
+          "x": 10,
+          "y": 9
+        },
+        "kind": "road_intersection"
+      },
+      "road_junction_34": {
+        "cell": {
+          "x": 10,
+          "y": 10
+        },
+        "kind": "road_intersection"
+      },
+      "road_junction_35": {
+        "cell": {
+          "x": 11,
+          "y": 6
+        },
+        "kind": "road_intersection"
+      },
+      "road_junction_36": {
+        "cell": {
+          "x": 11,
+          "y": 8
+        },
+        "kind": "road_intersection"
+      },
+      "road_junction_37": {
+        "cell": {
+          "x": 12,
+          "y": 4
+        },
+        "kind": "road_intersection"
+      },
+      "road_junction_38": {
+        "cell": {
+          "x": 12,
+          "y": 5
+        },
+        "kind": "road_intersection"
+      },
+      "road_junction_39": {
+        "cell": {
+          "x": 12,
+          "y": 6
+        },
+        "kind": "road_intersection"
+      },
+      "road_junction_40": {
+        "cell": {
+          "x": 13,
+          "y": 1
+        },
+        "kind": "road_intersection"
+      },
+      "road_junction_41": {
+        "cell": {
+          "x": 13,
+          "y": 2
+        },
+        "kind": "road_intersection"
+      },
+      "road_junction_42": {
+        "cell": {
+          "x": 13,
+          "y": 4
+        },
+        "kind": "road_intersection"
+      },
+      "road_junction_43": {
+        "cell": {
+          "x": 13,
+          "y": 5
+        },
+        "kind": "road_intersection"
+      },
+      "road_junction_44": {
+        "cell": {
+          "x": 13,
+          "y": 6
+        },
+        "kind": "road_intersection"
+      },
+      "road_junction_45": {
+        "cell": {
+          "x": 13,
+          "y": 7
+        },
+        "kind": "road_intersection"
+      },
+      "road_junction_46": {
+        "cell": {
+          "x": 14,
+          "y": 1
+        },
+        "kind": "road_intersection"
+      },
+      "road_junction_47": {
+        "cell": {
+          "x": 14,
+          "y": 2
+        },
+        "kind": "road_intersection"
+      },
+      "road_junction_48": {
+        "cell": {
+          "x": 14,
+          "y": 6
+        },
+        "kind": "road_intersection"
+      },
+      "road_junction_49": {
+        "cell": {
+          "x": 14,
+          "y": 7
+        },
+        "kind": "road_intersection"
+      },
+      "road_junction_50": {
+        "cell": {
+          "x": 15,
+          "y": 5
+        },
+        "kind": "road_intersection"
+      },
+      "road_junction_51": {
+        "cell": {
+          "x": 15,
+          "y": 6
+        },
+        "kind": "road_intersection"
+      },
+      "road_junction_52": {
+        "cell": {
+          "x": 15,
+          "y": 7
+        },
+        "kind": "road_intersection"
+      },
+      "road_junction_53": {
+        "cell": {
+          "x": 15,
+          "y": 8
+        },
+        "kind": "road_intersection"
+      },
+      "road_junction_54": {
+        "cell": {
+          "x": 15,
+          "y": 11
+        },
+        "kind": "road_intersection"
+      },
+      "road_junction_55": {
+        "cell": {
+          "x": 15,
+          "y": 12
+        },
+        "kind": "road_intersection"
+      },
+      "road_junction_56": {
+        "cell": {
+          "x": 16,
+          "y": 5
+        },
+        "kind": "road_intersection"
+      },
+      "road_junction_57": {
+        "cell": {
+          "x": 16,
+          "y": 6
+        },
+        "kind": "road_intersection"
+      },
+      "road_junction_58": {
+        "cell": {
+          "x": 16,
+          "y": 8
+        },
+        "kind": "road_intersection"
+      }
+    },
+    "bounds_meters": {
+      "max_x": 170.0,
+      "max_y": 130.0,
+      "min_x": -170.0,
+      "min_y": -130.0
+    },
+    "buildings_input": "data/frozen_inputs/osm_cambridge_hobson_01/buildings.geojson",
+    "coordinate_space": "lonlat",
+    "manifest_schema_version": "real_map_import_manifest/v1",
+    "roads_input": "data/frozen_inputs/osm_cambridge_hobson_01/roads.geojson",
+    "source_kind": "frozen_real_map_import"
+  }
+}

@@ -1,0 +1,68 @@
+[gd_resource type="Resource" script_class="ScenarioDefinition" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://src/sim/data/scenario_definition.gd" id="1"]
+[ext_resource type="Resource" path="res://data/maps/village_assault_map_01.tres" id="2"]
+
+[resource]
+script = ExtResource("1")
+scenario_id = "village_assault_01"
+display_name = "Village Assault"
+seed = 42
+map_definition = ExtResource("2")
+objectives = PackedStringArray("Secure ridge", "Clear village center")
+objective_points = {
+"ridge_alpha": Vector2(1216, 192),
+"village_center": Vector2(864, 640)
+}
+default_blue_doctrine_path = "res://data/doctrines/assault_default.tres"
+default_red_doctrine_path = "res://data/doctrines/recon_default.tres"
+unit_entries = [{
+"unit_id": "blue_inf_1",
+"team_id": "blue",
+"squad_id": "blue_alpha",
+"blueprint_id": "infantry_squad",
+"position": Vector2(160, 704)
+}, {
+"unit_id": "blue_inf_2",
+"team_id": "blue",
+"squad_id": "blue_bravo",
+"blueprint_id": "infantry_squad",
+"position": Vector2(224, 800)
+}, {
+"unit_id": "blue_tank_1",
+"team_id": "blue",
+"squad_id": "blue_armor",
+"blueprint_id": "tank_section",
+"position": Vector2(96, 896)
+}, {
+"unit_id": "blue_recon_1",
+"team_id": "blue",
+"squad_id": "blue_recon",
+"blueprint_id": "scout_car",
+"position": Vector2(256, 608),
+"doctrine_path": "res://data/doctrines/recon_default.tres"
+}, {
+"unit_id": "red_inf_1",
+"team_id": "red",
+"squad_id": "red_alpha",
+"blueprint_id": "infantry_squad",
+"position": Vector2(1024, 512)
+}, {
+"unit_id": "red_inf_2",
+"team_id": "red",
+"squad_id": "red_bravo",
+"blueprint_id": "infantry_squad",
+"position": Vector2(1152, 448)
+}, {
+"unit_id": "red_at_1",
+"team_id": "red",
+"squad_id": "red_support",
+"blueprint_id": "at_team",
+"position": Vector2(1248, 640)
+}, {
+"unit_id": "red_armor_1",
+"team_id": "red",
+"squad_id": "red_armor",
+"blueprint_id": "light_armor",
+"position": Vector2(1344, 384)
+}]

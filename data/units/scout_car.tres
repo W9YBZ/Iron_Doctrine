@@ -1,0 +1,42 @@
+[gd_resource type="Resource" script_class="UnitBlueprint" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://src/sim/data/unit_blueprint.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+blueprint_id = "scout_car"
+display_name = "Scout Car"
+role = "recon"
+mobility_class = "wheeled"
+can_garrison = false
+visibility_signature = 1.05
+preferred_terrain_tags = PackedStringArray("road", "open")
+suppression_resistance = 1.05
+element_kind = "vehicle"
+element_count = 1
+health_per_element = 95.0
+armor_profile = {
+"front": 45.0,
+"rear": 20.0,
+"side": 25.0,
+"top": 10.0
+}
+weapon_loadout = [{
+"ammo_pool": 14,
+"mount_role": "turret_hmg",
+"priority": 82,
+"weapon_id": "kord_hmg"
+}, {
+"ammo_pool": 12,
+"mount_role": "coax",
+"priority": 50,
+"weapon_id": "coax_mg_762"
+}]
+max_health = 95.0
+move_speed = 110.0
+vision_range = 470.0
+attack_range = 420.0
+damage = 13.0
+suppression_damage = 20.0
+starting_ammo = 26
+selection_radius = 14.0

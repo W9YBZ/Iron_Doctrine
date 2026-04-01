@@ -1,0 +1,80 @@
+{
+  "generator": "military-symbol",
+  "package_version": "1.2.3",
+  "style": "medium",
+  "padding": 2,
+  "use_variants": true,
+  "use_background": false,
+  "symbols": {
+    "infantry_squad:blue": {
+      "blueprint_id": "infantry_squad",
+      "team_id": "blue",
+      "symbol_name": "friendly infantry squad",
+      "svg_path": "res://assets/generated/nato_symbols/blue_infantry_squad.svg",
+      "anchor_offset_norm_y": -0.12
+    },
+    "infantry_squad:red": {
+      "blueprint_id": "infantry_squad",
+      "team_id": "red",
+      "symbol_name": "hostile infantry squad",
+      "svg_path": "res://assets/generated/nato_symbols/red_infantry_squad.svg",
+      "anchor_offset_norm_y": -0.12
+    },
+    "at_team:blue": {
+      "blueprint_id": "at_team",
+      "team_id": "blue",
+      "symbol_name": "friendly antiarmor",
+      "svg_path": "res://assets/generated/nato_symbols/blue_at_team.svg",
+      "anchor_offset_norm_y": 0.0
+    },
+    "at_team:red": {
+      "blueprint_id": "at_team",
+      "team_id": "red",
+      "symbol_name": "hostile antiarmor",
+      "svg_path": "res://assets/generated/nato_symbols/red_at_team.svg",
+      "anchor_offset_norm_y": 0.0
+    },
+    "tank_section:blue": {
+      "blueprint_id": "tank_section",
+      "team_id": "blue",
+      "symbol_name": "friendly armor section",
+      "svg_path": "res://assets/generated/nato_symbols/blue_tank_section.svg",
+      "anchor_offset_norm_y": -0.12
+    },
+    "tank_section:red": {
+      "blueprint_id": "tank_section",
+      "team_id": "red",
+      "symbol_name": "hostile armor section",
+      "svg_path": "res://assets/generated/nato_symbols/red_tank_section.svg",
+      "anchor_offset_norm_y": -0.12
+    },
+    "light_armor:blue": {
+      "blueprint_id": "light_armor",
+      "team_id": "blue",
+      "symbol_name": "friendly armored cavalry",
+      "svg_path": "res://assets/generated/nato_symbols/blue_light_armor.svg",
+      "anchor_offset_norm_y": 0.0
+    },
+    "light_armor:red": {
+      "blueprint_id": "light_armor",
+      "team_id": "red",
+      "symbol_name": "hostile armored cavalry",
+      "svg_path": "res://assets/generated/nato_symbols/red_light_armor.svg",
+      "anchor_offset_norm_y": 0.0
+    },
+    "scout_car:blue": {
+      "blueprint_id": "scout_car",
+      "team_id": "blue",
+      "symbol_name": "friendly reconnaissance",
+      "svg_path": "res://assets/generated/nato_symbols/blue_scout_car.svg",
+      "anchor_offset_norm_y": 0.0
+    },
+    "scout_car:red": {
+      "blueprint_id": "scout_car",
+      "team_id": "red",
+      "symbol_name": "hostile reconnaissance",
+      "svg_path": "res://assets/generated/nato_symbols/red_scout_car.svg",
+      "anchor_offset_norm_y": 0.0
+    }
+  }
+}

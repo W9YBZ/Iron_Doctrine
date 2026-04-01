@@ -1,0 +1,76 @@
+[gd_resource type="Resource" script_class="EpisodeSpec" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://src/sim/data/episode_spec.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+episode_id = "tier2_fire_support_push_01"
+display_name = "Tier 2 - Fire Support Push"
+description = "Stage a reliable contact, then use recon and armor to generate supporting fires."
+curriculum_tier = 2
+showcase = false
+scenario_path = "res://data/scenarios/village_assault_01.tres"
+seed = 42
+time_limit_ticks = 60
+task_tags = PackedStringArray("contact", "fire_support")
+allowed_control_mode = "both"
+starting_doctrine_policy = {
+"mode": "scenario_defaults"
+}
+initial_unit_overrides = {}
+victory_conditions = [{
+"count": 2,
+"event_type": "unit_hit",
+"label": "Blue force lands repeated hits",
+"type": "event_count_at_least"
+}, {
+"label": "Blue force remains combat effective",
+"ratio": 0.5,
+"team_id": "blue",
+"type": "friendly_alive_ratio_at_least"
+}]
+score_weights = {}
+baseline_command_operations = [{
+"op": "debug_set_unit_position",
+"position": {
+"x": 760.0,
+"y": 760.0
+},
+"unit_id": "blue_tank_1"
+}, {
+"op": "debug_set_unit_position",
+"position": {
+"x": 860.0,
+"y": 560.0
+},
+"unit_id": "blue_recon_1"
+}, {
+"command_type": "move",
+"issuer": "benchmark_command_baseline",
+"op": "issue_command",
+"priority": 92,
+"target_position": {
+"x": 848.0,
+"y": 736.0
+},
+"unit_id": "blue_tank_1"
+}, {
+"command_type": "engage",
+"issuer": "benchmark_command_baseline",
+"op": "issue_command",
+"priority": 99,
+"target_unit_id": "red_inf_1",
+"unit_id": "blue_tank_1"
+}, {
+"command_type": "engage",
+"issuer": "benchmark_command_baseline",
+"op": "issue_command",
+"priority": 98,
+"target_unit_id": "red_inf_1",
+"unit_id": "blue_recon_1"
+}, {
+"op": "step_ticks",
+"tick_count": 36
+}]
+baseline_doctrine_assignments = {}
+briefing_lines = PackedStringArray("Bring recon and armor into a staged fire-support vignette.", "Generate sustained fires while keeping blue units alive.")

@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="WeaponBlueprint" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://src/sim/data/weapon_blueprint.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+weapon_id = "t72_125mm_he"
+display_name = "125mm HE"
+weapon_class = "tank_gun_he"
+effective_range = 420.0
+damage = 34.0
+suppression_damage = 36.0
+penetration_mm = 60.0
+reload_time_sec = 6.5
+aim_time_sec = 2.2
+dispersion = 1.25
+ammo_per_shot = 1
+burst_size = 1
+shell_trajectory = "arc"
+preferred_target_type = "soft"
+supply_weight = 20.0
+direct_shot_range = 320.0

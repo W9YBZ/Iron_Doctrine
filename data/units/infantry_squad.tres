@@ -1,0 +1,52 @@
+[gd_resource type="Resource" script_class="UnitBlueprint" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://src/sim/data/unit_blueprint.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+blueprint_id = "infantry_squad"
+display_name = "Infantry Squad"
+role = "line"
+mobility_class = "foot"
+can_garrison = true
+visibility_signature = 1.0
+preferred_terrain_tags = PackedStringArray("cover", "building")
+suppression_resistance = 1.0
+element_kind = "personnel"
+element_count = 9
+health_per_element = 12.0
+armor_profile = {
+"front": 0.0,
+"rear": 0.0,
+"side": 0.0,
+"top": 0.0
+}
+weapon_loadout = [{
+"ammo_pool": 40,
+"mount_role": "rifle_line",
+"priority": 80,
+"weapon_id": "ak_74m"
+}, {
+"ammo_pool": 8,
+"mount_role": "grenadier",
+"priority": 62,
+"weapon_id": "gp_34"
+}, {
+"ammo_pool": 18,
+"mount_role": "support_gun",
+"priority": 84,
+"weapon_id": "pkp"
+}, {
+"ammo_pool": 6,
+"mount_role": "marksman",
+"priority": 74,
+"weapon_id": "svd"
+}]
+max_health = 108.0
+move_speed = 72.0
+vision_range = 330.0
+attack_range = 420.0
+damage = 14.0
+suppression_damage = 18.0
+starting_ammo = 72
+selection_radius = 16.0

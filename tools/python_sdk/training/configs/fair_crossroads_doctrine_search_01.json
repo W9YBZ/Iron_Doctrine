@@ -1,0 +1,71 @@
+{
+	"run_id": "fair_crossroads_doctrine_search_01",
+	"episode_path": "fair_crossroads_doctrine_train_01",
+	"trainer_seed": 20260329,
+	"eval_seeds": [
+		20260329,
+		20260330,
+		20260331,
+		20260332
+	],
+	"candidate_count": 24,
+	"top_k": 5,
+	"team_id": "blue",
+	"track_type": "doctrine",
+	"opponent_mode": "fixed_baseline",
+	"doctrine_templates": {
+		"assault": "res://data/doctrines/fair_crossroads_assault_train_default.tres",
+		"recon": "res://data/doctrines/fair_crossroads_recon_train_default.tres"
+	},
+	"unit_groups": {
+		"assault": [
+			"blue_inf_1",
+			"blue_at_1",
+			"blue_tank_1"
+		],
+		"recon": [
+			"blue_recon_1"
+		]
+	},
+	"search_space": {
+		"assault": {
+			"assault_pull_back_when_suppressed.condition_params.threshold": {
+				"min": 30,
+				"max": 70,
+				"step": 5
+			},
+			"assault_pull_back_when_suppressed.action_params.distance": {
+				"min": 96,
+				"max": 256,
+				"step": 32
+			},
+			"assault_engage_spotted_enemy.priority": {
+				"min": 35,
+				"max": 90,
+				"step": 5
+			},
+			"assault_advance_to_crossroads.priority": {
+				"min": 25,
+				"max": 95,
+				"step": 5
+			}
+		},
+		"recon": {
+			"recon_disengage.priority": {
+				"min": 75,
+				"max": 95,
+				"step": 5
+			},
+			"recon_disengage.action_params.distance": {
+				"min": 128,
+				"max": 288,
+				"step": 32
+			},
+			"recon_probe_north_approach.priority": {
+				"min": 25,
+				"max": 80,
+				"step": 5
+			}
+		}
+	}
+}
